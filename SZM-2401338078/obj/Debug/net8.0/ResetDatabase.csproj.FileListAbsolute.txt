@@ -1,0 +1,11 @@
+C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\bin\Debug\net8.0\MySqlConnector.dll
+C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\obj\Debug\net8.0\ResetDatabase.csproj.AssemblyReference.cache
+C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\obj\Debug\net8.0\ResetDatabase.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\obj\Debug\net8.0\ResetDatabase.AssemblyInfoInputs.cache
+C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\obj\Debug\net8.0\ResetDatabase.AssemblyInfo.cs
+C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\obj\Debug\net8.0\ResetDatabase.csproj.CoreCompileInputs.cache
+C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\obj\Debug\net8.0\ResetDatabase.dll
+C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\obj\Debug\net8.0\refint\ResetDatabase.dll
+C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\obj\Debug\net8.0\ResetDatabase.pdb

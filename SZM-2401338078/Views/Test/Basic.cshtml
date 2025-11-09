@@ -1,0 +1,44 @@
+@{ Layout = null; }
+<!DOCTYPE html>
+<html>
+<head>
+    <title>基础测试页面</title>
+    <style>
+        body { 
+            background-color: white; 
+            color: black; 
+            font-family: Arial, sans-serif;
+            padding: 30px;
+            font-size: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #f8f9fa;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        h1 { color: #28a745; }
+        p { margin-bottom: 20px; }
+        .highlight { 
+            background-color: #ffc107; 
+            padding: 10px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎉 基础测试页面</h1>
+        <p>这是一个完全独立的测试页面，<strong>不使用</strong>任何布局文件。</p>
+        <div class="highlight">
+            如果您能看到此内容，说明MVC框架能够正确处理基本的控制器和视图请求。
+        </div>
+        <p>当前服务器时间: @DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss.fff")</p>
+        <p>控制器: Test</p>
+        <p>操作方法: Basic</p>
+    </div>
+</body>
+</html>

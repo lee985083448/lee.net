@@ -1,0 +1,59 @@
+@model SZM_2401338078.Models.Merchant
+@{ Layout = "~/Views/Shared/_Layout.cshtml"; }
+
+<h1>商户详情</h1>
+
+<div class="card">
+    <div class="card-header bg-primary text-white">
+        <h2>@Model.Name 的详细信息</h2>
+    </div>
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-3">ID:</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Id)</dd>
+
+            <dt class="col-sm-3">商户名称:</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Name)</dd>
+
+            <dt class="col-sm-3">负责人:</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.ContactPerson)</dd>
+
+            <dt class="col-sm-3">联系电话:</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.PhoneNumber)</dd>
+
+            <dt class="col-sm-3">邮箱:</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Email)</dd>
+
+            <dt class="col-sm-3">营业时间:</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.BusinessHours)</dd>
+
+            <dt class="col-sm-3">地址:</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Address)</dd>
+
+            <dt class="col-sm-3">状态:</dt>
+            <dd class="col-sm-9">
+                <span class="badge badge-@(Model.Status == "Active" ? "success" : Model.Status == "Inactive" ? "danger" : "warning")">
+                    @(Model.Status == "Active" ? "营业中" : Model.Status == "Inactive" ? "已关闭" : "待审核")
+                </span>
+            </dd>
+
+            <!-- 移除创建时间行，因为Merchant模型中不存在CreatedAt属性 -->
+        </dl>
+    </div>
+    <div class="card-footer">
+        @Html.ActionLink("返回列表", "Index", null, new { @class = "btn btn-primary" })
+        @Html.ActionLink("编辑", "Edit", new { id = Model.Id }, new { @class = "btn btn-warning" })
+        <a href="javascript:history.back()" class="btn btn-secondary">返回上一页</a>
+    </div>
+</div>
+
+<!-- 演示分部视图的使用 -->
+<div class="mt-4">
+    @await Html.PartialAsync("_MerchantActionsPartial", Model)
+</div>
+
+@section Scripts {
+    <script>
+        console.log('查看商户详情:', @Model.Id);
+    </script>
+}

@@ -1,0 +1,81 @@
+@{ Layout = "~/Views/Shared/_Layout.cshtml"; }
+
+<h1>商户管理</h1>
+
+<p class="text-muted">管理系统中的所有餐饮商户</p>
+
+<table class="table table-hover">
+    <thead class="thead-success">
+        <tr>
+            <th>ID</th>
+            <th>商户名称</th>
+            <th>负责人</th>
+            <th>联系电话</th>
+            <th>经营范围</th>
+            <th>状态</th>
+            <th>操作</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model != null && Model.Count > 0)
+        {
+            @foreach (var merchant in Model)
+            {
+                <tr>
+                    <td>@merchant.Id</td>
+                    <td>@(merchant.Name ?? "-")</td>
+                    <td>@(merchant.ContactPerson ?? "-")</td>
+                    <td>@(merchant.PhoneNumber ?? "-")</td>
+                    <td>@(merchant.BusinessScope ?? "-")</td>
+                    <td>
+                        <span class="badge badge-@(merchant.Status == "Active" ? "success" : merchant.Status == "Inactive" ? "danger" : "warning")">
+                            @(merchant.Status == "Active" ? "营业中" : merchant.Status == "Inactive" ? "已关闭" : "待审核")
+                        </span>
+                    </td>
+                    <td>
+                        <button class="btn btn-sm btn-outline-primary">编辑</button>
+                        <button class="btn btn-sm btn-outline-danger" 
+                                onclick="deleteMerchant(@merchant.Id, '@merchant.Name')">
+                            删除
+                        </button>
+                    </td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="7" class="text-center text-muted">暂无商户数据</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<div class="mt-4">
+    <a href="@Url.Action("Index", "Admin")" class="btn btn-secondary">返回控制台</a>
+</div>
+
+@section Scripts {
+    <script>
+        // 演示HttpDelete方法的使用
+        function deleteMerchant(merchantId, merchantName) {
+            if (confirm('确定要删除商户 "' + merchantName + '" 吗？')) {
+                $.ajax({
+                    url: '/admin/merchant/' + merchantId,
+                    type: 'DELETE',
+                    success: function(result) {
+                        if (result.success) {
+                            alert('商户删除成功！');
+                            location.reload();
+                        } else {
+                            alert('商户删除失败: ' + (result.message || '未知错误'));
+                        }
+                    },
+                    error: function(xhr, status, error) {
+                        alert('请求失败: ' + error);
+                    }
+                });
+            }
+        }
+    </script>
+}

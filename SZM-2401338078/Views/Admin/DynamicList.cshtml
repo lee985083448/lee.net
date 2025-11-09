@@ -1,0 +1,41 @@
+@model dynamic
+@{ Layout = "~/Views/Shared/_Layout.cshtml"; }
+
+<h1>动态列表视图</h1>
+
+<div class="alert alert-success">
+    <strong>视图类型:</strong> List
+    <p>这是通过DynamicView方法根据参数动态选择的列表视图</p>
+</div>
+
+<!-- 演示列表视图的样式 -->
+<div class="list-group">
+    <a href="#" class="list-group-item list-group-item-action">
+        <div class="d-flex w-100 justify-content-between">
+            <h5 class="mb-1">项目 1</h5>
+            <small>最新更新</small>
+        </div>
+        <p class="mb-1">这是项目1的描述内容，演示列表视图的样式。</p>
+        <small>次要信息</small>
+    </a>
+    <a href="#" class="list-group-item list-group-item-action">
+        <div class="d-flex w-100 justify-content-between">
+            <h5 class="mb-1">项目 2</h5>
+            <small>较早更新</small>
+        </div>
+        <p class="mb-1">这是项目2的描述内容，演示列表视图的样式。</p>
+        <small>次要信息</small>
+    </a>
+    <a href="#" class="list-group-item list-group-item-action">
+        <div class="d-flex w-100 justify-content-between">
+            <h5 class="mb-1">项目 3</h5>
+            <small>较早更新</small>
+        </div>
+        <p class="mb-1">这是项目3的描述内容，演示列表视图的样式。</p>
+        <small>次要信息</small>
+    </a>
+</div>
+
+<div class="mt-4">
+    @Html.ActionLink("返回管理员首页", "Index", "Admin", null, new { @class = "btn btn-primary" })
+</div>

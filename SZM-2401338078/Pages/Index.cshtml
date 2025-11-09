@@ -1,0 +1,58 @@
+@page
+@model IndexModel
+@{    
+    ViewData["Title"] = "数据演示功能主页";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <h1 class="text-center display-4 mb-5">数据访问与验证演示系统</h1>
+            
+            <div class="card mb-4">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="card-title mb-0">数据演示功能列表</h5>
+                </div>
+                <div class="card-body">
+                    <ul class="list-group">
+                        <li class="list-group-item">
+                            <a href="/api/DataDemo/efcore" target="_blank" class="text-primary">
+                                EF Core 模型演示
+                            </a>
+                            <p class="text-muted small mt-1">展示EF Core的数据模型定义、CRUD操作、查询和迁移功能</p>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="/api/DataDemo/linq" target="_blank" class="text-primary">
+                                LINQ 数据模型演示
+                            </a>
+                            <p class="text-muted small mt-1">展示LINQ的基础查询、连接、聚合和不同数据源操作</p>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="/api/DataDemo/dapper" target="_blank" class="text-primary">
+                                Dapper 应用演示
+                            </a>
+                            <p class="text-muted small mt-1">展示Dapper ORM的基本查询、参数化查询和CRUD操作</p>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="/api/DataDemo/validation" target="_blank" class="text-primary">
+                                数据验证和数据注解演示
+                            </a>
+                            <p class="text-muted small mt-1">展示.NET数据注解验证功能和自定义验证器</p>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="/api/DataDemo/fluent" target="_blank" class="text-primary">
+                                Fluent 验证框架演示
+                            </a>
+                            <p class="text-muted small mt-1">展示FluentValidation框架的使用方法和自定义规则</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4">
+                <p>提示：点击上面的链接将会在新标签页中打开演示结果</p>
+                <p>您也可以访问 <a href="/swagger" target="_blank">Swagger文档</a> 查看所有API接口</p>
+            </div>
+        </div>
+    </div>
+</div>

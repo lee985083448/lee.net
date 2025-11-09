@@ -1,0 +1,33 @@
+@model dynamic
+@{ Layout = "~/Views/Shared/_Layout.cshtml"; }
+
+<h1>默认动态视图</h1>
+
+<div class="alert alert-warning">
+    <strong>视图类型:</strong> Default
+    <p>这是DynamicView方法的默认视图，当未指定有效的视图类型时显示</p>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <h5 class="card-title">默认视图内容</h5>
+        <p class="card-text">
+            您可以通过以下链接访问不同的视图类型：
+        </p>
+        <ul class="list-unstyled">
+            <li>
+                @Html.ActionLink("列表视图", "DynamicView", new { viewType = "list" }, new { @class = "text-primary" })
+            </li>
+            <li>
+                @Html.ActionLink("网格视图", "DynamicView", new { viewType = "grid" }, new { @class = "text-primary" })
+            </li>
+        </ul>
+        <p class="card-text mt-3">
+            此示例演示了如何在控制器中根据参数动态选择不同的视图进行渲染。
+        </p>
+    </div>
+</div>
+
+<div class="mt-4">
+    @Html.ActionLink("返回管理员首页", "Index", "Admin", null, new { @class = "btn btn-primary" })
+</div>

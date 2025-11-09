@@ -1,0 +1,1367 @@
+2025-09-29 12:54:57.401 +08:00 [INF] Starting web application
+2025-09-29 12:54:58.222 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 12:54:58.403 +08:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 12:54:58.415 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 12:54:58.454 +08:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5027: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: 通常每个套接字地址(协议/网络地址/端口)只允许使用一次。
+ ---> System.Net.Sockets.SocketException (10048): 通常每个套接字地址(协议/网络地址/端口)只允许使用一次。
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-09-29 12:54:58.466 +08:00 [FTL] Application terminated unexpectedly
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5027: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: 通常每个套接字地址(协议/网络地址/端口)只允许使用一次。
+ ---> System.Net.Sockets.SocketException (10048): 通常每个套接字地址(协议/网络地址/端口)只允许使用一次。
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+   at Microsoft.Extensions.Hosting.Internal.Host.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.Run(IHost host)
+   at Program.<>c__DisplayClass0_0.<<<Main>$>g__MainAsync|0>d.MoveNext() in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 198
+2025-09-29 12:58:38.558 +08:00 [INF] Starting web application
+2025-09-29 12:58:39.392 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 12:58:39.568 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 12:58:39.579 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 12:58:39.615 +08:00 [INF] Now listening on: http://localhost:5028
+2025-09-29 12:58:39.618 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 12:58:39.619 +08:00 [INF] Hosting environment: Development
+2025-09-29 12:58:39.623 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 12:58:59.355 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/Login?ide_webview_request_time=1759121939313 - null null
+2025-09-29 12:58:59.363 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 12:58:59.396 +08:00 [INF] Incoming request: GET /Login from ::1
+2025-09-29 12:58:59.412 +08:00 [INF] Executing endpoint '/Login'
+2025-09-29 12:58:59.435 +08:00 [INF] Route matched with {page = "/Login", action = "", controller = ""}. Executing page /Login
+2025-09-29 12:58:59.456 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginModel.OnGet - ModelState is "Valid"
+2025-09-29 12:58:59.459 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 12:58:59.462 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 12:58:59.463 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 12:58:59.526 +08:00 [INF] Executed page /Login in 87.7159ms
+2025-09-29 12:58:59.529 +08:00 [INF] Executed endpoint '/Login'
+2025-09-29 12:58:59.530 +08:00 [INF] Outgoing response: 200 for GET /Login took 135ms
+2025-09-29 12:58:59.535 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/Login?ide_webview_request_time=1759121939313 - 200 null text/html; charset=utf-8 181.2061ms
+2025-09-29 12:58:59.552 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/css/site.css - null null
+2025-09-29 12:58:59.552 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2025-09-29 12:58:59.553 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/lib/jquery/dist/jquery.min.js - null null
+2025-09-29 12:58:59.553 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2025-09-29 12:58:59.553 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/js/site.js - null null
+2025-09-29 12:58:59.562 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2025-09-29 12:58:59.562 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\wwwroot\lib\jquery\dist\jquery.min.js'
+2025-09-29 12:58:59.562 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\wwwroot\css\site.css'
+2025-09-29 12:58:59.563 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2025-09-29 12:58:59.565 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\wwwroot\js\site.js'
+2025-09-29 12:58:59.566 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/lib/bootstrap/dist/css/bootstrap.min.css - 200 162720 text/css 13.931ms
+2025-09-29 12:58:59.567 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/lib/jquery/dist/jquery.min.js - 200 89501 text/javascript 14.083ms
+2025-09-29 12:58:59.568 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/css/site.css - 200 362 text/css 15.8449ms
+2025-09-29 12:58:59.569 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78468 text/javascript 16.2369ms
+2025-09-29 12:58:59.570 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/js/site.js - 200 231 text/javascript 16.9389ms
+2025-09-29 12:58:59.619 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/@vite/client - null null
+2025-09-29 12:58:59.623 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 12:58:59.625 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 2ms
+2025-09-29 12:58:59.627 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/@vite/client - 401 null null 8.2117ms
+2025-09-29 13:01:20.286 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5028/api/Auth/login - application/json 59
+2025-09-29 13:01:20.290 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 13:01:20.292 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 13:01:20.299 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 13:01:20.390 +08:00 [INF] Executed DbCommand (16ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 13:01:20.439 +08:00 [INF] User admin logged in successfully
+2025-09-29 13:01:20.443 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SZM-2401338078, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-29 13:01:20.450 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 149.2919ms
+2025-09-29 13:01:20.452 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 13:01:20.453 +08:00 [INF] Outgoing response: 200 for POST /api/Auth/login took 163ms
+2025-09-29 13:01:20.458 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5028/api/Auth/login - 200 null application/json; charset=utf-8 171.9734ms
+2025-09-29 20:25:58.323 +08:00 [INF] Starting web application
+2025-09-29 20:25:59.221 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 20:25:59.415 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 20:25:59.427 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 20:25:59.471 +08:00 [INF] Now listening on: http://localhost:5028
+2025-09-29 20:25:59.473 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 20:25:59.475 +08:00 [INF] Hosting environment: Development
+2025-09-29 20:25:59.476 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 20:26:18.424 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/Login?ide_webview_request_time=1759121939313 - null null
+2025-09-29 20:26:18.430 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 20:26:18.474 +08:00 [INF] Incoming request: GET /Login from ::1
+2025-09-29 20:26:18.498 +08:00 [INF] Executing endpoint '/Login'
+2025-09-29 20:26:18.522 +08:00 [INF] Route matched with {page = "/Login", action = "", controller = ""}. Executing page /Login
+2025-09-29 20:26:18.542 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginModel.OnGet - ModelState is "Valid"
+2025-09-29 20:26:18.543 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 20:26:18.547 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 20:26:18.548 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 20:26:18.594 +08:00 [INF] Executed page /Login in 67.9282ms
+2025-09-29 20:26:18.596 +08:00 [INF] Executed endpoint '/Login'
+2025-09-29 20:26:18.597 +08:00 [INF] Outgoing response: 200 for GET /Login took 125ms
+2025-09-29 20:26:18.603 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/Login?ide_webview_request_time=1759121939313 - 200 null text/html; charset=utf-8 179.2975ms
+2025-09-29 20:26:18.620 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/css/site.css - null null
+2025-09-29 20:26:18.620 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2025-09-29 20:26:18.620 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/lib/jquery/dist/jquery.min.js - null null
+2025-09-29 20:26:18.621 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2025-09-29 20:26:18.621 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/js/site.js - null null
+2025-09-29 20:26:18.626 +08:00 [INF] The file /lib/bootstrap/dist/css/bootstrap.min.css was not modified
+2025-09-29 20:26:18.626 +08:00 [INF] The file /css/site.css was not modified
+2025-09-29 20:26:18.628 +08:00 [INF] The file /lib/jquery/dist/jquery.min.js was not modified
+2025-09-29 20:26:18.630 +08:00 [INF] The file /lib/bootstrap/dist/js/bootstrap.bundle.min.js was not modified
+2025-09-29 20:26:18.632 +08:00 [INF] The file /js/site.js was not modified
+2025-09-29 20:26:18.633 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/lib/bootstrap/dist/css/bootstrap.min.css - 304 null text/css 12.5188ms
+2025-09-29 20:26:18.634 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/css/site.css - 304 null text/css 13.237ms
+2025-09-29 20:26:18.634 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/lib/jquery/dist/jquery.min.js - 304 null text/javascript 13.9668ms
+2025-09-29 20:26:18.636 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 304 null text/javascript 14.7081ms
+2025-09-29 20:26:18.637 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/js/site.js - 304 null text/javascript 15.8054ms
+2025-09-29 20:26:18.702 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/@vite/client - null null
+2025-09-29 20:26:18.707 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 20:26:18.708 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 20:26:18.710 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/@vite/client - 401 null null 7.5927ms
+2025-09-29 20:28:47.205 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/Login?ide_webview_request_time=1759121939313 - null null
+2025-09-29 20:28:47.211 +08:00 [INF] Incoming request: GET /Login from ::1
+2025-09-29 20:28:47.214 +08:00 [INF] Executing endpoint '/Login'
+2025-09-29 20:28:47.217 +08:00 [INF] Route matched with {page = "/Login", action = "", controller = ""}. Executing page /Login
+2025-09-29 20:28:47.221 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginModel.OnGet - ModelState is "Valid"
+2025-09-29 20:28:47.225 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 20:28:47.226 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 20:28:47.227 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 20:28:47.233 +08:00 [INF] Executed page /Login in 14.4309ms
+2025-09-29 20:28:47.236 +08:00 [INF] Executed endpoint '/Login'
+2025-09-29 20:28:47.237 +08:00 [INF] Outgoing response: 200 for GET /Login took 26ms
+2025-09-29 20:28:47.239 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/Login?ide_webview_request_time=1759121939313 - 200 null text/html; charset=utf-8 34.5059ms
+2025-09-29 20:28:47.519 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/@vite/client - null null
+2025-09-29 20:28:47.522 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 20:28:47.524 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 20:28:47.526 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/@vite/client - 401 null null 6.6467ms
+2025-09-29 20:28:54.471 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5028/api/Auth/login - application/json 59
+2025-09-29 20:28:54.473 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 20:28:54.475 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 20:28:54.482 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 20:28:54.567 +08:00 [INF] Executed DbCommand (15ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 20:28:54.613 +08:00 [INF] User admin logged in successfully
+2025-09-29 20:28:54.616 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SZM-2401338078, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-29 20:28:54.624 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 140.7018ms
+2025-09-29 20:28:54.626 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 20:28:54.628 +08:00 [INF] Outgoing response: 200 for POST /api/Auth/login took 154ms
+2025-09-29 20:28:54.632 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5028/api/Auth/login - 200 null application/json; charset=utf-8 160.9208ms
+2025-09-29 20:35:50.206 +08:00 [INF] Starting web application
+2025-09-29 20:35:51.147 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 20:35:51.351 +08:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 20:35:51.364 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 20:35:51.401 +08:00 [INF] Now listening on: http://localhost:5028
+2025-09-29 20:35:51.403 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 20:35:51.404 +08:00 [INF] Hosting environment: Development
+2025-09-29 20:35:51.404 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 20:36:11.354 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/Login?ide_webview_request_time=1759121939313 - null null
+2025-09-29 20:36:11.359 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 20:36:11.409 +08:00 [INF] Incoming request: GET /Login from ::1
+2025-09-29 20:36:11.429 +08:00 [INF] Executing endpoint '/Login'
+2025-09-29 20:36:11.452 +08:00 [INF] Route matched with {page = "/Login", action = "", controller = ""}. Executing page /Login
+2025-09-29 20:36:11.469 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginModel.OnGet - ModelState is "Valid"
+2025-09-29 20:36:11.472 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 20:36:11.476 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 20:36:11.477 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 20:36:11.530 +08:00 [INF] Executed page /Login in 74.1533ms
+2025-09-29 20:36:11.532 +08:00 [INF] Executed endpoint '/Login'
+2025-09-29 20:36:11.534 +08:00 [INF] Outgoing response: 200 for GET /Login took 126ms
+2025-09-29 20:36:11.537 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/Login?ide_webview_request_time=1759121939313 - 200 null text/html; charset=utf-8 184.7489ms
+2025-09-29 20:36:11.630 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/@vite/client - null null
+2025-09-29 20:36:11.634 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 20:36:11.636 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 20:36:11.638 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/@vite/client - 401 null null 8.2985ms
+2025-09-29 20:36:19.949 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5028/api/Auth/login - application/json 59
+2025-09-29 20:36:19.952 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 20:36:19.954 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 20:36:19.962 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 20:36:20.050 +08:00 [INF] Executed DbCommand (18ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 20:36:20.099 +08:00 [INF] User admin logged in successfully
+2025-09-29 20:36:20.103 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SZM-2401338078, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-29 20:36:20.111 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 147.5603ms
+2025-09-29 20:36:20.113 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 20:36:20.115 +08:00 [INF] Outgoing response: 200 for POST /api/Auth/login took 162ms
+2025-09-29 20:36:20.119 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5028/api/Auth/login - 200 null application/json; charset=utf-8 170.7161ms
+2025-09-29 20:37:05.996 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5028/api/Auth/login - application/json 59
+2025-09-29 20:37:05.999 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 20:37:06.001 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 20:37:06.002 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 20:37:06.045 +08:00 [INF] Executed DbCommand (0ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 20:37:06.047 +08:00 [INF] User admin logged in successfully
+2025-09-29 20:37:06.049 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SZM-2401338078, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-29 20:37:06.051 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 47.1412ms
+2025-09-29 20:37:06.052 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 20:37:06.053 +08:00 [INF] Outgoing response: 200 for POST /api/Auth/login took 54ms
+2025-09-29 20:37:06.055 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5028/api/Auth/login - 200 null application/json; charset=utf-8 59.2429ms
+2025-09-29 20:40:55.542 +08:00 [INF] Starting web application
+2025-09-29 20:40:56.488 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 20:40:56.688 +08:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 20:40:56.700 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 20:40:56.737 +08:00 [INF] Now listening on: http://localhost:5028
+2025-09-29 20:40:56.739 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 20:40:56.740 +08:00 [INF] Hosting environment: Development
+2025-09-29 20:40:56.741 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 20:41:13.832 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/Login?ide_webview_request_time=1759121939313 - null null
+2025-09-29 20:41:13.837 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 20:41:13.880 +08:00 [INF] Incoming request: GET /Login from ::1
+2025-09-29 20:41:13.902 +08:00 [INF] Executing endpoint '/Login'
+2025-09-29 20:41:13.922 +08:00 [INF] Route matched with {page = "/Login", action = "", controller = ""}. Executing page /Login
+2025-09-29 20:41:13.942 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginModel.OnGet - ModelState is "Valid"
+2025-09-29 20:41:13.944 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 20:41:13.947 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 20:41:13.949 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 20:41:14.023 +08:00 [INF] Executed page /Login in 95.9589ms
+2025-09-29 20:41:14.026 +08:00 [INF] Executed endpoint '/Login'
+2025-09-29 20:41:14.027 +08:00 [INF] Outgoing response: 200 for GET /Login took 148ms
+2025-09-29 20:41:14.032 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/Login?ide_webview_request_time=1759121939313 - 200 null text/html; charset=utf-8 200.6376ms
+2025-09-29 20:41:14.130 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/@vite/client - null null
+2025-09-29 20:41:14.134 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 20:41:14.136 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 2ms
+2025-09-29 20:41:14.139 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/@vite/client - 401 null null 8.9355ms
+2025-09-29 20:42:13.223 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5028/api/Auth/login - application/json 59
+2025-09-29 20:42:13.227 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 20:42:13.228 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 20:42:13.236 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 20:42:13.327 +08:00 [INF] Executed DbCommand (17ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 20:42:13.375 +08:00 [INF] User admin logged in successfully
+2025-09-29 20:42:13.379 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SZM-2401338078, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-29 20:42:13.387 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 148.9002ms
+2025-09-29 20:42:13.389 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 20:42:13.391 +08:00 [INF] Outgoing response: 200 for POST /api/Auth/login took 164ms
+2025-09-29 20:42:13.395 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5028/api/Auth/login - 200 null application/json; charset=utf-8 172.5092ms
+2025-09-29 20:42:14.404 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/LoginSuccess - null null
+2025-09-29 20:42:14.408 +08:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-09-29 20:42:14.412 +08:00 [INF] AuthenticationScheme: Bearer was challenged.
+2025-09-29 20:42:14.413 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/LoginSuccess - 401 0 null 9.4458ms
+2025-09-29 20:42:14.429 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/@vite/client - null null
+2025-09-29 20:42:14.431 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 20:42:14.432 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 20:42:14.434 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/@vite/client - 401 null null 5.0966ms
+2025-09-29 20:46:11.594 +08:00 [INF] Starting web application
+2025-09-29 20:46:12.520 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 20:46:12.731 +08:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 20:46:12.744 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 20:46:12.782 +08:00 [INF] Now listening on: http://localhost:5028
+2025-09-29 20:46:12.784 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 20:46:12.785 +08:00 [INF] Hosting environment: Development
+2025-09-29 20:46:12.786 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 20:49:36.702 +08:00 [INF] Starting web application
+2025-09-29 20:49:37.655 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 20:49:37.854 +08:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 20:49:37.868 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 20:49:37.914 +08:00 [INF] Now listening on: http://localhost:5028
+2025-09-29 20:49:37.916 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 20:49:37.917 +08:00 [INF] Hosting environment: Development
+2025-09-29 20:49:37.918 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 20:49:58.933 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/LoginSuccess - null null
+2025-09-29 20:49:58.939 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 20:49:59.019 +08:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-09-29 20:49:59.028 +08:00 [INF] AuthenticationScheme: Bearer was challenged.
+2025-09-29 20:49:59.038 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/LoginSuccess - 401 0 null 103.9882ms
+2025-09-29 20:49:59.198 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/@vite/client - null null
+2025-09-29 20:49:59.206 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 20:49:59.211 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 6ms
+2025-09-29 20:49:59.214 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/@vite/client - 401 null null 15.0757ms
+2025-09-29 20:52:08.560 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/ - null null
+2025-09-29 20:52:08.565 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 20:52:08.567 +08:00 [INF] Outgoing response: 302 for GET / took 2ms
+2025-09-29 20:52:08.570 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/ - 302 0 null 10.2158ms
+2025-09-29 20:52:08.575 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/index.html - null null
+2025-09-29 20:52:08.579 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 20:52:08.637 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 58ms
+2025-09-29 20:52:08.639 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/index.html - 200 null text/html;charset=utf-8 64.5984ms
+2025-09-29 20:52:08.648 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/swagger-ui.css - null null
+2025-09-29 20:52:08.650 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/swagger-ui-bundle.js - null null
+2025-09-29 20:52:08.651 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/swagger-ui-standalone-preset.js - null null
+2025-09-29 20:52:08.652 +08:00 [INF] Incoming request: GET /swagger/swagger-ui.css from ::1
+2025-09-29 20:52:08.654 +08:00 [INF] Incoming request: GET /swagger/swagger-ui-bundle.js from ::1
+2025-09-29 20:52:08.657 +08:00 [INF] Incoming request: GET /swagger/swagger-ui-standalone-preset.js from ::1
+2025-09-29 20:52:08.674 +08:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-09-29 20:52:08.674 +08:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-09-29 20:52:08.677 +08:00 [INF] Outgoing response: 200 for GET /swagger/swagger-ui-standalone-preset.js took 20ms
+2025-09-29 20:52:08.678 +08:00 [INF] Outgoing response: 200 for GET /swagger/swagger-ui.css took 26ms
+2025-09-29 20:52:08.679 +08:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-09-29 20:52:08.683 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/swagger-ui-standalone-preset.js - 200 312163 text/javascript 32.0665ms
+2025-09-29 20:52:08.684 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/swagger-ui.css - 200 144929 text/css 36.292ms
+2025-09-29 20:52:08.685 +08:00 [INF] Outgoing response: 200 for GET /swagger/swagger-ui-bundle.js took 31ms
+2025-09-29 20:52:08.694 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/swagger-ui-bundle.js - 200 1061536 text/javascript 44.5486ms
+2025-09-29 20:52:08.824 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - null null
+2025-09-29 20:52:08.827 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 20:52:08.837 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/favicon-32x32.png - null null
+2025-09-29 20:52:08.840 +08:00 [INF] Incoming request: GET /swagger/favicon-32x32.png from ::1
+2025-09-29 20:52:08.842 +08:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-09-29 20:52:08.843 +08:00 [INF] Outgoing response: 200 for GET /swagger/favicon-32x32.png took 3ms
+2025-09-29 20:52:08.846 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/favicon-32x32.png - 200 628 image/png 8.2895ms
+2025-09-29 20:52:08.915 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 87ms
+2025-09-29 20:52:08.917 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 93.328ms
+2025-09-29 20:55:06.559 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5028/api/Auth/login - application/json 71
+2025-09-29 20:55:06.562 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 20:55:06.564 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 20:55:06.578 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 20:55:06.680 +08:00 [INF] Executed DbCommand (15ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 20:55:06.726 +08:00 [INF] User admin logged in successfully
+2025-09-29 20:55:06.730 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SZM-2401338078, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-29 20:55:06.737 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 156.063ms
+2025-09-29 20:55:06.739 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 20:55:06.740 +08:00 [INF] Outgoing response: 200 for POST /api/Auth/login took 177ms
+2025-09-29 20:55:06.743 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5028/api/Auth/login - 200 null application/json; charset=utf-8 183.8016ms
+2025-09-29 20:56:33.142 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/.well-known/appspecific/com.chrome.devtools.json - null null
+2025-09-29 20:56:33.146 +08:00 [INF] Incoming request: GET /.well-known/appspecific/com.chrome.devtools.json from ::1
+2025-09-29 20:56:33.148 +08:00 [INF] Outgoing response: 401 for GET /.well-known/appspecific/com.chrome.devtools.json took 2ms
+2025-09-29 20:56:33.151 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/.well-known/appspecific/com.chrome.devtools.json - 401 null null 8.1888ms
+2025-09-29 20:56:37.600 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/api/Auth/login - null null
+2025-09-29 20:56:37.603 +08:00 [INF] Incoming request: GET /api/Auth/login from ::1
+2025-09-29 20:56:37.604 +08:00 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2025-09-29 20:56:37.605 +08:00 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2025-09-29 20:56:37.606 +08:00 [INF] Outgoing response: 405 for GET /api/Auth/login took 3ms
+2025-09-29 20:56:37.608 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/api/Auth/login - 405 0 null 7.892ms
+2025-09-29 20:56:39.097 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/api/Auth/login - null null
+2025-09-29 20:56:39.100 +08:00 [INF] Incoming request: GET /api/Auth/login from ::1
+2025-09-29 20:56:39.101 +08:00 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2025-09-29 20:56:39.102 +08:00 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2025-09-29 20:56:39.103 +08:00 [INF] Outgoing response: 405 for GET /api/Auth/login took 3ms
+2025-09-29 20:56:39.105 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/api/Auth/login - 405 0 null 7.0705ms
+2025-09-29 20:56:39.653 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/api/Auth/login - null null
+2025-09-29 20:56:39.656 +08:00 [INF] Incoming request: GET /api/Auth/login from ::1
+2025-09-29 20:56:39.657 +08:00 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2025-09-29 20:56:39.658 +08:00 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2025-09-29 20:56:39.659 +08:00 [INF] Outgoing response: 405 for GET /api/Auth/login took 3ms
+2025-09-29 20:56:39.661 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/api/Auth/login - 405 0 null 7.9531ms
+2025-09-29 20:56:40.142 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/api/Auth/login - null null
+2025-09-29 20:56:40.144 +08:00 [INF] Incoming request: GET /api/Auth/login from ::1
+2025-09-29 20:56:40.145 +08:00 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2025-09-29 20:56:40.146 +08:00 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2025-09-29 20:56:40.147 +08:00 [INF] Outgoing response: 405 for GET /api/Auth/login took 2ms
+2025-09-29 20:56:40.148 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/api/Auth/login - 405 0 null 6.7618ms
+2025-09-29 20:56:40.295 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/api/Auth/login - null null
+2025-09-29 20:56:40.297 +08:00 [INF] Incoming request: GET /api/Auth/login from ::1
+2025-09-29 20:56:40.298 +08:00 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2025-09-29 20:56:40.299 +08:00 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2025-09-29 20:56:40.300 +08:00 [INF] Outgoing response: 405 for GET /api/Auth/login took 2ms
+2025-09-29 20:56:40.302 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/api/Auth/login - 405 0 null 6.8617ms
+2025-09-29 20:56:53.065 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/ - null null
+2025-09-29 20:56:53.067 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 20:56:53.069 +08:00 [INF] Outgoing response: 302 for GET / took 1ms
+2025-09-29 20:56:53.071 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/ - 302 0 null 5.9539ms
+2025-09-29 20:56:53.075 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/index.html - null null
+2025-09-29 20:56:53.077 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 20:56:53.079 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 1ms
+2025-09-29 20:56:53.081 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/index.html - 200 null text/html;charset=utf-8 6.1701ms
+2025-09-29 20:56:53.197 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - null null
+2025-09-29 20:56:53.200 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 20:56:53.215 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 15ms
+2025-09-29 20:56:53.217 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 20.4709ms
+2025-09-29 20:58:34.053 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/?ide_webview_request_time=1759150714045 - null null
+2025-09-29 20:58:34.055 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 20:58:34.056 +08:00 [INF] Outgoing response: 302 for GET / took 1ms
+2025-09-29 20:58:34.058 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/?ide_webview_request_time=1759150714045 - 302 0 null 4.7358ms
+2025-09-29 20:58:34.060 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/index.html - null null
+2025-09-29 20:58:34.063 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 20:58:34.066 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 2ms
+2025-09-29 20:58:34.068 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/index.html - 200 null text/html;charset=utf-8 7.2067ms
+2025-09-29 20:58:34.187 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/swagger-ui.css - null null
+2025-09-29 20:58:34.188 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/swagger-ui-bundle.js - null null
+2025-09-29 20:58:34.188 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/swagger-ui-standalone-preset.js - null null
+2025-09-29 20:58:34.190 +08:00 [INF] Incoming request: GET /swagger/swagger-ui.css from ::1
+2025-09-29 20:58:34.192 +08:00 [INF] Incoming request: GET /swagger/swagger-ui-bundle.js from ::1
+2025-09-29 20:58:34.195 +08:00 [INF] Incoming request: GET /swagger/swagger-ui-standalone-preset.js from ::1
+2025-09-29 20:58:34.196 +08:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-09-29 20:58:34.199 +08:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-09-29 20:58:34.199 +08:00 [INF] Outgoing response: 200 for GET /swagger/swagger-ui.css took 9ms
+2025-09-29 20:58:34.201 +08:00 [INF] Outgoing response: 200 for GET /swagger/swagger-ui-standalone-preset.js took 6ms
+2025-09-29 20:58:34.203 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/swagger-ui.css - 200 144929 text/css 15.9079ms
+2025-09-29 20:58:34.204 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/swagger-ui-standalone-preset.js - 200 312163 text/javascript 16.3792ms
+2025-09-29 20:58:34.205 +08:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-09-29 20:58:34.212 +08:00 [INF] Outgoing response: 200 for GET /swagger/swagger-ui-bundle.js took 19ms
+2025-09-29 20:58:34.213 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/swagger-ui-bundle.js - 200 1061536 text/javascript 25.1442ms
+2025-09-29 20:58:34.456 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - null null
+2025-09-29 20:58:34.458 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 20:58:34.468 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 9ms
+2025-09-29 20:58:34.470 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.7025ms
+2025-09-29 20:58:34.472 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/@vite/client - null null
+2025-09-29 20:58:34.475 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 20:58:34.476 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 20:58:34.477 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/@vite/client - 401 null null 5.044ms
+2025-09-29 21:01:17.523 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/Login?ide_webview_request_time=1759150877519 - null null
+2025-09-29 21:01:17.525 +08:00 [INF] Incoming request: GET /Login from ::1
+2025-09-29 21:01:17.526 +08:00 [INF] Executing endpoint '/Login'
+2025-09-29 21:01:17.535 +08:00 [INF] Route matched with {page = "/Login", action = "", controller = ""}. Executing page /Login
+2025-09-29 21:01:17.546 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginModel.OnGet - ModelState is "Valid"
+2025-09-29 21:01:17.547 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 21:01:17.550 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 21:01:17.551 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 21:01:17.584 +08:00 [INF] Executed page /Login in 47.9541ms
+2025-09-29 21:01:17.586 +08:00 [INF] Executed endpoint '/Login'
+2025-09-29 21:01:17.587 +08:00 [INF] Outgoing response: 200 for GET /Login took 61ms
+2025-09-29 21:01:17.590 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/Login?ide_webview_request_time=1759150877519 - 200 null text/html; charset=utf-8 66.7746ms
+2025-09-29 21:01:17.666 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/@vite/client - null null
+2025-09-29 21:01:17.668 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 21:01:17.669 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 21:01:17.671 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/@vite/client - 401 null null 5.1489ms
+2025-09-29 21:03:43.220 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5028/api/Auth/login - application/json 59
+2025-09-29 21:03:43.223 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 21:03:43.225 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 21:03:43.226 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 21:03:43.291 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 21:03:43.295 +08:00 [INF] User admin logged in successfully
+2025-09-29 21:03:43.296 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SZM-2401338078, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-29 21:03:43.297 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 69.9278ms
+2025-09-29 21:03:43.299 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 21:03:43.300 +08:00 [INF] Outgoing response: 200 for POST /api/Auth/login took 76ms
+2025-09-29 21:03:43.302 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5028/api/Auth/login - 200 null application/json; charset=utf-8 81.3043ms
+2025-09-29 21:03:44.311 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/LoginSuccess - null null
+2025-09-29 21:03:44.314 +08:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-09-29 21:03:44.315 +08:00 [INF] AuthenticationScheme: Bearer was challenged.
+2025-09-29 21:03:44.316 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/LoginSuccess - 401 0 null 4.9225ms
+2025-09-29 21:03:44.334 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/@vite/client - null null
+2025-09-29 21:03:44.336 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 21:03:44.337 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 21:03:44.339 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/@vite/client - 401 null null 5.0752ms
+2025-09-29 21:18:27.450 +08:00 [INF] Starting web application
+2025-09-29 21:18:28.351 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 21:18:28.545 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 21:18:28.557 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 21:18:28.592 +08:00 [INF] Now listening on: http://localhost:5028
+2025-09-29 21:18:28.593 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 21:18:28.594 +08:00 [INF] Hosting environment: Development
+2025-09-29 21:18:28.595 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 21:18:49.655 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/LoginSuccess - null null
+2025-09-29 21:18:49.660 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 21:18:49.708 +08:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-09-29 21:18:49.712 +08:00 [INF] AuthenticationScheme: Bearer was challenged.
+2025-09-29 21:18:49.717 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/LoginSuccess - 401 0 null 62.4519ms
+2025-09-29 21:18:49.874 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/@vite/client - null null
+2025-09-29 21:18:49.881 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 21:18:49.885 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 5ms
+2025-09-29 21:18:49.887 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/@vite/client - 401 null null 13.0315ms
+2025-09-29 21:23:18.117 +08:00 [INF] Starting web application
+2025-09-29 21:23:19.057 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 21:23:19.250 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 21:23:19.262 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 21:23:19.296 +08:00 [INF] Now listening on: http://localhost:5028
+2025-09-29 21:23:19.298 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 21:23:19.298 +08:00 [INF] Hosting environment: Development
+2025-09-29 21:23:19.299 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 21:23:38.243 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/Login?ide_webview_request_time=1759152218218 - null null
+2025-09-29 21:23:38.249 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 21:23:38.283 +08:00 [INF] Incoming request: GET /Login from ::1
+2025-09-29 21:23:38.299 +08:00 [INF] Executing endpoint '/Login'
+2025-09-29 21:23:38.316 +08:00 [INF] Route matched with {page = "/Login", action = "", controller = ""}. Executing page /Login
+2025-09-29 21:23:38.330 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginModel.OnGet - ModelState is "Valid"
+2025-09-29 21:23:38.331 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 21:23:38.334 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 21:23:38.335 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 21:23:38.373 +08:00 [INF] Executed page /Login in 53.5701ms
+2025-09-29 21:23:38.375 +08:00 [INF] Executed endpoint '/Login'
+2025-09-29 21:23:38.376 +08:00 [INF] Outgoing response: 200 for GET /Login took 94ms
+2025-09-29 21:23:38.380 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/Login?ide_webview_request_time=1759152218218 - 200 null text/html; charset=utf-8 137.2684ms
+2025-09-29 21:23:38.460 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/@vite/client - null null
+2025-09-29 21:23:38.465 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 21:23:38.466 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 21:23:38.468 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/@vite/client - 401 null null 8.2135ms
+2025-09-29 21:25:31.841 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5028/api/Auth/login - application/json 59
+2025-09-29 21:25:31.845 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 21:25:31.847 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 21:25:31.855 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 21:25:31.942 +08:00 [INF] Executed DbCommand (17ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 21:25:31.988 +08:00 [INF] User admin logged in successfully
+2025-09-29 21:25:31.991 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SZM-2401338078, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-29 21:25:31.999 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 141.9674ms
+2025-09-29 21:25:32.000 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 21:25:32.002 +08:00 [INF] Outgoing response: 200 for POST /api/Auth/login took 156ms
+2025-09-29 21:25:32.006 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5028/api/Auth/login - 200 null application/json; charset=utf-8 164.6132ms
+2025-09-29 21:25:32.510 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/LoginSuccess - null null
+2025-09-29 21:25:32.515 +08:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-09-29 21:25:32.517 +08:00 [INF] AuthenticationScheme: Bearer was challenged.
+2025-09-29 21:25:32.519 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/LoginSuccess - 401 0 null 8.867ms
+2025-09-29 21:25:32.536 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/@vite/client - null null
+2025-09-29 21:25:32.539 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 21:25:32.540 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 21:25:32.541 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/@vite/client - 401 null null 5.2266ms
+2025-09-29 21:31:14.146 +08:00 [INF] Starting web application
+2025-09-29 21:31:15.039 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 21:31:15.235 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 21:31:15.247 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 21:31:15.281 +08:00 [INF] Now listening on: http://localhost:5028
+2025-09-29 21:31:15.283 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 21:31:15.283 +08:00 [INF] Hosting environment: Development
+2025-09-29 21:31:15.284 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 21:31:30.369 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/LoginSuccess - null null
+2025-09-29 21:31:30.375 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 21:31:30.423 +08:00 [INF] Incoming request: GET /LoginSuccess from ::1
+2025-09-29 21:31:30.449 +08:00 [INF] Executing endpoint '/LoginSuccess'
+2025-09-29 21:31:30.464 +08:00 [INF] Route matched with {page = "/LoginSuccess", action = "", controller = ""}. Executing page /LoginSuccess
+2025-09-29 21:31:30.473 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginSuccessModel.OnGet - ModelState is "Valid"
+2025-09-29 21:31:30.482 +08:00 [WRN] 用户未认证，尝试从查询参数获取基本信息
+2025-09-29 21:31:30.485 +08:00 [INF] 使用默认/查询参数信息: WorkId=test001, UserName=测试用户, Role=测试角色
+2025-09-29 21:31:30.488 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 21:31:30.494 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 21:31:30.496 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 21:31:30.543 +08:00 [INF] Executed page /LoginSuccess in 74.7065ms
+2025-09-29 21:31:30.546 +08:00 [INF] Executed endpoint '/LoginSuccess'
+2025-09-29 21:31:30.547 +08:00 [INF] Outgoing response: 200 for GET /LoginSuccess took 124ms
+2025-09-29 21:31:30.552 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/LoginSuccess - 200 null text/html; charset=utf-8 183.6696ms
+2025-09-29 21:31:30.665 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/@vite/client - null null
+2025-09-29 21:31:30.669 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 21:31:30.671 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 21:31:30.673 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/@vite/client - 401 null null 8.5097ms
+2025-09-29 21:33:47.502 +08:00 [INF] Starting web application
+2025-09-29 21:33:48.389 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 21:33:48.584 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 21:33:48.597 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 21:33:48.633 +08:00 [INF] Now listening on: http://localhost:5028
+2025-09-29 21:33:48.635 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 21:33:48.636 +08:00 [INF] Hosting environment: Development
+2025-09-29 21:33:48.636 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 21:34:04.536 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/LoginSuccess - null null
+2025-09-29 21:34:04.542 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 21:34:04.584 +08:00 [INF] Incoming request: GET /LoginSuccess from ::1
+2025-09-29 21:34:04.605 +08:00 [INF] Executing endpoint '/LoginSuccess'
+2025-09-29 21:34:04.619 +08:00 [INF] Route matched with {page = "/LoginSuccess", action = "", controller = ""}. Executing page /LoginSuccess
+2025-09-29 21:34:04.627 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginSuccessModel.OnGet - ModelState is "Valid"
+2025-09-29 21:34:04.634 +08:00 [WRN] 用户未认证，尝试从查询参数获取基本信息
+2025-09-29 21:34:04.635 +08:00 [INF] 使用默认/查询参数信息: WorkId=test001, UserName=测试用户, Role=测试角色
+2025-09-29 21:34:04.637 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 21:34:04.641 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 21:34:04.643 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 21:34:04.685 +08:00 [INF] Executed page /LoginSuccess in 61.7ms
+2025-09-29 21:34:04.687 +08:00 [INF] Executed endpoint '/LoginSuccess'
+2025-09-29 21:34:04.688 +08:00 [INF] Outgoing response: 200 for GET /LoginSuccess took 106ms
+2025-09-29 21:34:04.693 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/LoginSuccess - 200 null text/html; charset=utf-8 157.4353ms
+2025-09-29 21:34:04.814 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/@vite/client - null null
+2025-09-29 21:34:04.818 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 21:34:04.820 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 21:34:04.822 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/@vite/client - 401 null null 7.9974ms
+2025-09-29 21:34:29.135 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/Index - null null
+2025-09-29 21:34:29.139 +08:00 [INF] Incoming request: GET /Index from ::1
+2025-09-29 21:34:29.141 +08:00 [INF] Outgoing response: 401 for GET /Index took 1ms
+2025-09-29 21:34:29.143 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/Index - 401 null null 7.4966ms
+2025-09-29 21:34:29.210 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/@vite/client - null null
+2025-09-29 21:34:29.212 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 21:34:29.214 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 21:34:29.216 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/@vite/client - 401 null null 5.9678ms
+2025-09-29 21:36:52.053 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/?ide_webview_request_time=1759153012048 - null null
+2025-09-29 21:36:52.055 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 21:36:52.056 +08:00 [INF] Outgoing response: 302 for GET / took 1ms
+2025-09-29 21:36:52.057 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/?ide_webview_request_time=1759153012048 - 302 0 null 4.5706ms
+2025-09-29 21:36:52.060 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/index.html - null null
+2025-09-29 21:36:52.062 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 21:36:52.098 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 36ms
+2025-09-29 21:36:52.100 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/index.html - 200 null text/html;charset=utf-8 40.161ms
+2025-09-29 21:36:52.337 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - null null
+2025-09-29 21:36:52.339 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 21:36:52.345 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/@vite/client - null null
+2025-09-29 21:36:52.347 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 21:36:52.349 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 21:36:52.350 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/@vite/client - 401 null null 5.2987ms
+2025-09-29 21:36:52.405 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 65ms
+2025-09-29 21:36:52.407 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 69.7126ms
+2025-09-29 21:36:59.631 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/login?ide_webview_request_time=1759153019628 - null null
+2025-09-29 21:36:59.633 +08:00 [INF] Incoming request: GET /login from ::1
+2025-09-29 21:36:59.634 +08:00 [INF] Executing endpoint '/Login'
+2025-09-29 21:36:59.643 +08:00 [INF] Route matched with {page = "/Login", action = "", controller = ""}. Executing page /Login
+2025-09-29 21:36:59.651 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginModel.OnGet - ModelState is "Valid"
+2025-09-29 21:36:59.652 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 21:36:59.653 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 21:36:59.654 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 21:36:59.663 +08:00 [INF] Executed page /Login in 18.2475ms
+2025-09-29 21:36:59.664 +08:00 [INF] Executed endpoint '/Login'
+2025-09-29 21:36:59.665 +08:00 [INF] Outgoing response: 200 for GET /login took 31ms
+2025-09-29 21:36:59.667 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/login?ide_webview_request_time=1759153019628 - 200 null text/html; charset=utf-8 35.7032ms
+2025-09-29 21:36:59.710 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/@vite/client - null null
+2025-09-29 21:36:59.713 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 21:36:59.714 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 21:36:59.716 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/@vite/client - 401 null null 5.0908ms
+2025-09-29 21:37:06.332 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5028/api/Auth/login - application/json 59
+2025-09-29 21:37:06.334 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 21:37:06.335 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 21:37:06.342 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 21:37:06.421 +08:00 [INF] Executed DbCommand (16ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 21:37:06.465 +08:00 [INF] User admin logged in successfully
+2025-09-29 21:37:06.469 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SZM-2401338078, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-29 21:37:06.474 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 130.5984ms
+2025-09-29 21:37:06.475 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 21:37:06.477 +08:00 [INF] Outgoing response: 200 for POST /api/Auth/login took 143ms
+2025-09-29 21:37:06.481 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5028/api/Auth/login - 200 null application/json; charset=utf-8 149.7199ms
+2025-09-29 21:37:06.983 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/LoginSuccess - null null
+2025-09-29 21:37:06.985 +08:00 [INF] Incoming request: GET /LoginSuccess from ::1
+2025-09-29 21:37:06.987 +08:00 [INF] Executing endpoint '/LoginSuccess'
+2025-09-29 21:37:06.988 +08:00 [INF] Route matched with {page = "/LoginSuccess", action = "", controller = ""}. Executing page /LoginSuccess
+2025-09-29 21:37:06.989 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginSuccessModel.OnGet - ModelState is "Valid"
+2025-09-29 21:37:06.990 +08:00 [WRN] 用户未认证，尝试从查询参数获取基本信息
+2025-09-29 21:37:06.990 +08:00 [INF] 使用默认/查询参数信息: WorkId=test001, UserName=测试用户, Role=测试角色
+2025-09-29 21:37:06.991 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 21:37:06.992 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 21:37:06.993 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 21:37:06.996 +08:00 [INF] Executed page /LoginSuccess in 7.5615ms
+2025-09-29 21:37:06.997 +08:00 [INF] Executed endpoint '/LoginSuccess'
+2025-09-29 21:37:06.998 +08:00 [INF] Outgoing response: 200 for GET /LoginSuccess took 12ms
+2025-09-29 21:37:07.000 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/LoginSuccess - 200 null text/html; charset=utf-8 17.1178ms
+2025-09-29 21:37:07.037 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/@vite/client - null null
+2025-09-29 21:37:07.039 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 21:37:07.040 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 21:37:07.042 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/@vite/client - 401 null null 4.8493ms
+2025-09-29 21:39:24.361 +08:00 [INF] Starting web application
+2025-09-29 21:39:25.259 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 21:39:25.453 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 21:39:25.466 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 21:39:25.502 +08:00 [INF] Now listening on: http://localhost:5028
+2025-09-29 21:39:25.504 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 21:39:25.505 +08:00 [INF] Hosting environment: Development
+2025-09-29 21:39:25.506 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 21:42:09.716 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/ - null null
+2025-09-29 21:42:09.724 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 21:42:09.767 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 21:42:09.772 +08:00 [INF] Outgoing response: 302 for GET / took 6ms
+2025-09-29 21:42:09.777 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/ - 302 0 null 62.7232ms
+2025-09-29 21:42:09.782 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/index.html - null null
+2025-09-29 21:42:09.788 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 21:42:09.856 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 68ms
+2025-09-29 21:42:09.859 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/index.html - 200 null text/html;charset=utf-8 76.2781ms
+2025-09-29 21:42:09.924 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - null null
+2025-09-29 21:42:09.929 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 21:42:10.019 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 89ms
+2025-09-29 21:42:10.021 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 96.8298ms
+2025-09-29 21:42:18.598 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/login - null null
+2025-09-29 21:42:18.604 +08:00 [INF] Incoming request: GET /login from ::1
+2025-09-29 21:42:18.608 +08:00 [INF] Executing endpoint '/Login'
+2025-09-29 21:42:18.623 +08:00 [INF] Route matched with {page = "/Login", action = "", controller = ""}. Executing page /Login
+2025-09-29 21:42:18.635 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginModel.OnGet - ModelState is "Valid"
+2025-09-29 21:42:18.636 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 21:42:18.639 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 21:42:18.640 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 21:42:18.680 +08:00 [INF] Executed page /Login in 53.059ms
+2025-09-29 21:42:18.681 +08:00 [INF] Executed endpoint '/Login'
+2025-09-29 21:42:18.682 +08:00 [INF] Outgoing response: 200 for GET /login took 78ms
+2025-09-29 21:42:18.685 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/login - 200 null text/html; charset=utf-8 87.035ms
+2025-09-29 21:42:18.707 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2025-09-29 21:42:18.707 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/css/site.css - null null
+2025-09-29 21:42:18.708 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2025-09-29 21:42:18.708 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/lib/jquery/dist/jquery.min.js - null null
+2025-09-29 21:42:18.710 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/js/site.js - null null
+2025-09-29 21:42:18.718 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2025-09-29 21:42:18.718 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2025-09-29 21:42:18.718 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\wwwroot\css\site.css'
+2025-09-29 21:42:18.720 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\wwwroot\lib\jquery\dist\jquery.min.js'
+2025-09-29 21:42:18.722 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\wwwroot\js\site.js'
+2025-09-29 21:42:18.723 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78468 text/javascript 14.2233ms
+2025-09-29 21:42:18.724 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/lib/bootstrap/dist/css/bootstrap.min.css - 200 162720 text/css 16.736ms
+2025-09-29 21:42:18.725 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/css/site.css - 200 362 text/css 17.8686ms
+2025-09-29 21:42:18.726 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/lib/jquery/dist/jquery.min.js - 200 89501 text/javascript 18.2172ms
+2025-09-29 21:42:18.727 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/js/site.js - 200 231 text/javascript 17.4388ms
+2025-09-29 21:42:18.749 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/favicon.ico - null null
+2025-09-29 21:42:18.753 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\wwwroot\favicon.ico'
+2025-09-29 21:42:18.755 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/favicon.ico - 200 5430 image/x-icon 6.1842ms
+2025-09-29 21:42:26.948 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5028/api/Auth/login - application/json 59
+2025-09-29 21:42:26.951 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 21:42:26.952 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 21:42:26.960 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 21:42:27.040 +08:00 [INF] Executed DbCommand (15ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 21:42:27.085 +08:00 [INF] User admin logged in successfully
+2025-09-29 21:42:27.089 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SZM-2401338078, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-29 21:42:27.094 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 132.179ms
+2025-09-29 21:42:27.095 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 21:42:27.097 +08:00 [INF] Outgoing response: 200 for POST /api/Auth/login took 145ms
+2025-09-29 21:42:27.101 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5028/api/Auth/login - 200 null application/json; charset=utf-8 152.4496ms
+2025-09-29 21:42:27.608 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/LoginSuccess? - null null
+2025-09-29 21:42:27.610 +08:00 [INF] Incoming request: GET /LoginSuccess from ::1
+2025-09-29 21:42:27.611 +08:00 [INF] Executing endpoint '/LoginSuccess'
+2025-09-29 21:42:27.615 +08:00 [INF] Route matched with {page = "/LoginSuccess", action = "", controller = ""}. Executing page /LoginSuccess
+2025-09-29 21:42:27.617 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginSuccessModel.OnGet - ModelState is "Valid"
+2025-09-29 21:42:27.621 +08:00 [WRN] 用户未认证，尝试从查询参数获取基本信息
+2025-09-29 21:42:27.622 +08:00 [INF] 使用默认/查询参数信息: WorkId=test001, UserName=测试用户, Role=测试角色
+2025-09-29 21:42:27.623 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 21:42:27.625 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 21:42:27.625 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 21:42:27.631 +08:00 [INF] Executed page /LoginSuccess in 14.3211ms
+2025-09-29 21:42:27.632 +08:00 [INF] Executed endpoint '/LoginSuccess'
+2025-09-29 21:42:27.633 +08:00 [INF] Outgoing response: 200 for GET /LoginSuccess took 23ms
+2025-09-29 21:42:27.635 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/LoginSuccess? - 200 null text/html; charset=utf-8 27.1913ms
+2025-09-29 21:42:34.959 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/Index - null null
+2025-09-29 21:42:34.961 +08:00 [INF] Incoming request: GET /Index from ::1
+2025-09-29 21:42:34.962 +08:00 [INF] Outgoing response: 401 for GET /Index took 1ms
+2025-09-29 21:42:34.964 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/Index - 401 null null 4.961ms
+2025-09-29 21:46:09.708 +08:00 [INF] Starting web application
+2025-09-29 21:46:10.598 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 21:46:10.801 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 21:46:10.813 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 21:46:10.850 +08:00 [INF] Now listening on: http://localhost:5028
+2025-09-29 21:46:10.852 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 21:46:10.853 +08:00 [INF] Hosting environment: Development
+2025-09-29 21:46:10.854 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 21:49:30.940 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/ - null null
+2025-09-29 21:49:30.947 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 21:49:30.990 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 21:49:30.994 +08:00 [INF] Outgoing response: 302 for GET / took 5ms
+2025-09-29 21:49:30.999 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/ - 302 0 null 60.0487ms
+2025-09-29 21:49:31.004 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/index.html - null null
+2025-09-29 21:49:31.009 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 21:49:31.072 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 62ms
+2025-09-29 21:49:31.075 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/index.html - 200 null text/html;charset=utf-8 70.7328ms
+2025-09-29 21:49:31.139 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - null null
+2025-09-29 21:49:31.144 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 21:49:31.238 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 94ms
+2025-09-29 21:49:31.241 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 101.3842ms
+2025-09-29 21:49:38.271 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/login - null null
+2025-09-29 21:49:38.273 +08:00 [INF] Incoming request: GET /login from ::1
+2025-09-29 21:49:38.275 +08:00 [INF] Executing endpoint '/Login'
+2025-09-29 21:49:38.290 +08:00 [INF] Route matched with {page = "/Login", action = "", controller = ""}. Executing page /Login
+2025-09-29 21:49:38.301 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginModel.OnGet - ModelState is "Valid"
+2025-09-29 21:49:38.303 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 21:49:38.306 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 21:49:38.307 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 21:49:38.344 +08:00 [INF] Executed page /Login in 51.1758ms
+2025-09-29 21:49:38.345 +08:00 [INF] Executed endpoint '/Login'
+2025-09-29 21:49:38.346 +08:00 [INF] Outgoing response: 200 for GET /login took 73ms
+2025-09-29 21:49:38.349 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/login - 200 null text/html; charset=utf-8 78.5132ms
+2025-09-29 21:49:45.421 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5028/api/Auth/login - application/json 59
+2025-09-29 21:49:45.423 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 21:49:45.425 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 21:49:45.432 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 21:49:45.513 +08:00 [INF] Executed DbCommand (16ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 21:49:45.558 +08:00 [INF] User admin logged in successfully
+2025-09-29 21:49:45.562 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SZM-2401338078, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-29 21:49:45.567 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 133.0623ms
+2025-09-29 21:49:45.568 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 21:49:45.570 +08:00 [INF] Outgoing response: 200 for POST /api/Auth/login took 146ms
+2025-09-29 21:49:45.574 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5028/api/Auth/login - 200 null application/json; charset=utf-8 153.3713ms
+2025-09-29 21:49:46.083 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/LoginSuccess? - null null
+2025-09-29 21:49:46.085 +08:00 [INF] Incoming request: GET /LoginSuccess from ::1
+2025-09-29 21:49:46.087 +08:00 [INF] Executing endpoint '/LoginSuccess'
+2025-09-29 21:49:46.090 +08:00 [INF] Route matched with {page = "/LoginSuccess", action = "", controller = ""}. Executing page /LoginSuccess
+2025-09-29 21:49:46.092 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginSuccessModel.OnGet - ModelState is "Valid"
+2025-09-29 21:49:46.096 +08:00 [WRN] 未获取到真实用户信息，使用默认模拟数据
+2025-09-29 21:49:46.097 +08:00 [INF] 使用默认模拟数据: WorkId=test001, UserName=测试用户, Role=测试角色
+2025-09-29 21:49:46.098 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 21:49:46.100 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 21:49:46.100 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 21:49:46.107 +08:00 [INF] Executed page /LoginSuccess in 15.5761ms
+2025-09-29 21:49:46.108 +08:00 [INF] Executed endpoint '/LoginSuccess'
+2025-09-29 21:49:46.109 +08:00 [INF] Outgoing response: 200 for GET /LoginSuccess took 23ms
+2025-09-29 21:49:46.111 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/LoginSuccess? - 200 null text/html; charset=utf-8 28.016ms
+2025-09-29 21:49:51.239 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/.well-known/appspecific/com.chrome.devtools.json - null null
+2025-09-29 21:49:51.243 +08:00 [INF] Incoming request: GET /.well-known/appspecific/com.chrome.devtools.json from ::1
+2025-09-29 21:49:51.245 +08:00 [INF] Outgoing response: 401 for GET /.well-known/appspecific/com.chrome.devtools.json took 2ms
+2025-09-29 21:49:51.247 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/.well-known/appspecific/com.chrome.devtools.json - 401 null null 8.2126ms
+2025-09-29 21:49:51.422 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2025-09-29 21:49:51.431 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2025-09-29 21:49:51.436 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2025-09-29 21:49:51.438 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 16.4322ms
+2025-09-29 21:49:51.441 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2025-09-29 21:49:51.443 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 12.6029ms
+2025-09-29 21:52:16.099 +08:00 [INF] Starting web application
+2025-09-29 21:52:17.008 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 21:52:17.206 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 21:52:17.218 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 21:52:17.253 +08:00 [INF] Now listening on: http://localhost:5028
+2025-09-29 21:52:17.255 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 21:52:17.256 +08:00 [INF] Hosting environment: Development
+2025-09-29 21:52:17.256 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 21:53:23.805 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/LoginSuccess? - null null
+2025-09-29 21:53:23.810 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 21:53:23.847 +08:00 [INF] Incoming request: GET /LoginSuccess from ::1
+2025-09-29 21:53:23.859 +08:00 [INF] Executing endpoint '/LoginSuccess'
+2025-09-29 21:53:23.869 +08:00 [INF] Route matched with {page = "/LoginSuccess", action = "", controller = ""}. Executing page /LoginSuccess
+2025-09-29 21:53:23.876 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginSuccessModel.OnGet - ModelState is "Valid"
+2025-09-29 21:53:23.881 +08:00 [WRN] 未获取到真实用户信息，使用默认模拟数据
+2025-09-29 21:53:23.882 +08:00 [INF] 使用默认模拟数据: WorkId=test001, UserName=测试用户, Role=测试角色
+2025-09-29 21:53:23.883 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 21:53:23.886 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 21:53:23.887 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 21:53:23.922 +08:00 [INF] Executed page /LoginSuccess in 49.6569ms
+2025-09-29 21:53:23.924 +08:00 [INF] Executed endpoint '/LoginSuccess'
+2025-09-29 21:53:23.925 +08:00 [INF] Outgoing response: 200 for GET /LoginSuccess took 83ms
+2025-09-29 21:53:23.929 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/LoginSuccess? - 200 null text/html; charset=utf-8 125.4032ms
+2025-09-29 21:53:23.940 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/.well-known/appspecific/com.chrome.devtools.json - null null
+2025-09-29 21:53:23.946 +08:00 [INF] Incoming request: GET /.well-known/appspecific/com.chrome.devtools.json from ::1
+2025-09-29 21:53:23.948 +08:00 [INF] Outgoing response: 401 for GET /.well-known/appspecific/com.chrome.devtools.json took 2ms
+2025-09-29 21:53:23.950 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/.well-known/appspecific/com.chrome.devtools.json - 401 null null 10.1266ms
+2025-09-29 21:53:24.664 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/LoginSuccess? - null null
+2025-09-29 21:53:24.668 +08:00 [INF] Incoming request: GET /LoginSuccess from ::1
+2025-09-29 21:53:24.670 +08:00 [INF] Executing endpoint '/LoginSuccess'
+2025-09-29 21:53:24.671 +08:00 [INF] Route matched with {page = "/LoginSuccess", action = "", controller = ""}. Executing page /LoginSuccess
+2025-09-29 21:53:24.673 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginSuccessModel.OnGet - ModelState is "Valid"
+2025-09-29 21:53:24.674 +08:00 [WRN] 未获取到真实用户信息，使用默认模拟数据
+2025-09-29 21:53:24.674 +08:00 [INF] 使用默认模拟数据: WorkId=test001, UserName=测试用户, Role=测试角色
+2025-09-29 21:53:24.676 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 21:53:24.677 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 21:53:24.677 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 21:53:24.682 +08:00 [INF] Executed page /LoginSuccess in 9.6408ms
+2025-09-29 21:53:24.683 +08:00 [INF] Executed endpoint '/LoginSuccess'
+2025-09-29 21:53:24.684 +08:00 [INF] Outgoing response: 200 for GET /LoginSuccess took 16ms
+2025-09-29 21:53:24.687 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/LoginSuccess? - 200 null text/html; charset=utf-8 22.4763ms
+2025-09-29 21:53:24.697 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/.well-known/appspecific/com.chrome.devtools.json - null null
+2025-09-29 21:53:24.701 +08:00 [INF] Incoming request: GET /.well-known/appspecific/com.chrome.devtools.json from ::1
+2025-09-29 21:53:24.703 +08:00 [INF] Outgoing response: 401 for GET /.well-known/appspecific/com.chrome.devtools.json took 1ms
+2025-09-29 21:53:24.705 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/.well-known/appspecific/com.chrome.devtools.json - 401 null null 7.0138ms
+2025-09-29 21:53:26.423 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/.well-known/appspecific/com.chrome.devtools.json - null null
+2025-09-29 21:53:26.426 +08:00 [INF] Incoming request: GET /.well-known/appspecific/com.chrome.devtools.json from ::1
+2025-09-29 21:53:26.428 +08:00 [INF] Outgoing response: 401 for GET /.well-known/appspecific/com.chrome.devtools.json took 1ms
+2025-09-29 21:53:26.430 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/.well-known/appspecific/com.chrome.devtools.json - 401 null null 6.9249ms
+2025-09-29 21:53:26.436 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/.well-known/appspecific/com.chrome.devtools.json - null null
+2025-09-29 21:53:26.439 +08:00 [INF] Incoming request: GET /.well-known/appspecific/com.chrome.devtools.json from ::1
+2025-09-29 21:53:26.441 +08:00 [INF] Outgoing response: 401 for GET /.well-known/appspecific/com.chrome.devtools.json took 1ms
+2025-09-29 21:53:26.443 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/.well-known/appspecific/com.chrome.devtools.json - 401 null null 6.7114ms
+2025-09-29 21:53:27.837 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5028/api/Auth/login - application/json 59
+2025-09-29 21:53:27.840 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 21:53:27.841 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 21:53:27.851 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 21:53:27.940 +08:00 [INF] Executed DbCommand (15ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 21:53:27.986 +08:00 [INF] User admin logged in successfully
+2025-09-29 21:53:27.990 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SZM-2401338078, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-29 21:53:27.997 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 144.6309ms
+2025-09-29 21:53:27.999 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 21:53:28.001 +08:00 [INF] Outgoing response: 200 for POST /api/Auth/login took 160ms
+2025-09-29 21:53:28.005 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5028/api/Auth/login - 200 null application/json; charset=utf-8 167.3744ms
+2025-09-29 21:53:28.536 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/LoginSuccess? - null null
+2025-09-29 21:53:28.538 +08:00 [INF] Incoming request: GET /LoginSuccess from ::1
+2025-09-29 21:53:28.540 +08:00 [INF] Executing endpoint '/LoginSuccess'
+2025-09-29 21:53:28.541 +08:00 [INF] Route matched with {page = "/LoginSuccess", action = "", controller = ""}. Executing page /LoginSuccess
+2025-09-29 21:53:28.542 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginSuccessModel.OnGet - ModelState is "Valid"
+2025-09-29 21:53:28.543 +08:00 [WRN] 未获取到真实用户信息，使用默认模拟数据
+2025-09-29 21:53:28.544 +08:00 [INF] 使用默认模拟数据: WorkId=test001, UserName=测试用户, Role=测试角色
+2025-09-29 21:53:28.545 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 21:53:28.546 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 21:53:28.546 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 21:53:28.549 +08:00 [INF] Executed page /LoginSuccess in 6.9357ms
+2025-09-29 21:53:28.550 +08:00 [INF] Executed endpoint '/LoginSuccess'
+2025-09-29 21:53:28.551 +08:00 [INF] Outgoing response: 200 for GET /LoginSuccess took 12ms
+2025-09-29 21:53:28.553 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/LoginSuccess? - 200 null text/html; charset=utf-8 16.4931ms
+2025-09-29 21:53:28.570 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/.well-known/appspecific/com.chrome.devtools.json - null null
+2025-09-29 21:53:28.573 +08:00 [INF] Incoming request: GET /.well-known/appspecific/com.chrome.devtools.json from ::1
+2025-09-29 21:53:28.575 +08:00 [INF] Outgoing response: 401 for GET /.well-known/appspecific/com.chrome.devtools.json took 1ms
+2025-09-29 21:53:28.577 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/.well-known/appspecific/com.chrome.devtools.json - 401 null null 7.1581ms
+2025-09-29 21:53:33.897 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/.well-known/appspecific/com.chrome.devtools.json - null null
+2025-09-29 21:53:33.900 +08:00 [INF] Incoming request: GET /.well-known/appspecific/com.chrome.devtools.json from ::1
+2025-09-29 21:53:33.902 +08:00 [INF] Outgoing response: 401 for GET /.well-known/appspecific/com.chrome.devtools.json took 1ms
+2025-09-29 21:53:33.904 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/.well-known/appspecific/com.chrome.devtools.json - 401 null null 6.6726ms
+2025-09-29 21:53:33.913 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/.well-known/appspecific/com.chrome.devtools.json - null null
+2025-09-29 21:53:33.917 +08:00 [INF] Incoming request: GET /.well-known/appspecific/com.chrome.devtools.json from ::1
+2025-09-29 21:53:33.920 +08:00 [INF] Outgoing response: 401 for GET /.well-known/appspecific/com.chrome.devtools.json took 2ms
+2025-09-29 21:53:33.923 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/.well-known/appspecific/com.chrome.devtools.json - 401 null null 9.7007ms
+2025-09-29 21:53:36.323 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5028/api/Auth/login - application/json 59
+2025-09-29 21:53:36.326 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 21:53:36.327 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 21:53:36.328 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 21:53:36.371 +08:00 [INF] Executed DbCommand (0ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 21:53:36.373 +08:00 [INF] User admin logged in successfully
+2025-09-29 21:53:36.375 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SZM-2401338078, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-29 21:53:36.376 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 46.262ms
+2025-09-29 21:53:36.377 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 21:53:36.378 +08:00 [INF] Outgoing response: 200 for POST /api/Auth/login took 51ms
+2025-09-29 21:53:36.380 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5028/api/Auth/login - 200 null application/json; charset=utf-8 56.5366ms
+2025-09-29 21:53:36.890 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/LoginSuccess? - null null
+2025-09-29 21:53:36.892 +08:00 [INF] Incoming request: GET /LoginSuccess from ::1
+2025-09-29 21:53:36.893 +08:00 [INF] Executing endpoint '/LoginSuccess'
+2025-09-29 21:53:36.894 +08:00 [INF] Route matched with {page = "/LoginSuccess", action = "", controller = ""}. Executing page /LoginSuccess
+2025-09-29 21:53:36.896 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginSuccessModel.OnGet - ModelState is "Valid"
+2025-09-29 21:53:36.897 +08:00 [WRN] 未获取到真实用户信息，使用默认模拟数据
+2025-09-29 21:53:36.898 +08:00 [INF] 使用默认模拟数据: WorkId=test001, UserName=测试用户, Role=测试角色
+2025-09-29 21:53:36.899 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 21:53:36.900 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 21:53:36.901 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 21:53:36.902 +08:00 [INF] Executed page /LoginSuccess in 6.7177ms
+2025-09-29 21:53:36.904 +08:00 [INF] Executed endpoint '/LoginSuccess'
+2025-09-29 21:53:36.905 +08:00 [INF] Outgoing response: 200 for GET /LoginSuccess took 12ms
+2025-09-29 21:53:36.906 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/LoginSuccess? - 200 null text/html; charset=utf-8 16.6492ms
+2025-09-29 21:56:16.740 +08:00 [INF] Starting web application
+2025-09-29 21:56:17.626 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 21:56:17.817 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 21:56:17.829 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 21:56:17.863 +08:00 [INF] Now listening on: http://localhost:5028
+2025-09-29 21:56:17.865 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 21:56:17.866 +08:00 [INF] Hosting environment: Development
+2025-09-29 21:56:17.867 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 21:56:31.250 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/LoginSuccess? - null null
+2025-09-29 21:56:31.255 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 21:56:31.286 +08:00 [INF] Incoming request: GET /LoginSuccess from ::1
+2025-09-29 21:56:31.302 +08:00 [INF] Executing endpoint '/LoginSuccess'
+2025-09-29 21:56:31.312 +08:00 [INF] Route matched with {page = "/LoginSuccess", action = "", controller = ""}. Executing page /LoginSuccess
+2025-09-29 21:56:31.318 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginSuccessModel.OnGet - ModelState is "Valid"
+2025-09-29 21:56:31.323 +08:00 [WRN] 未获取到真实用户信息，使用默认模拟数据
+2025-09-29 21:56:31.324 +08:00 [INF] 使用默认模拟数据: WorkId=test001, UserName=测试用户, Role=测试角色
+2025-09-29 21:56:31.325 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 21:56:31.328 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 21:56:31.330 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 21:56:31.364 +08:00 [INF] Executed page /LoginSuccess in 48.8563ms
+2025-09-29 21:56:31.367 +08:00 [INF] Executed endpoint '/LoginSuccess'
+2025-09-29 21:56:31.368 +08:00 [INF] Outgoing response: 200 for GET /LoginSuccess took 83ms
+2025-09-29 21:56:31.371 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/LoginSuccess? - 200 null text/html; charset=utf-8 122.1431ms
+2025-09-29 21:56:33.809 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5028/api/Auth/login - application/json 59
+2025-09-29 21:56:33.813 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 21:56:33.814 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 21:56:33.825 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 21:56:33.913 +08:00 [INF] Executed DbCommand (16ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 21:56:33.958 +08:00 [INF] User admin logged in successfully
+2025-09-29 21:56:33.963 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SZM-2401338078, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-29 21:56:33.971 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 143.7484ms
+2025-09-29 21:56:33.973 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 21:56:33.974 +08:00 [INF] Outgoing response: 200 for POST /api/Auth/login took 161ms
+2025-09-29 21:56:33.979 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5028/api/Auth/login - 200 null application/json; charset=utf-8 169.6519ms
+2025-09-29 21:56:34.491 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/LoginSuccess? - null null
+2025-09-29 21:56:34.495 +08:00 [INF] Incoming request: GET /LoginSuccess from ::1
+2025-09-29 21:56:34.496 +08:00 [INF] Executing endpoint '/LoginSuccess'
+2025-09-29 21:56:34.497 +08:00 [INF] Route matched with {page = "/LoginSuccess", action = "", controller = ""}. Executing page /LoginSuccess
+2025-09-29 21:56:34.498 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginSuccessModel.OnGet - ModelState is "Valid"
+2025-09-29 21:56:34.499 +08:00 [WRN] 未获取到真实用户信息，使用默认模拟数据
+2025-09-29 21:56:34.500 +08:00 [INF] 使用默认模拟数据: WorkId=test001, UserName=测试用户, Role=测试角色
+2025-09-29 21:56:34.501 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 21:56:34.502 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 21:56:34.503 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 21:56:34.506 +08:00 [INF] Executed page /LoginSuccess in 8.3147ms
+2025-09-29 21:56:34.507 +08:00 [INF] Executed endpoint '/LoginSuccess'
+2025-09-29 21:56:34.508 +08:00 [INF] Outgoing response: 200 for GET /LoginSuccess took 13ms
+2025-09-29 21:56:34.510 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/LoginSuccess? - 200 null text/html; charset=utf-8 18.7346ms
+2025-09-29 21:56:37.390 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/LoginSuccess? - null null
+2025-09-29 21:56:37.393 +08:00 [INF] Incoming request: GET /LoginSuccess from ::1
+2025-09-29 21:56:37.394 +08:00 [INF] Executing endpoint '/LoginSuccess'
+2025-09-29 21:56:37.395 +08:00 [INF] Route matched with {page = "/LoginSuccess", action = "", controller = ""}. Executing page /LoginSuccess
+2025-09-29 21:56:37.396 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginSuccessModel.OnGet - ModelState is "Valid"
+2025-09-29 21:56:37.397 +08:00 [WRN] 未获取到真实用户信息，使用默认模拟数据
+2025-09-29 21:56:37.398 +08:00 [INF] 使用默认模拟数据: WorkId=test001, UserName=测试用户, Role=测试角色
+2025-09-29 21:56:37.399 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 21:56:37.400 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 21:56:37.401 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 21:56:37.403 +08:00 [INF] Executed page /LoginSuccess in 6.9933ms
+2025-09-29 21:56:37.404 +08:00 [INF] Executed endpoint '/LoginSuccess'
+2025-09-29 21:56:37.405 +08:00 [INF] Outgoing response: 200 for GET /LoginSuccess took 12ms
+2025-09-29 21:56:37.407 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/LoginSuccess? - 200 null text/html; charset=utf-8 16.751ms
+2025-09-29 21:56:47.284 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/ - null null
+2025-09-29 21:56:47.288 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 21:56:47.290 +08:00 [INF] Outgoing response: 302 for GET / took 2ms
+2025-09-29 21:56:47.292 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/ - 302 0 null 7.9912ms
+2025-09-29 21:56:47.297 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/index.html - null null
+2025-09-29 21:56:47.300 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 21:56:47.345 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 44ms
+2025-09-29 21:56:47.347 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/index.html - 200 null text/html;charset=utf-8 50.1516ms
+2025-09-29 21:56:47.422 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - null null
+2025-09-29 21:56:47.426 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 21:56:47.513 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 86ms
+2025-09-29 21:56:47.515 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 92.8466ms
+2025-09-29 21:56:56.970 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/login - null null
+2025-09-29 21:56:56.972 +08:00 [INF] Incoming request: GET /login from ::1
+2025-09-29 21:56:56.973 +08:00 [INF] Executing endpoint '/Login'
+2025-09-29 21:56:56.979 +08:00 [INF] Route matched with {page = "/Login", action = "", controller = ""}. Executing page /Login
+2025-09-29 21:56:56.982 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginModel.OnGet - ModelState is "Valid"
+2025-09-29 21:56:56.983 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 21:56:56.984 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 21:56:56.985 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 21:56:56.991 +08:00 [INF] Executed page /Login in 11.2881ms
+2025-09-29 21:56:56.993 +08:00 [INF] Executed endpoint '/Login'
+2025-09-29 21:56:56.994 +08:00 [INF] Outgoing response: 200 for GET /login took 21ms
+2025-09-29 21:56:56.996 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/login - 200 null text/html; charset=utf-8 26.3011ms
+2025-09-29 21:57:02.481 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5028/api/Auth/login - application/json 59
+2025-09-29 21:57:02.484 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 21:57:02.485 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 21:57:02.486 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 21:57:02.529 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 21:57:02.532 +08:00 [INF] User admin logged in successfully
+2025-09-29 21:57:02.534 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SZM-2401338078, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-29 21:57:02.535 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 46.9297ms
+2025-09-29 21:57:02.536 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 21:57:02.537 +08:00 [INF] Outgoing response: 200 for POST /api/Auth/login took 53ms
+2025-09-29 21:57:02.539 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5028/api/Auth/login - 200 null application/json; charset=utf-8 58.0853ms
+2025-09-29 21:57:03.050 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/LoginSuccess?workId=admin&userName=%E7%99%BB%E5%BD%95%E7%94%A8%E6%88%B7&role=%E7%94%A8%E6%88%B7 - null null
+2025-09-29 21:57:03.052 +08:00 [INF] Incoming request: GET /LoginSuccess from ::1
+2025-09-29 21:57:03.053 +08:00 [INF] Executing endpoint '/LoginSuccess'
+2025-09-29 21:57:03.054 +08:00 [INF] Route matched with {page = "/LoginSuccess", action = "", controller = ""}. Executing page /LoginSuccess
+2025-09-29 21:57:03.058 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginSuccessModel.OnGet - ModelState is "Valid"
+2025-09-29 21:57:03.060 +08:00 [INF] 从查询参数获取到用户信息
+2025-09-29 21:57:03.060 +08:00 [INF] 使用查询参数信息: WorkId=admin, UserName=登录用户, Role=用户
+2025-09-29 21:57:03.062 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 21:57:03.063 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 21:57:03.063 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 21:57:03.065 +08:00 [INF] Executed page /LoginSuccess in 9.3604ms
+2025-09-29 21:57:03.066 +08:00 [INF] Executed endpoint '/LoginSuccess'
+2025-09-29 21:57:03.067 +08:00 [INF] Outgoing response: 200 for GET /LoginSuccess took 14ms
+2025-09-29 21:57:03.069 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/LoginSuccess?workId=admin&userName=%E7%99%BB%E5%BD%95%E7%94%A8%E6%88%B7&role=%E7%94%A8%E6%88%B7 - 200 null text/html; charset=utf-8 18.9727ms
+2025-09-29 22:04:15.265 +08:00 [INF] Starting web application
+2025-09-29 22:04:16.150 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 22:04:16.339 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 22:04:16.351 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 22:04:16.386 +08:00 [INF] Now listening on: http://localhost:5028
+2025-09-29 22:04:16.388 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 22:04:16.389 +08:00 [INF] Hosting environment: Development
+2025-09-29 22:04:16.390 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 22:04:43.564 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5028/api/Auth/login - application/json 59
+2025-09-29 22:04:43.570 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 22:04:43.601 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 22:04:43.614 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 22:04:43.626 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 22:04:43.717 +08:00 [INF] Executed DbCommand (17ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 22:04:43.762 +08:00 [INF] User admin logged in successfully
+2025-09-29 22:04:43.767 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SZM-2401338078, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-29 22:04:43.778 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 148.3662ms
+2025-09-29 22:04:43.781 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 22:04:43.782 +08:00 [INF] Outgoing response: 200 for POST /api/Auth/login took 182ms
+2025-09-29 22:04:43.787 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5028/api/Auth/login - 200 null application/json; charset=utf-8 223.5445ms
+2025-09-29 22:04:44.294 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/LoginSuccess?workId=admin&userName=%E7%99%BB%E5%BD%95%E7%94%A8%E6%88%B7&role=%E7%94%A8%E6%88%B7 - null null
+2025-09-29 22:04:44.298 +08:00 [INF] Incoming request: GET /LoginSuccess from ::1
+2025-09-29 22:04:44.303 +08:00 [INF] Executing endpoint '/LoginSuccess'
+2025-09-29 22:04:44.309 +08:00 [INF] Route matched with {page = "/LoginSuccess", action = "", controller = ""}. Executing page /LoginSuccess
+2025-09-29 22:04:44.317 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginSuccessModel.OnGet - ModelState is "Valid"
+2025-09-29 22:04:44.322 +08:00 [INF] 增强认证检查 - 存在认证Cookie: true, 存在令牌查询参数: false
+2025-09-29 22:04:44.324 +08:00 [INF] 最终认证状态: 已认证
+2025-09-29 22:04:44.324 +08:00 [INF] 从查询参数获取到用户信息
+2025-09-29 22:04:44.325 +08:00 [INF] 使用查询参数信息: WorkId=admin, UserName=登录用户, Role=用户
+2025-09-29 22:04:44.326 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 22:04:44.330 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 22:04:44.331 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 22:04:44.362 +08:00 [INF] Executed page /LoginSuccess in 51.3694ms
+2025-09-29 22:04:44.363 +08:00 [INF] Executed endpoint '/LoginSuccess'
+2025-09-29 22:04:44.364 +08:00 [INF] Outgoing response: 200 for GET /LoginSuccess took 65ms
+2025-09-29 22:04:44.367 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/LoginSuccess?workId=admin&userName=%E7%99%BB%E5%BD%95%E7%94%A8%E6%88%B7&role=%E7%94%A8%E6%88%B7 - 200 null text/html; charset=utf-8 72.437ms
+2025-09-29 22:12:37.985 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/api/Auth/login - null null
+2025-09-29 22:12:37.993 +08:00 [INF] Incoming request: GET /api/Auth/login from ::1
+2025-09-29 22:12:37.996 +08:00 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2025-09-29 22:12:37.998 +08:00 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2025-09-29 22:12:37.999 +08:00 [INF] Outgoing response: 405 for GET /api/Auth/login took 5ms
+2025-09-29 22:12:38.001 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/api/Auth/login - 405 0 null 15.851ms
+2025-09-29 22:12:46.552 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/login - null null
+2025-09-29 22:12:46.554 +08:00 [INF] Incoming request: GET /login from ::1
+2025-09-29 22:12:46.556 +08:00 [INF] Executing endpoint '/Login'
+2025-09-29 22:12:46.563 +08:00 [INF] Route matched with {page = "/Login", action = "", controller = ""}. Executing page /Login
+2025-09-29 22:12:46.565 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginModel.OnGet - ModelState is "Valid"
+2025-09-29 22:12:46.567 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 22:12:46.568 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 22:12:46.568 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 22:12:46.577 +08:00 [INF] Executed page /Login in 12.8677ms
+2025-09-29 22:12:46.578 +08:00 [INF] Executed endpoint '/Login'
+2025-09-29 22:12:46.579 +08:00 [INF] Outgoing response: 200 for GET /login took 24ms
+2025-09-29 22:12:46.581 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/login - 200 null text/html; charset=utf-8 29.1963ms
+2025-09-29 22:28:35.354 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5028/api/Auth/login - application/json 59
+2025-09-29 22:28:35.357 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 22:28:35.358 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 22:28:35.359 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 22:28:35.424 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 22:28:35.427 +08:00 [INF] User admin logged in successfully
+2025-09-29 22:28:35.428 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SZM-2401338078, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-29 22:28:35.429 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 68.6026ms
+2025-09-29 22:28:35.430 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 22:28:35.431 +08:00 [INF] Outgoing response: 200 for POST /api/Auth/login took 74ms
+2025-09-29 22:28:35.433 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5028/api/Auth/login - 200 null application/json; charset=utf-8 79.1832ms
+2025-09-29 22:28:35.946 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/LoginSuccess?workId=admin&userName=%E7%99%BB%E5%BD%95%E7%94%A8%E6%88%B7&role=%E7%94%A8%E6%88%B7&hasToken=true - null null
+2025-09-29 22:28:35.948 +08:00 [INF] Incoming request: GET /LoginSuccess from ::1
+2025-09-29 22:28:35.950 +08:00 [INF] Executing endpoint '/LoginSuccess'
+2025-09-29 22:28:35.953 +08:00 [INF] Route matched with {page = "/LoginSuccess", action = "", controller = ""}. Executing page /LoginSuccess
+2025-09-29 22:28:35.955 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginSuccessModel.OnGet - ModelState is "Valid"
+2025-09-29 22:28:35.956 +08:00 [INF] 增强认证检查 - 存在认证Cookie: true, 存在令牌查询参数: true
+2025-09-29 22:28:35.957 +08:00 [INF] 最终认证状态: 已认证
+2025-09-29 22:28:35.958 +08:00 [INF] 从查询参数获取到用户信息
+2025-09-29 22:28:35.959 +08:00 [INF] 使用查询参数信息: WorkId=admin, UserName=登录用户, Role=用户
+2025-09-29 22:28:35.960 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 22:28:35.961 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 22:28:35.962 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 22:28:35.964 +08:00 [INF] Executed page /LoginSuccess in 9.4468ms
+2025-09-29 22:28:35.965 +08:00 [INF] Executed endpoint '/LoginSuccess'
+2025-09-29 22:28:35.966 +08:00 [INF] Outgoing response: 200 for GET /LoginSuccess took 17ms
+2025-09-29 22:28:35.968 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/LoginSuccess?workId=admin&userName=%E7%99%BB%E5%BD%95%E7%94%A8%E6%88%B7&role=%E7%94%A8%E6%88%B7&hasToken=true - 200 null text/html; charset=utf-8 21.8611ms
+2025-09-29 22:28:47.882 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/ - null null
+2025-09-29 22:28:47.884 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 22:28:47.886 +08:00 [INF] Outgoing response: 302 for GET / took 1ms
+2025-09-29 22:28:47.888 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/ - 302 0 null 6.0255ms
+2025-09-29 22:28:47.891 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/index.html - null null
+2025-09-29 22:28:47.894 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 22:28:47.928 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 33ms
+2025-09-29 22:28:47.929 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/index.html - 200 null text/html;charset=utf-8 38.8522ms
+2025-09-29 22:28:47.981 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - null null
+2025-09-29 22:28:47.984 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 22:28:48.055 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 71ms
+2025-09-29 22:28:48.057 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 75.7911ms
+2025-09-29 22:29:06.556 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5028/api/Auth/login - application/json 71
+2025-09-29 22:29:06.559 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 22:29:06.560 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 22:29:06.562 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 22:29:06.569 +08:00 [INF] Executed DbCommand (0ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 22:29:06.571 +08:00 [INF] User admin logged in successfully
+2025-09-29 22:29:06.572 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SZM-2401338078, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-29 22:29:06.574 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 10.3329ms
+2025-09-29 22:29:06.575 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 22:29:06.576 +08:00 [INF] Outgoing response: 200 for POST /api/Auth/login took 16ms
+2025-09-29 22:29:06.577 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5028/api/Auth/login - 200 null application/json; charset=utf-8 21.0252ms
+2025-09-29 22:55:27.116 +08:00 [INF] Starting web application
+2025-09-29 22:55:28.194 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 22:55:28.421 +08:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 22:55:28.436 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 22:55:28.483 +08:00 [INF] Now listening on: http://localhost:5028
+2025-09-29 22:55:28.486 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 22:55:28.487 +08:00 [INF] Hosting environment: Development
+2025-09-29 22:55:28.488 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 22:55:40.157 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/ - null null
+2025-09-29 22:55:40.162 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 22:55:40.213 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 22:55:40.219 +08:00 [INF] Outgoing response: 302 for GET / took 7ms
+2025-09-29 22:55:40.226 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/ - 302 0 null 70.5763ms
+2025-09-29 22:55:40.232 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/index.html - null null
+2025-09-29 22:55:40.239 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 22:55:40.299 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 60ms
+2025-09-29 22:55:40.302 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/index.html - 200 null text/html;charset=utf-8 69.8204ms
+2025-09-29 22:55:40.384 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - null null
+2025-09-29 22:55:40.389 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 22:55:40.494 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 104ms
+2025-09-29 22:55:40.497 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 112.299ms
+2025-09-29 22:55:45.423 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/login - null null
+2025-09-29 22:55:45.426 +08:00 [INF] Incoming request: GET /login from ::1
+2025-09-29 22:55:45.429 +08:00 [INF] Executing endpoint '/Login'
+2025-09-29 22:55:45.451 +08:00 [INF] Route matched with {page = "/Login", action = "", controller = ""}. Executing page /Login
+2025-09-29 22:55:45.465 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginModel.OnGet - ModelState is "Valid"
+2025-09-29 22:55:45.467 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 22:55:45.471 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 22:55:45.472 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 22:55:45.521 +08:00 [INF] Executed page /Login in 65.7484ms
+2025-09-29 22:55:45.523 +08:00 [INF] Executed endpoint '/Login'
+2025-09-29 22:55:45.524 +08:00 [INF] Outgoing response: 200 for GET /login took 97ms
+2025-09-29 22:55:45.527 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/login - 200 null text/html; charset=utf-8 103.9324ms
+2025-09-29 22:55:51.741 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5028/api/Auth/login - application/json 59
+2025-09-29 22:55:51.744 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 22:55:51.745 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 22:55:51.756 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 22:55:51.846 +08:00 [INF] Executed DbCommand (18ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 22:55:51.893 +08:00 [INF] User admin logged in successfully
+2025-09-29 22:55:51.897 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SZM-2401338078, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-29 22:55:51.903 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 144.0952ms
+2025-09-29 22:55:51.905 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 22:55:51.907 +08:00 [INF] Outgoing response: 200 for POST /api/Auth/login took 163ms
+2025-09-29 22:55:51.912 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5028/api/Auth/login - 200 null application/json; charset=utf-8 171.1302ms
+2025-09-29 22:55:52.419 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/LoginSuccess?workId=admin&userName=%E7%99%BB%E5%BD%95%E7%94%A8%E6%88%B7&role=%E7%94%A8%E6%88%B7&hasToken=true - null null
+2025-09-29 22:55:52.421 +08:00 [INF] Incoming request: GET /LoginSuccess from ::1
+2025-09-29 22:55:52.422 +08:00 [INF] Executing endpoint '/LoginSuccess'
+2025-09-29 22:55:52.426 +08:00 [INF] Route matched with {page = "/LoginSuccess", action = "", controller = ""}. Executing page /LoginSuccess
+2025-09-29 22:55:52.430 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginSuccessModel.OnGet - ModelState is "Valid"
+2025-09-29 22:55:52.435 +08:00 [INF] 增强认证检查 - 存在认证Cookie: true, 存在令牌查询参数: true
+2025-09-29 22:55:52.437 +08:00 [INF] 最终认证状态: 已认证
+2025-09-29 22:55:52.437 +08:00 [INF] 从查询参数获取到用户信息
+2025-09-29 22:55:52.438 +08:00 [INF] 使用查询参数信息: WorkId=admin, UserName=登录用户, Role=用户
+2025-09-29 22:55:52.440 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 22:55:52.441 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 22:55:52.442 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 22:55:52.448 +08:00 [INF] Executed page /LoginSuccess in 20.6583ms
+2025-09-29 22:55:52.449 +08:00 [INF] Executed endpoint '/LoginSuccess'
+2025-09-29 22:55:52.450 +08:00 [INF] Outgoing response: 200 for GET /LoginSuccess took 28ms
+2025-09-29 22:55:52.452 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/LoginSuccess?workId=admin&userName=%E7%99%BB%E5%BD%95%E7%94%A8%E6%88%B7&role=%E7%94%A8%E6%88%B7&hasToken=true - 200 null text/html; charset=utf-8 33.5279ms
+2025-09-29 22:55:59.005 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/ - null null
+2025-09-29 22:55:59.007 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 22:55:59.009 +08:00 [INF] Outgoing response: 302 for GET / took 1ms
+2025-09-29 22:55:59.011 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/ - 302 0 null 6.1424ms
+2025-09-29 22:55:59.014 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/index.html - null null
+2025-09-29 22:55:59.017 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 22:55:59.020 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 2ms
+2025-09-29 22:55:59.022 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/index.html - 200 null text/html;charset=utf-8 7.6595ms
+2025-09-29 22:55:59.068 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - null null
+2025-09-29 22:55:59.071 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 22:55:59.088 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 16ms
+2025-09-29 22:55:59.090 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 21.7666ms

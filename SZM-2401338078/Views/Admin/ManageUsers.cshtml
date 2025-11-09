@@ -1,0 +1,84 @@
+@{ Layout = "~/Views/Shared/_Layout.cshtml"; }
+
+<h1>用户管理</h1>
+
+<p class="text-muted">管理系统中的所有用户账号</p>
+
+<table class="table table-hover">
+    <thead class="thead-dark">
+        <tr>
+            <th>ID</th>
+            <th>工号</th>
+            <th>姓名</th>
+            <th>部门</th>
+            <th>职位</th>
+            <th>状态</th>
+            <th>创建时间</th>
+            <th>操作</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model != null && Model.Count > 0)
+        {
+            @foreach (var user in Model)
+            {
+                <tr>
+                    <td>@user.Id</td>
+                    <td>@(user.WorkId ?? "-")</td>
+                    <td>@(user.Name ?? "-")</td>
+                    <td>@(user.Department ?? "-")</td>
+                    <td>@(user.Position ?? "-")</td>
+                    <td>
+                        <span class="badge badge-success">
+                            正常
+                        </span>
+                    </td>
+                    <td>@(user?.CreatedAt != null ? user.CreatedAt.ToString("yyyy-MM-dd HH:mm") : "-")</td>
+                    <td>
+                        <button class="btn btn-sm btn-outline-primary">编辑</button>
+                        <button class="btn btn-sm btn-outline-danger">删除</button>
+                        <button class="btn btn-sm btn-outline-secondary" 
+                                onclick="updateStatus(@(user?.Id ?? 0))">
+                            切换状态
+                        </button>
+                    </td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="8" class="text-center text-muted">暂无用户数据</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<div class="mt-4">
+    <a href="@Url.Action("Index", "Admin")" class="btn btn-secondary">返回控制台</a>
+</div>
+
+@section Scripts {
+    <script>
+        // 演示AJAX调用和JsonResult的使用
+        function updateStatus(userId, active) {
+            $.ajax({
+                url: '/admin/user/active/' + userId,
+                type: 'PUT',
+                contentType: 'application/json',
+                data: JSON.stringify({ active: active }),
+                success: function(result) {
+                    if (result.success) {
+                        alert('状态更新成功！');
+                        location.reload();
+                    } else {
+                        alert('状态更新失败: ' + (result.message || '未知错误'));
+                    }
+                },
+                error: function(xhr, status, error) {
+                    alert('请求失败: ' + error);
+                }
+            });
+        }
+    </script>
+}

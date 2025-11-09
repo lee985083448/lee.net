@@ -1,0 +1,32 @@
+@model SZM_2401338078.Models.User
+
+<div class="card">
+    <div class="card-header bg-secondary text-white">
+        <h4>可用操作</h4>
+    </div>
+    <div class="card-body">
+        <div class="row">
+            <div class="col-md-4 mb-2">
+                <button class="btn btn-block btn-outline-info" onclick="showUserStats(@Model.Id)">
+                    查看统计
+                </button>
+            </div>
+            <div class="col-md-4 mb-2">
+                <button class="btn btn-block btn-outline-success">
+                    编辑信息
+                </button>
+            </div>
+            <div class="col-md-4 mb-2">
+                <button class="btn btn-block btn-outline-warning">
+                    重置密码
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function showUserStats(userId) {
+        alert('查看用户 ' + userId + ' 的统计信息');
+    }
+</script>

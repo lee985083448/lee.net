@@ -1,0 +1,1531 @@
+2025-09-29 08:55:38.690 +08:00 [INF] Starting web application
+2025-09-29 08:55:39.493 +08:00 [FTL] Application terminated unexpectedly
+System.InvalidOperationException: JwtSettings configuration is missing
+   at Program.<Main>$(String[] args) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 71
+2025-09-29 08:56:25.929 +08:00 [INF] Starting web application
+2025-09-29 08:56:26.060 +08:00 [FTL] Application terminated unexpectedly
+System.InvalidOperationException: JwtSettings configuration is missing
+   at Program.<Main>$(String[] args) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 71
+2025-09-29 09:03:02.494 +08:00 [INF] Starting web application
+2025-09-29 09:03:19.072 +08:00 [ERR] An error occurred creating the DB.
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+ ---> System.ComponentModel.Win32Exception (53): 找不到网络路径。
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, Boolean ignoreSniOpenTimeout, Int64 timerExpire, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass20_0.<<ExistsAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass20_0.<<ExistsAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass20_0.<<ExistsAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabaseCreator.EnsureCreatedAsync(CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabaseCreator.EnsureCreatedAsync(CancellationToken cancellationToken)
+   at Program.<Main>$(String[] args) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 130
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:53,State:0,Class:20
+2025-09-29 09:03:19.111 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 09:03:19.164 +08:00 [INF] Now listening on: http://localhost:5027
+2025-09-29 09:03:19.165 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 09:03:19.166 +08:00 [INF] Hosting environment: Development
+2025-09-29 09:03:19.167 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 09:03:41.119 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/?ide_webview_request_time=1759107821042 - null null
+2025-09-29 09:03:41.137 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 09:03:41.243 +08:00 [INF] Outgoing response: 401 for GET / took 115ms
+2025-09-29 09:03:41.247 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/?ide_webview_request_time=1759107821042 - 401 null null 131.461ms
+2025-09-29 09:03:41.292 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/@vite/client - null null
+2025-09-29 09:03:41.295 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 09:03:41.296 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 09:03:41.298 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/@vite/client - 401 null null 5.6131ms
+2025-09-29 09:13:07.995 +08:00 [INF] Starting web application
+2025-09-29 09:13:08.947 +08:00 [INF] Executed DbCommand (21ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE DATABASE `RoleAuthDB`;
+2025-09-29 09:13:09.034 +08:00 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER DATABASE CHARACTER SET utf8mb4;
+2025-09-29 09:13:09.066 +08:00 [INF] Executed DbCommand (30ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `Users` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `WorkId` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+    `Name` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Email` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `PasswordHash` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Role` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `CreatedAt` datetime(6) NOT NULL,
+    `UpdatedAt` datetime(6) NOT NULL,
+    CONSTRAINT `PK_Users` PRIMARY KEY (`Id`)
+) CHARACTER SET=utf8mb4;
+2025-09-29 09:13:09.088 +08:00 [INF] Executed DbCommand (20ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX `IX_Users_WorkId` ON `Users` (`WorkId`);
+2025-09-29 09:13:09.104 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 09:13:09.146 +08:00 [INF] Now listening on: http://localhost:5027
+2025-09-29 09:13:09.148 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 09:13:09.149 +08:00 [INF] Hosting environment: Development
+2025-09-29 09:13:09.149 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 09:13:44.670 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/ - null null
+2025-09-29 09:13:44.678 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 09:13:44.686 +08:00 [INF] Outgoing response: 401 for GET / took 9ms
+2025-09-29 09:13:44.691 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/ - 401 null null 22.0608ms
+2025-09-29 09:13:44.728 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/favicon.ico - null null
+2025-09-29 09:13:44.731 +08:00 [INF] Incoming request: GET /favicon.ico from ::1
+2025-09-29 09:13:44.733 +08:00 [INF] Outgoing response: 401 for GET /favicon.ico took 2ms
+2025-09-29 09:13:44.735 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/favicon.ico - 401 null null 7.008ms
+2025-09-29 09:14:30.604 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/ - null null
+2025-09-29 09:14:30.606 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 09:14:30.607 +08:00 [INF] Outgoing response: 401 for GET / took 1ms
+2025-09-29 09:14:30.609 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/ - 401 null null 4.9674ms
+2025-09-29 09:14:30.623 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/favicon.ico - null null
+2025-09-29 09:14:30.625 +08:00 [INF] Incoming request: GET /favicon.ico from ::1
+2025-09-29 09:14:30.627 +08:00 [INF] Outgoing response: 401 for GET /favicon.ico took 1ms
+2025-09-29 09:14:30.628 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/favicon.ico - 401 null null 5.1106ms
+2025-09-29 09:14:31.267 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/ - null null
+2025-09-29 09:14:31.269 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 09:14:31.270 +08:00 [INF] Outgoing response: 401 for GET / took 1ms
+2025-09-29 09:14:31.272 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/ - 401 null null 5.149ms
+2025-09-29 09:14:31.280 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/favicon.ico - null null
+2025-09-29 09:14:31.282 +08:00 [INF] Incoming request: GET /favicon.ico from ::1
+2025-09-29 09:14:31.283 +08:00 [INF] Outgoing response: 401 for GET /favicon.ico took 1ms
+2025-09-29 09:14:31.285 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/favicon.ico - 401 null null 5.6192ms
+2025-09-29 09:14:32.807 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/.well-known/appspecific/com.chrome.devtools.json - null null
+2025-09-29 09:14:32.810 +08:00 [INF] Incoming request: GET /.well-known/appspecific/com.chrome.devtools.json from ::1
+2025-09-29 09:14:32.812 +08:00 [INF] Outgoing response: 401 for GET /.well-known/appspecific/com.chrome.devtools.json took 2ms
+2025-09-29 09:14:32.815 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/.well-known/appspecific/com.chrome.devtools.json - 401 null null 8.1684ms
+2025-09-29 09:15:44.876 +08:00 [INF] Starting web application
+2025-09-29 09:15:45.801 +08:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 09:15:45.970 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 09:15:46.115 +08:00 [INF] Executed DbCommand (22ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (Size = 4000), @p5='?' (DbType = DateTime), @p6='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `Users` (`CreatedAt`, `Email`, `Name`, `PasswordHash`, `Role`, `UpdatedAt`, `WorkId`)
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+SELECT `Id`
+FROM `Users`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+2025-09-29 09:15:46.141 +08:00 [INF] Default admin user created successfully
+2025-09-29 09:15:46.158 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 09:15:46.198 +08:00 [INF] Now listening on: http://localhost:5027
+2025-09-29 09:15:46.199 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 09:15:46.200 +08:00 [INF] Hosting environment: Development
+2025-09-29 09:15:46.201 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 09:16:18.991 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger - null null
+2025-09-29 09:16:18.996 +08:00 [INF] Incoming request: GET /swagger from ::1
+2025-09-29 09:16:19.002 +08:00 [INF] Outgoing response: 401 for GET /swagger took 6ms
+2025-09-29 09:16:19.006 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger - 401 null null 16.0363ms
+2025-09-29 09:16:19.043 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/favicon.ico - null null
+2025-09-29 09:16:19.046 +08:00 [INF] Incoming request: GET /favicon.ico from ::1
+2025-09-29 09:16:19.048 +08:00 [INF] Outgoing response: 401 for GET /favicon.ico took 1ms
+2025-09-29 09:16:19.050 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/favicon.ico - 401 null null 6.6151ms
+2025-09-29 09:16:20.510 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger - null null
+2025-09-29 09:16:20.513 +08:00 [INF] Incoming request: GET /swagger from ::1
+2025-09-29 09:16:20.514 +08:00 [INF] Outgoing response: 401 for GET /swagger took 1ms
+2025-09-29 09:16:20.516 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger - 401 null null 5.2578ms
+2025-09-29 09:16:20.526 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/favicon.ico - null null
+2025-09-29 09:16:20.528 +08:00 [INF] Incoming request: GET /favicon.ico from ::1
+2025-09-29 09:16:20.530 +08:00 [INF] Outgoing response: 401 for GET /favicon.ico took 1ms
+2025-09-29 09:16:20.532 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/favicon.ico - 401 null null 6.1714ms
+2025-09-29 09:16:25.022 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/ - null null
+2025-09-29 09:16:25.031 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 09:16:25.033 +08:00 [INF] Outgoing response: 401 for GET / took 2ms
+2025-09-29 09:16:25.036 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/ - 401 null null 13.9901ms
+2025-09-29 09:16:25.079 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/favicon.ico - null null
+2025-09-29 09:16:25.082 +08:00 [INF] Incoming request: GET /favicon.ico from ::1
+2025-09-29 09:16:25.084 +08:00 [INF] Outgoing response: 401 for GET /favicon.ico took 2ms
+2025-09-29 09:16:25.087 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/favicon.ico - 401 null null 7.7658ms
+2025-09-29 09:16:29.158 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/.well-known/appspecific/com.chrome.devtools.json - null null
+2025-09-29 09:16:29.161 +08:00 [INF] Incoming request: GET /.well-known/appspecific/com.chrome.devtools.json from ::1
+2025-09-29 09:16:29.162 +08:00 [INF] Outgoing response: 401 for GET /.well-known/appspecific/com.chrome.devtools.json took 1ms
+2025-09-29 09:16:29.164 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/.well-known/appspecific/com.chrome.devtools.json - 401 null null 6.0371ms
+2025-09-29 09:16:33.872 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/ - null null
+2025-09-29 09:16:33.874 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 09:16:33.876 +08:00 [INF] Outgoing response: 401 for GET / took 1ms
+2025-09-29 09:16:33.877 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/ - 401 null null 5.2706ms
+2025-09-29 09:16:33.891 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/.well-known/appspecific/com.chrome.devtools.json - null null
+2025-09-29 09:16:33.894 +08:00 [INF] Incoming request: GET /.well-known/appspecific/com.chrome.devtools.json from ::1
+2025-09-29 09:16:33.896 +08:00 [INF] Outgoing response: 401 for GET /.well-known/appspecific/com.chrome.devtools.json took 2ms
+2025-09-29 09:16:33.896 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/favicon.ico - null null
+2025-09-29 09:16:33.899 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/.well-known/appspecific/com.chrome.devtools.json - 401 null null 7.9395ms
+2025-09-29 09:16:33.901 +08:00 [INF] Incoming request: GET /favicon.ico from ::1
+2025-09-29 09:16:33.905 +08:00 [INF] Outgoing response: 401 for GET /favicon.ico took 3ms
+2025-09-29 09:16:33.907 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/favicon.ico - 401 null null 10.5268ms
+2025-09-29 09:19:39.119 +08:00 [INF] Starting web application
+2025-09-29 09:19:39.899 +08:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 09:19:40.026 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 09:19:40.043 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 09:19:40.080 +08:00 [INF] Now listening on: http://localhost:5027
+2025-09-29 09:19:40.082 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 09:19:40.083 +08:00 [INF] Hosting environment: Development
+2025-09-29 09:19:40.084 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 09:20:55.263 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/ - null null
+2025-09-29 09:20:55.272 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 09:20:55.281 +08:00 [INF] Outgoing response: 401 for GET / took 11ms
+2025-09-29 09:20:55.285 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/ - 401 null null 23.126ms
+2025-09-29 09:20:55.308 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/favicon.ico - null null
+2025-09-29 09:20:55.311 +08:00 [INF] Incoming request: GET /favicon.ico from ::1
+2025-09-29 09:20:55.313 +08:00 [INF] Outgoing response: 401 for GET /favicon.ico took 2ms
+2025-09-29 09:20:55.317 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/favicon.ico - 401 null null 8.0013ms
+2025-09-29 09:20:59.226 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/.well-known/appspecific/com.chrome.devtools.json - null null
+2025-09-29 09:20:59.229 +08:00 [INF] Incoming request: GET /.well-known/appspecific/com.chrome.devtools.json from ::1
+2025-09-29 09:20:59.231 +08:00 [INF] Outgoing response: 401 for GET /.well-known/appspecific/com.chrome.devtools.json took 1ms
+2025-09-29 09:20:59.232 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/.well-known/appspecific/com.chrome.devtools.json - 401 null null 6.5083ms
+2025-09-29 09:21:14.040 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger - null null
+2025-09-29 09:21:14.042 +08:00 [INF] Incoming request: GET /swagger from ::1
+2025-09-29 09:21:14.044 +08:00 [INF] Outgoing response: 401 for GET /swagger took 1ms
+2025-09-29 09:21:14.045 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger - 401 null null 5.2761ms
+2025-09-29 09:21:14.084 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/favicon.ico - null null
+2025-09-29 09:21:14.087 +08:00 [INF] Incoming request: GET /favicon.ico from ::1
+2025-09-29 09:21:14.088 +08:00 [INF] Outgoing response: 401 for GET /favicon.ico took 1ms
+2025-09-29 09:21:14.091 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/favicon.ico - 401 null null 7.2895ms
+2025-09-29 09:22:52.942 +08:00 [INF] Starting web application
+2025-09-29 09:22:53.788 +08:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 09:22:53.909 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 09:22:53.927 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 09:22:53.963 +08:00 [INF] Now listening on: http://localhost:5027
+2025-09-29 09:22:53.965 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 09:22:53.966 +08:00 [INF] Hosting environment: Development
+2025-09-29 09:22:53.966 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 09:23:31.038 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/ - null null
+2025-09-29 09:23:31.044 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 09:23:31.053 +08:00 [INF] Outgoing response: 302 for GET / took 9ms
+2025-09-29 09:23:31.060 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/ - 302 0 null 22.1419ms
+2025-09-29 09:23:31.069 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2025-09-29 09:23:31.072 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 09:23:31.129 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 57ms
+2025-09-29 09:23:31.132 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 63.2618ms
+2025-09-29 09:23:31.136 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/swagger-ui.css - null null
+2025-09-29 09:23:31.137 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/swagger-ui-bundle.js - null null
+2025-09-29 09:23:31.137 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/swagger-ui-standalone-preset.js - null null
+2025-09-29 09:23:31.139 +08:00 [INF] Incoming request: GET /swagger/swagger-ui.css from ::1
+2025-09-29 09:23:31.141 +08:00 [INF] Incoming request: GET /swagger/swagger-ui-bundle.js from ::1
+2025-09-29 09:23:31.143 +08:00 [INF] Incoming request: GET /swagger/swagger-ui-standalone-preset.js from ::1
+2025-09-29 09:23:31.161 +08:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-09-29 09:23:31.161 +08:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-09-29 09:23:31.164 +08:00 [INF] Outgoing response: 200 for GET /swagger/swagger-ui.css took 24ms
+2025-09-29 09:23:31.165 +08:00 [INF] Outgoing response: 200 for GET /swagger/swagger-ui-standalone-preset.js took 21ms
+2025-09-29 09:23:31.167 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/swagger-ui.css - 200 144929 text/css 31.3014ms
+2025-09-29 09:23:31.169 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/swagger-ui-standalone-preset.js - 200 312163 text/javascript 32.0431ms
+2025-09-29 09:23:31.174 +08:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-09-29 09:23:31.177 +08:00 [INF] Outgoing response: 200 for GET /swagger/swagger-ui-bundle.js took 36ms
+2025-09-29 09:23:31.179 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/swagger-ui-bundle.js - 200 1061536 text/javascript 42.0978ms
+2025-09-29 09:23:31.291 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2025-09-29 09:23:31.294 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 09:23:31.304 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/favicon-32x32.png - null null
+2025-09-29 09:23:31.306 +08:00 [INF] Incoming request: GET /swagger/favicon-32x32.png from ::1
+2025-09-29 09:23:31.308 +08:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-09-29 09:23:31.309 +08:00 [INF] Outgoing response: 200 for GET /swagger/favicon-32x32.png took 2ms
+2025-09-29 09:23:31.311 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/favicon-32x32.png - 200 628 image/png 7.0311ms
+2025-09-29 09:23:31.343 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 49ms
+2025-09-29 09:23:31.345 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 53.6491ms
+2025-09-29 09:23:35.837 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/ - null null
+2025-09-29 09:23:35.839 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 09:23:35.841 +08:00 [INF] Outgoing response: 302 for GET / took 1ms
+2025-09-29 09:23:35.843 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/ - 302 0 null 5.4953ms
+2025-09-29 09:23:35.845 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2025-09-29 09:23:35.847 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 09:23:35.849 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 1ms
+2025-09-29 09:23:35.851 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 5.1851ms
+2025-09-29 09:23:35.867 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/.well-known/appspecific/com.chrome.devtools.json - null null
+2025-09-29 09:23:35.869 +08:00 [INF] Incoming request: GET /.well-known/appspecific/com.chrome.devtools.json from ::1
+2025-09-29 09:23:35.871 +08:00 [INF] Outgoing response: 401 for GET /.well-known/appspecific/com.chrome.devtools.json took 1ms
+2025-09-29 09:23:35.873 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/.well-known/appspecific/com.chrome.devtools.json - 401 null null 6.7148ms
+2025-09-29 09:23:35.988 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2025-09-29 09:23:35.990 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 09:23:35.993 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 2ms
+2025-09-29 09:23:35.995 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 6.8822ms
+2025-09-29 09:25:12.481 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2025-09-29 09:25:12.483 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 09:25:12.485 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 1ms
+2025-09-29 09:25:12.486 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 5.8246ms
+2025-09-29 09:25:12.539 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2025-09-29 09:25:12.541 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 09:25:12.544 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 2ms
+2025-09-29 09:25:12.546 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 7.0781ms
+2025-09-29 09:25:13.048 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2025-09-29 09:25:13.050 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 09:25:13.051 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 1ms
+2025-09-29 09:25:13.053 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 5.1174ms
+2025-09-29 09:25:13.086 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2025-09-29 09:25:13.088 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 09:25:13.091 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 3ms
+2025-09-29 09:25:13.093 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 7.6067ms
+2025-09-29 09:25:14.387 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2025-09-29 09:25:14.389 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 09:25:14.390 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 1ms
+2025-09-29 09:25:14.392 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 5.341ms
+2025-09-29 09:25:14.439 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2025-09-29 09:25:14.441 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 09:25:14.444 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 2ms
+2025-09-29 09:25:14.446 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 6.4884ms
+2025-09-29 09:25:40.489 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5027/api/Auth/login - application/json 48
+2025-09-29 09:25:40.491 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 09:25:40.493 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 09:25:40.539 +08:00 [INF] Executing endpoint 'RoleBasedAuthSystem.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 09:25:40.554 +08:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(RoleBasedAuthSystem.Controllers.LoginRequest) on controller RoleBasedAuthSystem.Controllers.AuthController (SZM-2401338078).
+2025-09-29 09:25:40.666 +08:00 [INF] Executed DbCommand (16ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 09:25:40.670 +08:00 [WRN] Login failed for work id: string
+2025-09-29 09:25:40.674 +08:00 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-09-29 09:25:40.680 +08:00 [INF] Executed action RoleBasedAuthSystem.Controllers.AuthController.Login (SZM-2401338078) in 121.6732ms
+2025-09-29 09:25:40.681 +08:00 [INF] Executed endpoint 'RoleBasedAuthSystem.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 09:25:40.682 +08:00 [INF] Outgoing response: 401 for POST /api/Auth/login took 191ms
+2025-09-29 09:25:40.686 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5027/api/Auth/login - 401 null application/json; charset=utf-8 197.0103ms
+2025-09-29 09:26:28.651 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2025-09-29 09:26:28.653 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 09:26:28.655 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 1ms
+2025-09-29 09:26:28.656 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 5.5695ms
+2025-09-29 09:26:28.691 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2025-09-29 09:26:28.694 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 09:26:28.697 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 2ms
+2025-09-29 09:26:28.698 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 7.0664ms
+2025-09-29 09:30:56.549 +08:00 [INF] Starting web application
+2025-09-29 09:30:57.401 +08:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 09:30:57.524 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 09:30:57.541 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 09:30:57.576 +08:00 [INF] Now listening on: http://localhost:5027
+2025-09-29 09:30:57.578 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 09:30:57.579 +08:00 [INF] Hosting environment: Development
+2025-09-29 09:30:57.580 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 09:31:04.593 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/ - null null
+2025-09-29 09:31:04.603 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 09:31:04.619 +08:00 [INF] Outgoing response: 302 for GET / took 18ms
+2025-09-29 09:31:04.624 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/ - 302 0 null 33.3457ms
+2025-09-29 09:31:04.630 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2025-09-29 09:31:04.633 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 09:31:04.690 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 57ms
+2025-09-29 09:31:04.693 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 62.6832ms
+2025-09-29 09:31:04.769 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2025-09-29 09:31:04.772 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 09:31:04.826 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 54ms
+2025-09-29 09:31:04.829 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 59.5897ms
+2025-09-29 09:31:30.941 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5027/api/Auth/login - application/json 49
+2025-09-29 09:31:30.943 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 09:31:30.946 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 09:31:30.972 +08:00 [INF] Executing endpoint 'RoleBasedAuthSystem.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 09:31:30.984 +08:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(RoleBasedAuthSystem.Controllers.LoginRequest) on controller RoleBasedAuthSystem.Controllers.AuthController (SZM-2401338078).
+2025-09-29 09:31:31.094 +08:00 [INF] Executed DbCommand (18ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 09:31:31.145 +08:00 [INF] User admin logged in successfully
+2025-09-29 09:31:31.150 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SZM-2401338078, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-29 09:31:31.158 +08:00 [INF] Executed action RoleBasedAuthSystem.Controllers.AuthController.Login (SZM-2401338078) in 168.9086ms
+2025-09-29 09:31:31.159 +08:00 [INF] Executed endpoint 'RoleBasedAuthSystem.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 09:31:31.161 +08:00 [INF] Outgoing response: 200 for POST /api/Auth/login took 217ms
+2025-09-29 09:31:31.165 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5027/api/Auth/login - 200 null application/json; charset=utf-8 224.1418ms
+2025-09-29 09:33:03.848 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/api/Auth/login - null null
+2025-09-29 09:33:03.850 +08:00 [INF] Incoming request: GET /api/Auth/login from ::1
+2025-09-29 09:33:03.854 +08:00 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2025-09-29 09:33:03.855 +08:00 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2025-09-29 09:33:03.856 +08:00 [INF] Outgoing response: 405 for GET /api/Auth/login took 5ms
+2025-09-29 09:33:03.858 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/api/Auth/login - 405 0 null 9.5385ms
+2025-09-29 09:33:05.110 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/api/Auth/login - null null
+2025-09-29 09:33:05.113 +08:00 [INF] Incoming request: GET /api/Auth/login from ::1
+2025-09-29 09:33:05.116 +08:00 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2025-09-29 09:33:05.117 +08:00 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2025-09-29 09:33:05.118 +08:00 [INF] Outgoing response: 405 for GET /api/Auth/login took 5ms
+2025-09-29 09:33:05.120 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/api/Auth/login - 405 0 null 9.8298ms
+2025-09-29 09:37:01.786 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5027/api/Auth/login - text/json 49
+2025-09-29 09:37:01.788 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 09:37:01.790 +08:00 [INF] Executing endpoint 'RoleBasedAuthSystem.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 09:37:01.791 +08:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(RoleBasedAuthSystem.Controllers.LoginRequest) on controller RoleBasedAuthSystem.Controllers.AuthController (SZM-2401338078).
+2025-09-29 09:37:01.862 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 09:37:01.865 +08:00 [INF] User admin logged in successfully
+2025-09-29 09:37:01.866 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SZM-2401338078, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-29 09:37:01.867 +08:00 [INF] Executed action RoleBasedAuthSystem.Controllers.AuthController.Login (SZM-2401338078) in 73.7114ms
+2025-09-29 09:37:01.868 +08:00 [INF] Executed endpoint 'RoleBasedAuthSystem.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 09:37:01.869 +08:00 [INF] Outgoing response: 200 for POST /api/Auth/login took 80ms
+2025-09-29 09:37:01.871 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5027/api/Auth/login - 200 null application/json; charset=utf-8 84.5985ms
+2025-09-29 09:44:21.440 +08:00 [INF] Starting web application
+2025-09-29 09:44:22.294 +08:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 09:44:22.436 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 09:44:22.454 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 09:44:22.492 +08:00 [INF] Now listening on: http://localhost:5027
+2025-09-29 09:44:22.494 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 09:44:22.495 +08:00 [INF] Hosting environment: Development
+2025-09-29 09:44:22.496 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 09:44:27.553 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/ - null null
+2025-09-29 09:44:27.561 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 09:44:27.567 +08:00 [INF] Outgoing response: 302 for GET / took 7ms
+2025-09-29 09:44:27.573 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/ - 302 0 null 21.5445ms
+2025-09-29 09:44:27.586 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2025-09-29 09:44:27.590 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 09:44:27.652 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 62ms
+2025-09-29 09:44:27.655 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 69.2625ms
+2025-09-29 09:44:27.725 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2025-09-29 09:44:27.728 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 09:44:27.790 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 61ms
+2025-09-29 09:44:27.792 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 66.9978ms
+2025-09-29 09:44:53.509 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5027/api/Auth/login - application/json 49
+2025-09-29 09:44:53.511 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 09:44:53.515 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 09:44:53.542 +08:00 [INF] Executing endpoint 'RoleBasedAuthSystem.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 09:44:53.558 +08:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(RoleBasedAuthSystem.Controllers.LoginRequest) on controller RoleBasedAuthSystem.Controllers.AuthController (SZM-2401338078).
+2025-09-29 09:44:53.667 +08:00 [INF] Executed DbCommand (19ms) [Parameters=[@__workId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`Name`, `u`.`PasswordHash`, `u`.`Role`, `u`.`UpdatedAt`, `u`.`WorkId`
+FROM `Users` AS `u`
+WHERE `u`.`WorkId` = @__workId_0
+LIMIT 2
+2025-09-29 09:44:53.719 +08:00 [INF] User admin logged in successfully
+2025-09-29 09:44:53.724 +08:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType2`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SZM-2401338078, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-29 09:44:53.733 +08:00 [INF] Executed action RoleBasedAuthSystem.Controllers.AuthController.Login (SZM-2401338078) in 170.523ms
+2025-09-29 09:44:53.734 +08:00 [INF] Executed endpoint 'RoleBasedAuthSystem.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 09:44:53.737 +08:00 [INF] Outgoing response: 200 for POST /api/Auth/login took 225ms
+2025-09-29 09:44:53.742 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5027/api/Auth/login - 200 null application/json; charset=utf-8 232.8556ms
+2025-09-29 09:44:59.379 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/api/Auth/login - null null
+2025-09-29 09:44:59.382 +08:00 [INF] Incoming request: GET /api/Auth/login from ::1
+2025-09-29 09:44:59.385 +08:00 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2025-09-29 09:44:59.386 +08:00 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2025-09-29 09:44:59.387 +08:00 [INF] Outgoing response: 405 for GET /api/Auth/login took 4ms
+2025-09-29 09:44:59.389 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/api/Auth/login - 405 0 null 9.2113ms
+2025-09-29 09:45:01.575 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/api/Auth/login - null null
+2025-09-29 09:45:01.577 +08:00 [INF] Incoming request: GET /api/Auth/login from ::1
+2025-09-29 09:45:01.580 +08:00 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2025-09-29 09:45:01.581 +08:00 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2025-09-29 09:45:01.582 +08:00 [INF] Outgoing response: 405 for GET /api/Auth/login took 5ms
+2025-09-29 09:45:01.585 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/api/Auth/login - 405 0 null 9.8434ms
+2025-09-29 09:45:01.763 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/api/Auth/login - null null
+2025-09-29 09:45:01.765 +08:00 [INF] Incoming request: GET /api/Auth/login from ::1
+2025-09-29 09:45:01.767 +08:00 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2025-09-29 09:45:01.768 +08:00 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2025-09-29 09:45:01.769 +08:00 [INF] Outgoing response: 405 for GET /api/Auth/login took 3ms
+2025-09-29 09:45:01.770 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/api/Auth/login - 405 0 null 7.5925ms
+2025-09-29 09:45:01.913 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/api/Auth/login - null null
+2025-09-29 09:45:01.916 +08:00 [INF] Incoming request: GET /api/Auth/login from ::1
+2025-09-29 09:45:01.917 +08:00 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2025-09-29 09:45:01.918 +08:00 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2025-09-29 09:45:01.919 +08:00 [INF] Outgoing response: 405 for GET /api/Auth/login took 3ms
+2025-09-29 09:45:01.921 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/api/Auth/login - 405 0 null 7.1466ms
+2025-09-29 09:45:02.060 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/api/Auth/login - null null
+2025-09-29 09:45:02.062 +08:00 [INF] Incoming request: GET /api/Auth/login from ::1
+2025-09-29 09:45:02.064 +08:00 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2025-09-29 09:45:02.065 +08:00 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2025-09-29 09:45:02.066 +08:00 [INF] Outgoing response: 405 for GET /api/Auth/login took 3ms
+2025-09-29 09:45:02.067 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/api/Auth/login - 405 0 null 7.1632ms
+2025-09-29 09:46:40.042 +08:00 [INF] Starting web application
+2025-09-29 09:46:40.264 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 09:46:40.942 +08:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 09:46:41.067 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 09:46:41.114 +08:00 [INF] Now listening on: http://localhost:5027
+2025-09-29 09:46:41.116 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 09:46:41.117 +08:00 [INF] Hosting environment: Development
+2025-09-29 09:46:41.118 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 09:46:52.202 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/ - null null
+2025-09-29 09:46:52.208 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 09:46:52.214 +08:00 [INF] Outgoing response: 302 for GET / took 7ms
+2025-09-29 09:46:52.221 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/ - 302 0 null 19.5775ms
+2025-09-29 09:46:52.229 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2025-09-29 09:46:52.232 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 09:46:52.281 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 49ms
+2025-09-29 09:46:52.284 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 54.9888ms
+2025-09-29 09:46:52.345 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2025-09-29 09:46:52.348 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 09:46:52.404 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 55ms
+2025-09-29 09:46:52.406 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 60.6029ms
+2025-09-29 09:47:15.533 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/ - null null
+2025-09-29 09:47:15.536 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 09:47:15.537 +08:00 [INF] Outgoing response: 302 for GET / took 1ms
+2025-09-29 09:47:15.538 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/ - 302 0 null 5.0543ms
+2025-09-29 09:47:15.541 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2025-09-29 09:47:15.543 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 09:47:15.545 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 2ms
+2025-09-29 09:47:15.547 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 5.9776ms
+2025-09-29 09:47:15.579 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2025-09-29 09:47:15.583 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 09:47:15.586 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 3ms
+2025-09-29 09:47:15.589 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 9.4205ms
+2025-09-29 09:47:21.498 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/ - null null
+2025-09-29 09:47:21.500 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 09:47:21.501 +08:00 [INF] Outgoing response: 302 for GET / took 1ms
+2025-09-29 09:47:21.503 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/ - 302 0 null 4.8322ms
+2025-09-29 09:47:21.505 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2025-09-29 09:47:21.507 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 09:47:21.509 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 1ms
+2025-09-29 09:47:21.510 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 5.0706ms
+2025-09-29 09:47:21.542 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2025-09-29 09:47:21.545 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 09:47:21.548 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 3ms
+2025-09-29 09:47:21.551 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 8.611ms
+2025-09-29 09:48:50.041 +08:00 [INF] Starting web application
+2025-09-29 09:48:50.246 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 09:48:50.948 +08:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 09:48:51.076 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 09:48:51.115 +08:00 [INF] Now listening on: http://localhost:5027
+2025-09-29 09:48:51.117 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 09:48:51.118 +08:00 [INF] Hosting environment: Development
+2025-09-29 09:48:51.118 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 09:49:13.958 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/ - null null
+2025-09-29 09:49:13.963 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 09:49:13.968 +08:00 [INF] Outgoing response: 302 for GET / took 5ms
+2025-09-29 09:49:13.975 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/ - 302 0 null 17.9791ms
+2025-09-29 09:49:13.989 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2025-09-29 09:49:13.992 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 09:49:14.042 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 49ms
+2025-09-29 09:49:14.045 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 55.7385ms
+2025-09-29 09:49:14.104 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2025-09-29 09:49:14.107 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 09:49:14.160 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 52ms
+2025-09-29 09:49:14.162 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 58.1473ms
+2025-09-29 09:49:53.143 +08:00 [INF] Starting web application
+2025-09-29 09:49:53.347 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 09:49:54.039 +08:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 09:49:54.164 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 09:49:54.204 +08:00 [INF] Now listening on: http://localhost:5027
+2025-09-29 09:49:54.206 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 09:49:54.207 +08:00 [INF] Hosting environment: Development
+2025-09-29 09:49:54.207 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 09:49:58.741 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/ - null null
+2025-09-29 09:49:58.747 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 09:49:58.753 +08:00 [INF] Outgoing response: 302 for GET / took 6ms
+2025-09-29 09:49:58.759 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/ - 302 0 null 18.5275ms
+2025-09-29 09:49:58.773 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2025-09-29 09:49:58.777 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 09:49:58.831 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 54ms
+2025-09-29 09:49:58.833 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 60.1161ms
+2025-09-29 09:49:58.896 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2025-09-29 09:49:58.899 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 09:49:58.951 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 52ms
+2025-09-29 09:49:58.954 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 57.964ms
+2025-09-29 09:51:02.979 +08:00 [INF] Starting web application
+2025-09-29 09:51:03.166 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 09:51:03.800 +08:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 09:51:03.917 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 09:51:03.954 +08:00 [INF] Now listening on: http://localhost:5027
+2025-09-29 09:51:03.956 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 09:51:03.957 +08:00 [INF] Hosting environment: Development
+2025-09-29 09:51:03.957 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 09:51:36.178 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2025-09-29 09:51:36.183 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 09:51:36.188 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 09:51:36.263 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 80ms
+2025-09-29 09:51:36.266 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 88.5369ms
+2025-09-29 09:51:36.305 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2025-09-29 09:51:36.309 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 09:51:36.364 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 54ms
+2025-09-29 09:51:36.366 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 60.5904ms
+2025-09-29 09:51:39.559 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/ - null null
+2025-09-29 09:51:39.561 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 09:51:39.563 +08:00 [INF] Outgoing response: 302 for GET / took 1ms
+2025-09-29 09:51:39.564 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/ - 302 0 null 4.9452ms
+2025-09-29 09:51:39.567 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2025-09-29 09:51:39.569 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 09:51:39.573 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 4ms
+2025-09-29 09:51:39.575 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 8.156ms
+2025-09-29 09:51:39.611 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2025-09-29 09:51:39.614 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 09:51:39.620 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 5ms
+2025-09-29 09:51:39.622 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 10.5192ms
+2025-09-29 09:51:53.225 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/Login - null null
+2025-09-29 09:51:53.229 +08:00 [INF] Incoming request: GET /Login from ::1
+2025-09-29 09:51:53.230 +08:00 [INF] Outgoing response: 401 for GET /Login took 1ms
+2025-09-29 09:51:53.232 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/Login - 401 null null 6.8951ms
+2025-09-29 09:51:53.281 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/favicon.ico - null null
+2025-09-29 09:51:53.285 +08:00 [INF] Incoming request: GET /favicon.ico from ::1
+2025-09-29 09:51:53.293 +08:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\wwwroot\favicon.ico'
+2025-09-29 09:51:53.295 +08:00 [INF] Outgoing response: 200 for GET /favicon.ico took 10ms
+2025-09-29 09:51:53.297 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/favicon.ico - 200 5430 image/x-icon 15.3791ms
+2025-09-29 09:51:55.302 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/.well-known/appspecific/com.chrome.devtools.json - null null
+2025-09-29 09:51:55.305 +08:00 [INF] Incoming request: GET /.well-known/appspecific/com.chrome.devtools.json from ::1
+2025-09-29 09:51:55.307 +08:00 [INF] Outgoing response: 401 for GET /.well-known/appspecific/com.chrome.devtools.json took 2ms
+2025-09-29 09:51:55.310 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/.well-known/appspecific/com.chrome.devtools.json - 401 null null 8.3439ms
+2025-09-29 09:52:34.992 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/ - null null
+2025-09-29 09:52:34.996 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 09:52:34.999 +08:00 [INF] Outgoing response: 302 for GET / took 2ms
+2025-09-29 09:52:35.001 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/ - 302 0 null 8.8059ms
+2025-09-29 09:52:35.005 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2025-09-29 09:52:35.008 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 09:52:35.010 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 2ms
+2025-09-29 09:52:35.012 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 6.8575ms
+2025-09-29 09:52:35.095 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2025-09-29 09:52:35.098 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 09:52:35.100 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 2ms
+2025-09-29 09:52:35.103 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 7.6063ms
+2025-09-29 10:03:24.735 +08:00 [INF] Starting web application
+2025-09-29 10:03:24.939 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 10:03:25.584 +08:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 10:03:25.704 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 10:03:25.743 +08:00 [INF] Now listening on: http://localhost:5027
+2025-09-29 10:03:25.745 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 10:03:25.746 +08:00 [INF] Hosting environment: Development
+2025-09-29 10:03:25.746 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 10:03:27.490 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/ - null null
+2025-09-29 10:03:27.499 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 10:03:27.506 +08:00 [INF] Outgoing response: 302 for GET / took 8ms
+2025-09-29 10:03:27.512 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/ - 302 0 null 24.1147ms
+2025-09-29 10:03:27.517 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2025-09-29 10:03:27.532 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 10:03:27.538 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 10:03:27.672 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 139ms
+2025-09-29 10:03:27.675 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 158.4165ms
+2025-09-29 10:03:27.748 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2025-09-29 10:03:27.751 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 10:03:27.817 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 66ms
+2025-09-29 10:03:27.821 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 72.7047ms
+2025-09-29 10:03:47.322 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/ - null null
+2025-09-29 10:03:47.325 +08:00 [INF] Incoming request: GET / from ::1
+2025-09-29 10:03:47.326 +08:00 [INF] Outgoing response: 302 for GET / took 1ms
+2025-09-29 10:03:47.328 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/ - 302 0 null 5.3492ms
+2025-09-29 10:03:47.330 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/index.html - null null
+2025-09-29 10:03:47.333 +08:00 [INF] Incoming request: GET /swagger/index.html from ::1
+2025-09-29 10:03:47.337 +08:00 [INF] Outgoing response: 200 for GET /swagger/index.html took 3ms
+2025-09-29 10:03:47.339 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/index.html - 200 null text/html;charset=utf-8 8.1505ms
+2025-09-29 10:03:47.395 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - null null
+2025-09-29 10:03:47.398 +08:00 [INF] Incoming request: GET /swagger/v1/swagger.json from ::1
+2025-09-29 10:03:47.401 +08:00 [INF] Outgoing response: 200 for GET /swagger/v1/swagger.json took 3ms
+2025-09-29 10:03:47.403 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 7.9151ms
+2025-09-29 10:03:54.927 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/Login - null null
+2025-09-29 10:03:54.930 +08:00 [INF] Incoming request: GET /Login from ::1
+2025-09-29 10:03:54.931 +08:00 [INF] Outgoing response: 401 for GET /Login took 1ms
+2025-09-29 10:03:54.933 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/Login - 401 null null 5.6573ms
+2025-09-29 10:03:56.513 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/Login - null null
+2025-09-29 10:03:56.515 +08:00 [INF] Incoming request: GET /Login from ::1
+2025-09-29 10:03:56.516 +08:00 [INF] Outgoing response: 401 for GET /Login took 1ms
+2025-09-29 10:03:56.518 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/Login - 401 null null 4.8561ms
+2025-09-29 10:03:56.526 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/favicon.ico - null null
+2025-09-29 10:03:56.528 +08:00 [INF] Incoming request: GET /favicon.ico from ::1
+2025-09-29 10:03:56.534 +08:00 [INF] The file /favicon.ico was not modified
+2025-09-29 10:03:56.535 +08:00 [INF] Outgoing response: 304 for GET /favicon.ico took 6ms
+2025-09-29 10:03:56.537 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/favicon.ico - 304 null image/x-icon 11.218ms
+2025-09-29 10:03:58.376 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/.well-known/appspecific/com.chrome.devtools.json - null null
+2025-09-29 10:03:58.379 +08:00 [INF] Incoming request: GET /.well-known/appspecific/com.chrome.devtools.json from ::1
+2025-09-29 10:03:58.381 +08:00 [INF] Outgoing response: 401 for GET /.well-known/appspecific/com.chrome.devtools.json took 1ms
+2025-09-29 10:03:58.383 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/.well-known/appspecific/com.chrome.devtools.json - 401 null null 6.2507ms
+2025-09-29 10:32:38.488 +08:00 [INF] Starting web application
+2025-09-29 10:32:38.697 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 10:32:42.856 +08:00 [ERR] An error occurred creating the DB.
+MySqlConnector.MySqlException (0x80004005): Unable to connect to any of the specified MySQL hosts.
+   at MySqlConnector.Core.ServerSession.OpenTcpSocketAsync(ConnectionSettings cs, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 1063
+   at MySqlConnector.Core.ServerSession.ConnectAsync(ConnectionSettings cs, MySqlConnection connection, Int64 startingTimestamp, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 425
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 428
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 433
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 111
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 144
+   at MySqlConnector.MySqlConnection.CreateSessionAsync(ConnectionPool pool, Int64 startingTimestamp, Activity activity, Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 919
+   at MySqlConnector.MySqlConnection.OpenAsync(Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 419
+   at MySqlConnector.MySqlConnection.Open() in /_/src/MySqlConnector/MySqlConnection.cs:line 381
+   at Microsoft.EntityFrameworkCore.ServerVersion.AutoDetect(String connectionString)
+   at Program.<>c__DisplayClass0_0.<<Main>$>b__0(DbContextOptionsBuilder options) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 33
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass1_0`2.<AddDbContext>b__0(IServiceProvider _, DbContextOptionsBuilder b)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.CreateDbContextOptions[TContext](IServiceProvider applicationServiceProvider, Action`2 optionsAction)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass17_0`1.<AddCoreServices>b__0(IServiceProvider p)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at Program.<Main>$(String[] args) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 155
+2025-09-29 10:32:42.980 +08:00 [INF] Now listening on: http://localhost:5027
+2025-09-29 10:32:42.981 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 10:32:42.982 +08:00 [INF] Hosting environment: Development
+2025-09-29 10:32:42.983 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 10:33:08.954 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/Login?ide_webview_request_time=1759113188892 - null null
+2025-09-29 10:33:08.963 +08:00 [INF] Incoming request: GET /Login from ::1
+2025-09-29 10:33:09.061 +08:00 [INF] Outgoing response: 401 for GET /Login took 99ms
+2025-09-29 10:33:09.064 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/Login?ide_webview_request_time=1759113188892 - 401 null null 112.0666ms
+2025-09-29 10:33:09.136 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/@vite/client - null null
+2025-09-29 10:33:09.138 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 10:33:09.139 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 10:33:09.141 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/@vite/client - 401 null null 5.2909ms
+2025-09-29 10:35:09.233 +08:00 [INF] Starting web application
+2025-09-29 10:35:09.424 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 10:35:13.625 +08:00 [ERR] An error occurred creating the DB.
+MySqlConnector.MySqlException (0x80004005): Unable to connect to any of the specified MySQL hosts.
+   at MySqlConnector.Core.ServerSession.OpenTcpSocketAsync(ConnectionSettings cs, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 1063
+   at MySqlConnector.Core.ServerSession.ConnectAsync(ConnectionSettings cs, MySqlConnection connection, Int64 startingTimestamp, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 425
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 428
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 433
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 111
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 144
+   at MySqlConnector.MySqlConnection.CreateSessionAsync(ConnectionPool pool, Int64 startingTimestamp, Activity activity, Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 919
+   at MySqlConnector.MySqlConnection.OpenAsync(Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 419
+   at MySqlConnector.MySqlConnection.Open() in /_/src/MySqlConnector/MySqlConnection.cs:line 381
+   at Microsoft.EntityFrameworkCore.ServerVersion.AutoDetect(String connectionString)
+   at Program.<>c__DisplayClass0_0.<<Main>$>b__0(DbContextOptionsBuilder options) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 33
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass1_0`2.<AddDbContext>b__0(IServiceProvider _, DbContextOptionsBuilder b)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.CreateDbContextOptions[TContext](IServiceProvider applicationServiceProvider, Action`2 optionsAction)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass17_0`1.<AddCoreServices>b__0(IServiceProvider p)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at Program.<Main>$(String[] args) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 155
+2025-09-29 10:35:13.687 +08:00 [INF] Now listening on: http://localhost:5027
+2025-09-29 10:35:13.688 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 10:35:13.689 +08:00 [INF] Hosting environment: Development
+2025-09-29 10:35:13.689 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 10:35:44.375 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/Login?ide_webview_request_time=1759113188892 - null null
+2025-09-29 10:35:44.385 +08:00 [INF] Incoming request: GET /Login from ::1
+2025-09-29 10:35:44.523 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 10:35:44.591 +08:00 [INF] Executing endpoint '/Login'
+2025-09-29 10:35:44.623 +08:00 [INF] Route matched with {page = "/Login", action = "", controller = ""}. Executing page /Login
+2025-09-29 10:35:44.641 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginModel.OnGet - ModelState is "Valid"
+2025-09-29 10:35:44.643 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 10:35:44.646 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 10:35:44.647 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 10:35:44.714 +08:00 [INF] Executed page /Login in 87.4718ms
+2025-09-29 10:35:44.718 +08:00 [INF] Executed endpoint '/Login'
+2025-09-29 10:35:44.719 +08:00 [INF] Outgoing response: 200 for GET /Login took 336ms
+2025-09-29 10:35:44.725 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/SZM_2401338078.styles.css - null null
+2025-09-29 10:35:44.725 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2025-09-29 10:35:44.725 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2025-09-29 10:35:44.725 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/Login?ide_webview_request_time=1759113188892 - 200 null text/html; charset=utf-8 351.0607ms
+2025-09-29 10:35:44.725 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/lib/jquery/dist/jquery.min.js - null null
+2025-09-29 10:35:44.725 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2025-09-29 10:35:44.728 +08:00 [INF] Incoming request: GET /SZM_2401338078.styles.css from ::1
+2025-09-29 10:35:44.730 +08:00 [INF] Incoming request: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js from ::1
+2025-09-29 10:35:44.732 +08:00 [INF] Incoming request: GET /css/site.css from ::1
+2025-09-29 10:35:44.736 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2025-09-29 10:35:44.737 +08:00 [INF] Incoming request: GET /lib/jquery/dist/jquery.min.js from ::1
+2025-09-29 10:35:44.740 +08:00 [INF] Incoming request: GET /lib/bootstrap/dist/css/bootstrap.min.css from ::1
+2025-09-29 10:35:44.741 +08:00 [INF] Outgoing response: 401 for GET /SZM_2401338078.styles.css took 13ms
+2025-09-29 10:35:44.742 +08:00 [INF] Outgoing response: 401 for GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js took 12ms
+2025-09-29 10:35:44.743 +08:00 [INF] Outgoing response: 401 for GET /css/site.css took 11ms
+2025-09-29 10:35:44.745 +08:00 [INF] Incoming request: GET /js/site.js from ::1
+2025-09-29 10:35:44.747 +08:00 [INF] Outgoing response: 401 for GET /lib/jquery/dist/jquery.min.js took 9ms
+2025-09-29 10:35:44.748 +08:00 [INF] Outgoing response: 401 for GET /lib/bootstrap/dist/css/bootstrap.min.css took 8ms
+2025-09-29 10:35:44.749 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/SZM_2401338078.styles.css - 401 null null 24.7402ms
+2025-09-29 10:35:44.751 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 401 null null 26.1492ms
+2025-09-29 10:35:44.752 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 401 null null 27.752ms
+2025-09-29 10:35:44.754 +08:00 [INF] Outgoing response: 401 for GET /js/site.js took 8ms
+2025-09-29 10:35:44.755 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/lib/jquery/dist/jquery.min.js - 401 null null 30.5235ms
+2025-09-29 10:35:44.757 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/css/bootstrap.min.css - 401 null null 32.1771ms
+2025-09-29 10:35:44.767 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 401 null null 30.5351ms
+2025-09-29 10:35:44.856 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/@vite/client - null null
+2025-09-29 10:35:44.858 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 10:35:44.860 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 10:35:44.862 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/@vite/client - 401 null null 5.8437ms
+2025-09-29 10:38:26.659 +08:00 [INF] Starting web application
+2025-09-29 10:38:26.854 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 10:38:31.033 +08:00 [ERR] An error occurred creating the DB.
+MySqlConnector.MySqlException (0x80004005): Unable to connect to any of the specified MySQL hosts.
+   at MySqlConnector.Core.ServerSession.OpenTcpSocketAsync(ConnectionSettings cs, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 1063
+   at MySqlConnector.Core.ServerSession.ConnectAsync(ConnectionSettings cs, MySqlConnection connection, Int64 startingTimestamp, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 425
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 428
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 433
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 111
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 144
+   at MySqlConnector.MySqlConnection.CreateSessionAsync(ConnectionPool pool, Int64 startingTimestamp, Activity activity, Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 919
+   at MySqlConnector.MySqlConnection.OpenAsync(Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 419
+   at MySqlConnector.MySqlConnection.Open() in /_/src/MySqlConnector/MySqlConnection.cs:line 381
+   at Microsoft.EntityFrameworkCore.ServerVersion.AutoDetect(String connectionString)
+   at Program.<>c__DisplayClass0_0.<<Main>$>b__0(DbContextOptionsBuilder options) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 33
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass1_0`2.<AddDbContext>b__0(IServiceProvider _, DbContextOptionsBuilder b)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.CreateDbContextOptions[TContext](IServiceProvider applicationServiceProvider, Action`2 optionsAction)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass17_0`1.<AddCoreServices>b__0(IServiceProvider p)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at Program.<Main>$(String[] args) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 155
+2025-09-29 10:38:31.092 +08:00 [INF] Now listening on: http://localhost:5027
+2025-09-29 10:38:31.093 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 10:38:31.094 +08:00 [INF] Hosting environment: Development
+2025-09-29 10:38:31.094 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 10:38:42.979 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/Login?ide_webview_request_time=1759113188892 - null null
+2025-09-29 10:38:42.988 +08:00 [INF] Incoming request: GET /Login from ::1
+2025-09-29 10:38:43.086 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 10:38:43.123 +08:00 [INF] Executing endpoint '/Login'
+2025-09-29 10:38:43.141 +08:00 [INF] Route matched with {page = "/Login", action = "", controller = ""}. Executing page /Login
+2025-09-29 10:38:43.154 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginModel.OnGet - ModelState is "Valid"
+2025-09-29 10:38:43.156 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 10:38:43.159 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 10:38:43.160 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 10:38:43.211 +08:00 [INF] Executed page /Login in 66.2201ms
+2025-09-29 10:38:43.214 +08:00 [INF] Executed endpoint '/Login'
+2025-09-29 10:38:43.216 +08:00 [INF] Outgoing response: 200 for GET /Login took 229ms
+2025-09-29 10:38:43.221 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2025-09-29 10:38:43.221 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2025-09-29 10:38:43.221 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/SZM_2401338078.styles.css - null null
+2025-09-29 10:38:43.221 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/lib/jquery/dist/jquery.min.js - null null
+2025-09-29 10:38:43.221 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2025-09-29 10:38:43.221 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/Login?ide_webview_request_time=1759113188892 - 200 null text/html; charset=utf-8 242.9438ms
+2025-09-29 10:38:43.224 +08:00 [INF] Incoming request: GET /lib/bootstrap/dist/css/bootstrap.min.css from ::1
+2025-09-29 10:38:43.225 +08:00 [INF] Incoming request: GET /css/site.css from ::1
+2025-09-29 10:38:43.228 +08:00 [INF] Incoming request: GET /SZM_2401338078.styles.css from ::1
+2025-09-29 10:38:43.230 +08:00 [INF] Incoming request: GET /lib/jquery/dist/jquery.min.js from ::1
+2025-09-29 10:38:43.232 +08:00 [INF] Incoming request: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js from ::1
+2025-09-29 10:38:43.236 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2025-09-29 10:38:43.237 +08:00 [INF] Outgoing response: 401 for GET /lib/bootstrap/dist/css/bootstrap.min.css took 13ms
+2025-09-29 10:38:43.238 +08:00 [INF] Outgoing response: 401 for GET /css/site.css took 12ms
+2025-09-29 10:38:43.239 +08:00 [INF] Outgoing response: 401 for GET /SZM_2401338078.styles.css took 11ms
+2025-09-29 10:38:43.240 +08:00 [INF] Outgoing response: 401 for GET /lib/jquery/dist/jquery.min.js took 10ms
+2025-09-29 10:38:43.242 +08:00 [INF] Outgoing response: 401 for GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js took 9ms
+2025-09-29 10:38:43.244 +08:00 [INF] Incoming request: GET /js/site.js from ::1
+2025-09-29 10:38:43.245 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/css/bootstrap.min.css - 401 null null 24.0971ms
+2025-09-29 10:38:43.246 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 401 null null 25.5694ms
+2025-09-29 10:38:43.248 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/SZM_2401338078.styles.css - 401 null null 27.1204ms
+2025-09-29 10:38:43.250 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/lib/jquery/dist/jquery.min.js - 401 null null 28.6553ms
+2025-09-29 10:38:43.251 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 401 null null 30.1215ms
+2025-09-29 10:38:43.252 +08:00 [INF] Outgoing response: 401 for GET /js/site.js took 8ms
+2025-09-29 10:38:43.267 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 401 null null 31.192ms
+2025-09-29 10:38:43.311 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/@vite/client - null null
+2025-09-29 10:38:43.313 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 10:38:43.315 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 10:38:43.316 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/@vite/client - 401 null null 5.3851ms
+2025-09-29 10:43:20.874 +08:00 [INF] Starting web application
+2025-09-29 10:43:21.070 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 10:43:25.278 +08:00 [ERR] An error occurred creating the DB.
+MySqlConnector.MySqlException (0x80004005): Unable to connect to any of the specified MySQL hosts.
+   at MySqlConnector.Core.ServerSession.OpenTcpSocketAsync(ConnectionSettings cs, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 1063
+   at MySqlConnector.Core.ServerSession.ConnectAsync(ConnectionSettings cs, MySqlConnection connection, Int64 startingTimestamp, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 425
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 428
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 433
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 111
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 144
+   at MySqlConnector.MySqlConnection.CreateSessionAsync(ConnectionPool pool, Int64 startingTimestamp, Activity activity, Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 919
+   at MySqlConnector.MySqlConnection.OpenAsync(Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 419
+   at MySqlConnector.MySqlConnection.Open() in /_/src/MySqlConnector/MySqlConnection.cs:line 381
+   at Microsoft.EntityFrameworkCore.ServerVersion.AutoDetect(String connectionString)
+   at Program.<>c__DisplayClass0_0.<<Main>$>b__0(DbContextOptionsBuilder options) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 33
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass1_0`2.<AddDbContext>b__0(IServiceProvider _, DbContextOptionsBuilder b)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.CreateDbContextOptions[TContext](IServiceProvider applicationServiceProvider, Action`2 optionsAction)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass17_0`1.<AddCoreServices>b__0(IServiceProvider p)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at Program.<Main>$(String[] args) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 155
+2025-09-29 10:43:25.338 +08:00 [INF] Now listening on: http://localhost:5027
+2025-09-29 10:43:25.339 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 10:43:25.340 +08:00 [INF] Hosting environment: Development
+2025-09-29 10:43:25.341 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 10:43:39.750 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/Login?ide_webview_request_time=1759113819722 - null null
+2025-09-29 10:43:39.756 +08:00 [INF] Incoming request: GET /Login from ::1
+2025-09-29 10:43:39.842 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 10:43:39.877 +08:00 [INF] Executing endpoint '/Login'
+2025-09-29 10:43:39.896 +08:00 [INF] Route matched with {page = "/Login", action = "", controller = ""}. Executing page /Login
+2025-09-29 10:43:39.909 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginModel.OnGet - ModelState is "Valid"
+2025-09-29 10:43:39.911 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 10:43:39.913 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 10:43:39.914 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 10:43:39.968 +08:00 [INF] Executed page /Login in 68.1579ms
+2025-09-29 10:43:39.971 +08:00 [INF] Executed endpoint '/Login'
+2025-09-29 10:43:39.972 +08:00 [INF] Outgoing response: 200 for GET /Login took 217ms
+2025-09-29 10:43:39.976 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2025-09-29 10:43:39.976 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2025-09-29 10:43:39.976 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/SZM_2401338078.styles.css - null null
+2025-09-29 10:43:39.976 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2025-09-29 10:43:39.976 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/lib/jquery/dist/jquery.min.js - null null
+2025-09-29 10:43:39.976 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/Login?ide_webview_request_time=1759113819722 - 200 null text/html; charset=utf-8 227.3293ms
+2025-09-29 10:43:39.979 +08:00 [INF] Incoming request: GET /css/site.css from ::1
+2025-09-29 10:43:39.980 +08:00 [INF] Incoming request: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js from ::1
+2025-09-29 10:43:39.982 +08:00 [INF] Incoming request: GET /SZM_2401338078.styles.css from ::1
+2025-09-29 10:43:39.984 +08:00 [INF] Incoming request: GET /lib/bootstrap/dist/css/bootstrap.min.css from ::1
+2025-09-29 10:43:39.986 +08:00 [INF] Incoming request: GET /lib/jquery/dist/jquery.min.js from ::1
+2025-09-29 10:43:39.989 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2025-09-29 10:43:39.990 +08:00 [INF] Outgoing response: 401 for GET /css/site.css took 11ms
+2025-09-29 10:43:39.991 +08:00 [INF] Outgoing response: 401 for GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js took 10ms
+2025-09-29 10:43:39.993 +08:00 [INF] Outgoing response: 401 for GET /SZM_2401338078.styles.css took 10ms
+2025-09-29 10:43:39.994 +08:00 [INF] Outgoing response: 401 for GET /lib/bootstrap/dist/css/bootstrap.min.css took 9ms
+2025-09-29 10:43:39.995 +08:00 [INF] Outgoing response: 401 for GET /lib/jquery/dist/jquery.min.js took 8ms
+2025-09-29 10:43:39.997 +08:00 [INF] Incoming request: GET /js/site.js from ::1
+2025-09-29 10:43:39.999 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 401 null null 22.471ms
+2025-09-29 10:43:40.000 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 401 null null 23.9556ms
+2025-09-29 10:43:40.001 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/SZM_2401338078.styles.css - 401 null null 25.3353ms
+2025-09-29 10:43:40.003 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/css/bootstrap.min.css - 401 null null 26.8331ms
+2025-09-29 10:43:40.005 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/lib/jquery/dist/jquery.min.js - 401 null null 28.493ms
+2025-09-29 10:43:40.006 +08:00 [INF] Outgoing response: 401 for GET /js/site.js took 9ms
+2025-09-29 10:43:40.020 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 401 null null 30.5917ms
+2025-09-29 10:43:40.048 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/@vite/client - null null
+2025-09-29 10:43:40.050 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 10:43:40.051 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 10:43:40.053 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/@vite/client - 401 null null 4.7379ms
+2025-09-29 10:44:42.874 +08:00 [INF] Starting web application
+2025-09-29 10:44:43.059 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 10:44:47.266 +08:00 [ERR] An error occurred creating the DB.
+MySqlConnector.MySqlException (0x80004005): Unable to connect to any of the specified MySQL hosts.
+   at MySqlConnector.Core.ServerSession.OpenTcpSocketAsync(ConnectionSettings cs, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 1063
+   at MySqlConnector.Core.ServerSession.ConnectAsync(ConnectionSettings cs, MySqlConnection connection, Int64 startingTimestamp, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 425
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 428
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 433
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 111
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 144
+   at MySqlConnector.MySqlConnection.CreateSessionAsync(ConnectionPool pool, Int64 startingTimestamp, Activity activity, Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 919
+   at MySqlConnector.MySqlConnection.OpenAsync(Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 419
+   at MySqlConnector.MySqlConnection.Open() in /_/src/MySqlConnector/MySqlConnection.cs:line 381
+   at Microsoft.EntityFrameworkCore.ServerVersion.AutoDetect(String connectionString)
+   at Program.<>c__DisplayClass0_0.<<Main>$>b__0(DbContextOptionsBuilder options) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 33
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass1_0`2.<AddDbContext>b__0(IServiceProvider _, DbContextOptionsBuilder b)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.CreateDbContextOptions[TContext](IServiceProvider applicationServiceProvider, Action`2 optionsAction)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass17_0`1.<AddCoreServices>b__0(IServiceProvider p)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at Program.<Main>$(String[] args) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 155
+2025-09-29 10:44:47.331 +08:00 [INF] Now listening on: http://localhost:5027
+2025-09-29 10:44:47.332 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 10:44:47.333 +08:00 [INF] Hosting environment: Development
+2025-09-29 10:44:47.334 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 10:45:00.633 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/Login?ide_webview_request_time=1759113900606 - null null
+2025-09-29 10:45:00.640 +08:00 [INF] Incoming request: GET /Login from ::1
+2025-09-29 10:45:00.726 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 10:45:00.762 +08:00 [INF] Executing endpoint '/Login'
+2025-09-29 10:45:00.780 +08:00 [INF] Route matched with {page = "/Login", action = "", controller = ""}. Executing page /Login
+2025-09-29 10:45:00.793 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginModel.OnGet - ModelState is "Valid"
+2025-09-29 10:45:00.795 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 10:45:00.798 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 10:45:00.799 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 10:45:00.849 +08:00 [INF] Executed page /Login in 65.78ms
+2025-09-29 10:45:00.852 +08:00 [INF] Executed endpoint '/Login'
+2025-09-29 10:45:00.854 +08:00 [INF] Outgoing response: 200 for GET /Login took 215ms
+2025-09-29 10:45:00.858 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/lib/jquery/dist/jquery.min.js - null null
+2025-09-29 10:45:00.858 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/SZM_2401338078.styles.css - null null
+2025-09-29 10:45:00.858 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2025-09-29 10:45:00.858 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2025-09-29 10:45:00.858 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2025-09-29 10:45:00.858 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/Login?ide_webview_request_time=1759113900606 - 200 null text/html; charset=utf-8 225.9344ms
+2025-09-29 10:45:00.860 +08:00 [INF] Incoming request: GET /lib/jquery/dist/jquery.min.js from ::1
+2025-09-29 10:45:00.862 +08:00 [INF] Incoming request: GET /SZM_2401338078.styles.css from ::1
+2025-09-29 10:45:00.864 +08:00 [INF] Incoming request: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js from ::1
+2025-09-29 10:45:00.866 +08:00 [INF] Incoming request: GET /lib/bootstrap/dist/css/bootstrap.min.css from ::1
+2025-09-29 10:45:00.868 +08:00 [INF] Incoming request: GET /css/site.css from ::1
+2025-09-29 10:45:00.871 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2025-09-29 10:45:00.872 +08:00 [INF] Outgoing response: 401 for GET /lib/jquery/dist/jquery.min.js took 12ms
+2025-09-29 10:45:00.873 +08:00 [INF] Outgoing response: 401 for GET /SZM_2401338078.styles.css took 11ms
+2025-09-29 10:45:00.874 +08:00 [INF] Outgoing response: 401 for GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js took 10ms
+2025-09-29 10:45:00.875 +08:00 [INF] Outgoing response: 401 for GET /lib/bootstrap/dist/css/bootstrap.min.css took 9ms
+2025-09-29 10:45:00.877 +08:00 [INF] Outgoing response: 401 for GET /css/site.css took 8ms
+2025-09-29 10:45:00.879 +08:00 [INF] Incoming request: GET /js/site.js from ::1
+2025-09-29 10:45:00.880 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/lib/jquery/dist/jquery.min.js - 401 null null 22.7129ms
+2025-09-29 10:45:00.882 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/SZM_2401338078.styles.css - 401 null null 24.0738ms
+2025-09-29 10:45:00.883 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 401 null null 25.5353ms
+2025-09-29 10:45:00.885 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/css/bootstrap.min.css - 401 null null 27.079ms
+2025-09-29 10:45:00.886 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 401 null null 28.509ms
+2025-09-29 10:45:00.887 +08:00 [INF] Outgoing response: 401 for GET /js/site.js took 8ms
+2025-09-29 10:45:00.901 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 401 null null 30.081ms
+2025-09-29 10:45:00.931 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/@vite/client - null null
+2025-09-29 10:45:00.933 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 10:45:00.934 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 10:45:00.936 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/@vite/client - 401 null null 4.8763ms
+2025-09-29 10:52:56.915 +08:00 [INF] Starting web application
+2025-09-29 10:52:57.104 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 10:53:01.283 +08:00 [ERR] An error occurred creating the DB.
+MySqlConnector.MySqlException (0x80004005): Unable to connect to any of the specified MySQL hosts.
+   at MySqlConnector.Core.ServerSession.OpenTcpSocketAsync(ConnectionSettings cs, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 1063
+   at MySqlConnector.Core.ServerSession.ConnectAsync(ConnectionSettings cs, MySqlConnection connection, Int64 startingTimestamp, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 425
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 428
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 433
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 111
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 144
+   at MySqlConnector.MySqlConnection.CreateSessionAsync(ConnectionPool pool, Int64 startingTimestamp, Activity activity, Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 919
+   at MySqlConnector.MySqlConnection.OpenAsync(Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 419
+   at MySqlConnector.MySqlConnection.Open() in /_/src/MySqlConnector/MySqlConnection.cs:line 381
+   at Microsoft.EntityFrameworkCore.ServerVersion.AutoDetect(String connectionString)
+   at Program.<>c__DisplayClass0_0.<<Main>$>b__0(DbContextOptionsBuilder options) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 33
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass1_0`2.<AddDbContext>b__0(IServiceProvider _, DbContextOptionsBuilder b)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.CreateDbContextOptions[TContext](IServiceProvider applicationServiceProvider, Action`2 optionsAction)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass17_0`1.<AddCoreServices>b__0(IServiceProvider p)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at Program.<Main>$(String[] args) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 155
+2025-09-29 10:53:01.340 +08:00 [INF] Now listening on: http://localhost:5027
+2025-09-29 10:53:01.341 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 10:53:01.342 +08:00 [INF] Hosting environment: Development
+2025-09-29 10:53:01.343 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 10:53:15.654 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/Login?ide_webview_request_time=1759114395628 - null null
+2025-09-29 10:53:15.661 +08:00 [INF] Incoming request: GET /Login from ::1
+2025-09-29 10:53:15.742 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 10:53:15.777 +08:00 [INF] Executing endpoint '/Login'
+2025-09-29 10:53:15.795 +08:00 [INF] Route matched with {page = "/Login", action = "", controller = ""}. Executing page /Login
+2025-09-29 10:53:15.808 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginModel.OnGet - ModelState is "Valid"
+2025-09-29 10:53:15.810 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 10:53:15.813 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 10:53:15.814 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 10:53:15.853 +08:00 [INF] Executed page /Login in 54.0946ms
+2025-09-29 10:53:15.856 +08:00 [INF] Executed endpoint '/Login'
+2025-09-29 10:53:15.857 +08:00 [INF] Outgoing response: 200 for GET /Login took 197ms
+2025-09-29 10:53:15.861 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/Login?ide_webview_request_time=1759114395628 - 200 null text/html; charset=utf-8 207.5932ms
+2025-09-29 10:53:15.887 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2025-09-29 10:53:15.887 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/js/site.js - null null
+2025-09-29 10:53:15.887 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/lib/jquery/dist/jquery.min.js - null null
+2025-09-29 10:53:15.887 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2025-09-29 10:53:15.887 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/css/site.css - null null
+2025-09-29 10:53:15.889 +08:00 [INF] Incoming request: GET /lib/bootstrap/dist/css/bootstrap.min.css from ::1
+2025-09-29 10:53:15.891 +08:00 [INF] Incoming request: GET /js/site.js from ::1
+2025-09-29 10:53:15.893 +08:00 [INF] Incoming request: GET /lib/jquery/dist/jquery.min.js from ::1
+2025-09-29 10:53:15.895 +08:00 [INF] Incoming request: GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js from ::1
+2025-09-29 10:53:15.897 +08:00 [INF] Incoming request: GET /css/site.css from ::1
+2025-09-29 10:53:15.898 +08:00 [INF] Outgoing response: 401 for GET /lib/bootstrap/dist/css/bootstrap.min.css took 9ms
+2025-09-29 10:53:15.900 +08:00 [INF] Outgoing response: 401 for GET /js/site.js took 8ms
+2025-09-29 10:53:15.901 +08:00 [INF] Outgoing response: 401 for GET /lib/jquery/dist/jquery.min.js took 8ms
+2025-09-29 10:53:15.902 +08:00 [INF] Outgoing response: 401 for GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js took 7ms
+2025-09-29 10:53:15.903 +08:00 [INF] Outgoing response: 401 for GET /css/site.css took 6ms
+2025-09-29 10:53:15.905 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/css/bootstrap.min.css - 401 null null 17.5119ms
+2025-09-29 10:53:15.906 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/js/site.js - 401 null null 18.9739ms
+2025-09-29 10:53:15.908 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/lib/jquery/dist/jquery.min.js - 401 null null 20.5997ms
+2025-09-29 10:53:15.909 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 401 null null 22.1059ms
+2025-09-29 10:53:15.911 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/css/site.css - 401 null null 23.499ms
+2025-09-29 10:53:15.945 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/@vite/client - null null
+2025-09-29 10:53:15.947 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 10:53:15.949 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 10:53:15.950 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/@vite/client - 401 null null 5.4433ms
+2025-09-29 10:59:31.457 +08:00 [INF] Starting web application
+2025-09-29 10:59:31.652 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 10:59:35.829 +08:00 [ERR] An error occurred creating the DB.
+MySqlConnector.MySqlException (0x80004005): Unable to connect to any of the specified MySQL hosts.
+   at MySqlConnector.Core.ServerSession.OpenTcpSocketAsync(ConnectionSettings cs, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 1063
+   at MySqlConnector.Core.ServerSession.ConnectAsync(ConnectionSettings cs, MySqlConnection connection, Int64 startingTimestamp, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 425
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 428
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 433
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 111
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 144
+   at MySqlConnector.MySqlConnection.CreateSessionAsync(ConnectionPool pool, Int64 startingTimestamp, Activity activity, Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 919
+   at MySqlConnector.MySqlConnection.OpenAsync(Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 419
+   at MySqlConnector.MySqlConnection.Open() in /_/src/MySqlConnector/MySqlConnection.cs:line 381
+   at Microsoft.EntityFrameworkCore.ServerVersion.AutoDetect(String connectionString)
+   at Program.<>c__DisplayClass0_0.<<Main>$>b__0(DbContextOptionsBuilder options) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 33
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass1_0`2.<AddDbContext>b__0(IServiceProvider _, DbContextOptionsBuilder b)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.CreateDbContextOptions[TContext](IServiceProvider applicationServiceProvider, Action`2 optionsAction)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass17_0`1.<AddCoreServices>b__0(IServiceProvider p)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at Program.<Main>$(String[] args) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 156
+2025-09-29 10:59:35.887 +08:00 [INF] Now listening on: http://localhost:5027
+2025-09-29 10:59:35.888 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 10:59:35.889 +08:00 [INF] Hosting environment: Development
+2025-09-29 10:59:35.890 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 10:59:53.170 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/Login?ide_webview_request_time=1759114793143 - null null
+2025-09-29 10:59:53.177 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 10:59:53.210 +08:00 [INF] Incoming request: GET /Login from ::1
+2025-09-29 10:59:53.307 +08:00 [INF] Executing endpoint '/Login'
+2025-09-29 10:59:53.327 +08:00 [INF] Route matched with {page = "/Login", action = "", controller = ""}. Executing page /Login
+2025-09-29 10:59:53.341 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginModel.OnGet - ModelState is "Valid"
+2025-09-29 10:59:53.344 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 10:59:53.346 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 10:59:53.347 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 10:59:53.391 +08:00 [INF] Executed page /Login in 59.7936ms
+2025-09-29 10:59:53.395 +08:00 [INF] Executed endpoint '/Login'
+2025-09-29 10:59:53.397 +08:00 [INF] Outgoing response: 200 for GET /Login took 188ms
+2025-09-29 10:59:53.401 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/Login?ide_webview_request_time=1759114793143 - 200 null text/html; charset=utf-8 232.426ms
+2025-09-29 10:59:53.409 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2025-09-29 10:59:53.410 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/css/site.css - null null
+2025-09-29 10:59:53.410 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/lib/jquery/dist/jquery.min.js - null null
+2025-09-29 10:59:53.410 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2025-09-29 10:59:53.411 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/js/site.js - null null
+2025-09-29 10:59:53.422 +08:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\wwwroot\css\site.css'
+2025-09-29 10:59:53.424 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2025-09-29 10:59:53.424 +08:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\wwwroot\lib\jquery\dist\jquery.min.js'
+2025-09-29 10:59:53.425 +08:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\wwwroot\js\site.js'
+2025-09-29 10:59:53.425 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/css/site.css - 200 362 text/css 14.118ms
+2025-09-29 10:59:53.425 +08:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2025-09-29 10:59:53.426 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78468 text/javascript 15.8549ms
+2025-09-29 10:59:53.428 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/lib/jquery/dist/jquery.min.js - 200 89501 text/javascript 17.146ms
+2025-09-29 10:59:53.429 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/js/site.js - 200 231 text/javascript 17.8587ms
+2025-09-29 10:59:53.433 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/lib/bootstrap/dist/css/bootstrap.min.css - 200 162720 text/css 23.615ms
+2025-09-29 10:59:53.482 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/@vite/client - null null
+2025-09-29 10:59:53.486 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 10:59:53.488 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 10:59:53.490 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/@vite/client - 401 null null 7.8732ms
+2025-09-29 11:01:30.631 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5027/api/Auth/login - application/json 59
+2025-09-29 11:01:30.635 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 11:01:30.636 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 11:01:30.645 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 11:01:34.731 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 4084.6795ms
+2025-09-29 11:01:34.733 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 11:01:34.734 +08:00 [ERR] An unhandled exception has occurred while executing the request.
+MySqlConnector.MySqlException (0x80004005): Unable to connect to any of the specified MySQL hosts.
+   at MySqlConnector.Core.ServerSession.OpenTcpSocketAsync(ConnectionSettings cs, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 1063
+   at MySqlConnector.Core.ServerSession.ConnectAsync(ConnectionSettings cs, MySqlConnection connection, Int64 startingTimestamp, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 425
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 428
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 433
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 111
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 144
+   at MySqlConnector.MySqlConnection.CreateSessionAsync(ConnectionPool pool, Int64 startingTimestamp, Activity activity, Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 919
+   at MySqlConnector.MySqlConnection.OpenAsync(Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 419
+   at MySqlConnector.MySqlConnection.Open() in /_/src/MySqlConnector/MySqlConnection.cs:line 381
+   at Microsoft.EntityFrameworkCore.ServerVersion.AutoDetect(String connectionString)
+   at Program.<>c__DisplayClass0_0.<<Main>$>b__0(DbContextOptionsBuilder options) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 33
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass1_0`2.<AddDbContext>b__0(IServiceProvider _, DbContextOptionsBuilder b)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.CreateDbContextOptions[TContext](IServiceProvider applicationServiceProvider, Action`2 optionsAction)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass17_0`1.<AddCoreServices>b__0(IServiceProvider p)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at lambda_method29(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-09-29 11:01:34.752 +08:00 [INF] Outgoing response: 500 for POST /api/Auth/login took 4117ms
+2025-09-29 11:01:34.753 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5027/api/Auth/login - 500 null text/plain; charset=utf-8 4122.7366ms
+2025-09-29 11:04:50.721 +08:00 [INF] Starting web application
+2025-09-29 11:04:50.908 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 11:04:55.092 +08:00 [ERR] An error occurred creating the DB.
+MySqlConnector.MySqlException (0x80004005): Unable to connect to any of the specified MySQL hosts.
+   at MySqlConnector.Core.ServerSession.OpenTcpSocketAsync(ConnectionSettings cs, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 1063
+   at MySqlConnector.Core.ServerSession.ConnectAsync(ConnectionSettings cs, MySqlConnection connection, Int64 startingTimestamp, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 425
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 428
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 433
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 111
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 144
+   at MySqlConnector.MySqlConnection.CreateSessionAsync(ConnectionPool pool, Int64 startingTimestamp, Activity activity, Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 919
+   at MySqlConnector.MySqlConnection.OpenAsync(Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 419
+   at MySqlConnector.MySqlConnection.Open() in /_/src/MySqlConnector/MySqlConnection.cs:line 381
+   at Microsoft.EntityFrameworkCore.ServerVersion.AutoDetect(String connectionString)
+   at Program.<>c__DisplayClass0_0.<<Main>$>b__0(DbContextOptionsBuilder options) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 33
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass1_0`2.<AddDbContext>b__0(IServiceProvider _, DbContextOptionsBuilder b)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.CreateDbContextOptions[TContext](IServiceProvider applicationServiceProvider, Action`2 optionsAction)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass17_0`1.<AddCoreServices>b__0(IServiceProvider p)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at Program.<Main>$(String[] args) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 156
+2025-09-29 11:04:55.149 +08:00 [INF] Now listening on: http://localhost:5027
+2025-09-29 11:04:55.150 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 11:04:55.151 +08:00 [INF] Hosting environment: Development
+2025-09-29 11:04:55.152 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 11:05:10.879 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/Login?ide_webview_request_time=1759114793143 - null null
+2025-09-29 11:05:10.889 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-09-29 11:05:10.938 +08:00 [INF] Incoming request: GET /Login from ::1
+2025-09-29 11:05:11.052 +08:00 [INF] Executing endpoint '/Login'
+2025-09-29 11:05:11.073 +08:00 [INF] Route matched with {page = "/Login", action = "", controller = ""}. Executing page /Login
+2025-09-29 11:05:11.087 +08:00 [INF] Executing handler method SZM_2401338078.Pages.LoginModel.OnGet - ModelState is "Valid"
+2025-09-29 11:05:11.089 +08:00 [INF] Executed handler method OnGet, returned result .
+2025-09-29 11:05:11.092 +08:00 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-09-29 11:05:11.093 +08:00 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-09-29 11:05:11.134 +08:00 [INF] Executed page /Login in 57.1408ms
+2025-09-29 11:05:11.137 +08:00 [INF] Executed endpoint '/Login'
+2025-09-29 11:05:11.139 +08:00 [INF] Outgoing response: 200 for GET /Login took 203ms
+2025-09-29 11:05:11.144 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/Login?ide_webview_request_time=1759114793143 - 200 null text/html; charset=utf-8 266.2244ms
+2025-09-29 11:05:11.212 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5027/@vite/client - null null
+2025-09-29 11:05:11.216 +08:00 [INF] Incoming request: GET /@vite/client from ::1
+2025-09-29 11:05:11.218 +08:00 [INF] Outgoing response: 401 for GET /@vite/client took 1ms
+2025-09-29 11:05:11.220 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5027/@vite/client - 401 null null 7.7553ms
+2025-09-29 11:06:39.187 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5027/api/Auth/login - application/json 59
+2025-09-29 11:06:39.191 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 11:06:39.193 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 11:06:39.200 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 11:06:43.265 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 4063.4047ms
+2025-09-29 11:06:43.266 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 11:06:43.267 +08:00 [ERR] An unhandled exception has occurred while executing the request.
+MySqlConnector.MySqlException (0x80004005): Unable to connect to any of the specified MySQL hosts.
+   at MySqlConnector.Core.ServerSession.OpenTcpSocketAsync(ConnectionSettings cs, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 1063
+   at MySqlConnector.Core.ServerSession.ConnectAsync(ConnectionSettings cs, MySqlConnection connection, Int64 startingTimestamp, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 425
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 428
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 433
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 111
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 144
+   at MySqlConnector.MySqlConnection.CreateSessionAsync(ConnectionPool pool, Int64 startingTimestamp, Activity activity, Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 919
+   at MySqlConnector.MySqlConnection.OpenAsync(Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 419
+   at MySqlConnector.MySqlConnection.Open() in /_/src/MySqlConnector/MySqlConnection.cs:line 381
+   at Microsoft.EntityFrameworkCore.ServerVersion.AutoDetect(String connectionString)
+   at Program.<>c__DisplayClass0_0.<<Main>$>b__0(DbContextOptionsBuilder options) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 33
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass1_0`2.<AddDbContext>b__0(IServiceProvider _, DbContextOptionsBuilder b)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.CreateDbContextOptions[TContext](IServiceProvider applicationServiceProvider, Action`2 optionsAction)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass17_0`1.<AddCoreServices>b__0(IServiceProvider p)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at lambda_method29(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-09-29 11:06:43.281 +08:00 [INF] Outgoing response: 500 for POST /api/Auth/login took 4089ms
+2025-09-29 11:06:43.283 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5027/api/Auth/login - 500 null text/plain; charset=utf-8 4095.5319ms
+2025-09-29 11:07:37.168 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5027/api/Auth/login - application/json 59
+2025-09-29 11:07:37.170 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 11:07:37.172 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 11:07:37.173 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 11:07:41.259 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 4084.4632ms
+2025-09-29 11:07:41.260 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 11:07:41.261 +08:00 [ERR] An unhandled exception has occurred while executing the request.
+MySqlConnector.MySqlException (0x80004005): Unable to connect to any of the specified MySQL hosts.
+   at MySqlConnector.Core.ServerSession.OpenTcpSocketAsync(ConnectionSettings cs, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 1063
+   at MySqlConnector.Core.ServerSession.ConnectAsync(ConnectionSettings cs, MySqlConnection connection, Int64 startingTimestamp, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 425
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 428
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 433
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 111
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 144
+   at MySqlConnector.MySqlConnection.CreateSessionAsync(ConnectionPool pool, Int64 startingTimestamp, Activity activity, Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 919
+   at MySqlConnector.MySqlConnection.OpenAsync(Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 419
+   at MySqlConnector.MySqlConnection.Open() in /_/src/MySqlConnector/MySqlConnection.cs:line 381
+   at Microsoft.EntityFrameworkCore.ServerVersion.AutoDetect(String connectionString)
+   at Program.<>c__DisplayClass0_0.<<Main>$>b__0(DbContextOptionsBuilder options) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 33
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass1_0`2.<AddDbContext>b__0(IServiceProvider _, DbContextOptionsBuilder b)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.CreateDbContextOptions[TContext](IServiceProvider applicationServiceProvider, Action`2 optionsAction)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass17_0`1.<AddCoreServices>b__0(IServiceProvider p)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at lambda_method29(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-09-29 11:07:41.273 +08:00 [INF] Outgoing response: 500 for POST /api/Auth/login took 4102ms
+2025-09-29 11:07:41.274 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5027/api/Auth/login - 500 null text/plain; charset=utf-8 4106.5526ms
+2025-09-29 11:08:48.519 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5027/api/Auth/login - application/json 59
+2025-09-29 11:08:48.521 +08:00 [INF] Incoming request: POST /api/Auth/login from ::1
+2025-09-29 11:08:48.522 +08:00 [INF] Executing endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 11:08:48.523 +08:00 [INF] Route matched with {action = "Login", controller = "Auth", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SZM_2401338078.Controllers.LoginRequest) on controller SZM_2401338078.Controllers.AuthController (SZM-2401338078).
+2025-09-29 11:08:52.612 +08:00 [INF] Executed action SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078) in 4087.4475ms
+2025-09-29 11:08:52.613 +08:00 [INF] Executed endpoint 'SZM_2401338078.Controllers.AuthController.Login (SZM-2401338078)'
+2025-09-29 11:08:52.614 +08:00 [ERR] An unhandled exception has occurred while executing the request.
+MySqlConnector.MySqlException (0x80004005): Unable to connect to any of the specified MySQL hosts.
+   at MySqlConnector.Core.ServerSession.OpenTcpSocketAsync(ConnectionSettings cs, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 1063
+   at MySqlConnector.Core.ServerSession.ConnectAsync(ConnectionSettings cs, MySqlConnection connection, Int64 startingTimestamp, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 425
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 428
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 433
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 111
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 144
+   at MySqlConnector.MySqlConnection.CreateSessionAsync(ConnectionPool pool, Int64 startingTimestamp, Activity activity, Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 919
+   at MySqlConnector.MySqlConnection.OpenAsync(Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 419
+   at MySqlConnector.MySqlConnection.Open() in /_/src/MySqlConnector/MySqlConnection.cs:line 381
+   at Microsoft.EntityFrameworkCore.ServerVersion.AutoDetect(String connectionString)
+   at Program.<>c__DisplayClass0_0.<<Main>$>b__0(DbContextOptionsBuilder options) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 33
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass1_0`2.<AddDbContext>b__0(IServiceProvider _, DbContextOptionsBuilder b)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.CreateDbContextOptions[TContext](IServiceProvider applicationServiceProvider, Action`2 optionsAction)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass17_0`1.<AddCoreServices>b__0(IServiceProvider p)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at lambda_method29(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-09-29 11:08:52.625 +08:00 [INF] Outgoing response: 500 for POST /api/Auth/login took 4104ms
+2025-09-29 11:08:52.627 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5027/api/Auth/login - 500 null text/plain; charset=utf-8 4107.9931ms
+2025-09-29 11:16:02.757 +08:00 [INF] Starting web application
+2025-09-29 11:16:02.941 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 11:16:07.134 +08:00 [ERR] An error occurred creating the DB.
+MySqlConnector.MySqlException (0x80004005): Unable to connect to any of the specified MySQL hosts.
+   at MySqlConnector.Core.ServerSession.OpenTcpSocketAsync(ConnectionSettings cs, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 1063
+   at MySqlConnector.Core.ServerSession.ConnectAsync(ConnectionSettings cs, MySqlConnection connection, Int64 startingTimestamp, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 425
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 428
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 433
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 111
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 144
+   at MySqlConnector.MySqlConnection.CreateSessionAsync(ConnectionPool pool, Int64 startingTimestamp, Activity activity, Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 919
+   at MySqlConnector.MySqlConnection.OpenAsync(Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 419
+   at MySqlConnector.MySqlConnection.Open() in /_/src/MySqlConnector/MySqlConnection.cs:line 381
+   at Microsoft.EntityFrameworkCore.ServerVersion.AutoDetect(String connectionString)
+   at Program.<>c__DisplayClass0_0.<<Main>$>b__0(DbContextOptionsBuilder options) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 33
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass1_0`2.<AddDbContext>b__0(IServiceProvider _, DbContextOptionsBuilder b)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.CreateDbContextOptions[TContext](IServiceProvider applicationServiceProvider, Action`2 optionsAction)
+   at Microsoft.Extensions.DependencyInjection.EntityFrameworkServiceCollectionExtensions.<>c__DisplayClass17_0`1.<AddCoreServices>b__0(IServiceProvider p)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at Program.<Main>$(String[] args) in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 156
+2025-09-29 11:16:07.256 +08:00 [INF] Now listening on: https://localhost:7148
+2025-09-29 11:16:07.257 +08:00 [INF] Now listening on: http://localhost:5027
+2025-09-29 11:16:07.258 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 11:16:07.258 +08:00 [INF] Hosting environment: Development
+2025-09-29 11:16:07.259 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078
+2025-09-29 12:00:41.113 +08:00 [INF] Starting web application
+2025-09-29 12:00:41.900 +08:00 [FTL] Application terminated unexpectedly
+Microsoft.Extensions.Hosting.HostAbortedException: The host was aborted.
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.ThrowHostAborted()
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.OnNext(KeyValuePair`2 value)
+   at System.Diagnostics.DiagnosticListener.Write(String name, Object value)
+   at Microsoft.Extensions.Hosting.HostBuilder.ResolveHost(IServiceProvider serviceProvider, DiagnosticListener diagnosticListener)
+   at Microsoft.Extensions.Hosting.HostApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.Build()
+   at Program.<>c__DisplayClass0_0.<<<Main>$>g__MainAsync|0>d.MoveNext() in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 120
+2025-09-29 12:04:59.017 +08:00 [INF] Starting web application
+2025-09-29 12:04:59.780 +08:00 [FTL] Application terminated unexpectedly
+Microsoft.Extensions.Hosting.HostAbortedException: The host was aborted.
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.ThrowHostAborted()
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.OnNext(KeyValuePair`2 value)
+   at System.Diagnostics.DiagnosticListener.Write(String name, Object value)
+   at Microsoft.Extensions.Hosting.HostBuilder.ResolveHost(IServiceProvider serviceProvider, DiagnosticListener diagnosticListener)
+   at Microsoft.Extensions.Hosting.HostApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.Build()
+   at Program.<>c__DisplayClass0_0.<<<Main>$>g__MainAsync|0>d.MoveNext() in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 120
+2025-09-29 12:05:58.690 +08:00 [INF] Starting web application
+2025-09-29 12:05:59.445 +08:00 [FTL] Application terminated unexpectedly
+Microsoft.Extensions.Hosting.HostAbortedException: The host was aborted.
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.ThrowHostAborted()
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.OnNext(KeyValuePair`2 value)
+   at System.Diagnostics.DiagnosticListener.Write(String name, Object value)
+   at Microsoft.Extensions.Hosting.HostBuilder.ResolveHost(IServiceProvider serviceProvider, DiagnosticListener diagnosticListener)
+   at Microsoft.Extensions.Hosting.HostApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.Build()
+   at Program.<>c__DisplayClass0_0.<<<Main>$>g__MainAsync|0>d.MoveNext() in C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078\Program.cs:line 120
+2025-09-29 12:11:27.046 +08:00 [INF] Starting web application
+2025-09-29 12:11:27.898 +08:00 [INF] User profile is available. Using 'C:\Users\26647\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-29 12:11:28.085 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM information_schema.tables
+WHERE table_type = 'BASE TABLE' AND table_schema = 'RoleAuthDB'
+2025-09-29 12:11:28.099 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`)
+2025-09-29 12:11:28.139 +08:00 [INF] Now listening on: http://localhost:5027
+2025-09-29 12:11:28.141 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 12:11:28.142 +08:00 [INF] Hosting environment: Development
+2025-09-29 12:11:28.143 +08:00 [INF] Content root path: C:\Users\26647\source\repos\SZM-2401338078\SZM-2401338078

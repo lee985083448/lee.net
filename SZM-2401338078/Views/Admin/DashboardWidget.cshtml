@@ -1,0 +1,50 @@
+@model dynamic
+
+<div class="dashboard-container">
+    <div class="row">
+        <!-- 演示分部视图中的模型绑定 -->
+        <div class="col-md-4">
+            <div class="card bg-primary text-white mb-4">
+                <div class="card-body">
+                    <h5 class="card-title">用户总数</h5>
+                    <p class="card-text display-4">@Model.UserCount</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card bg-success text-white mb-4">
+                <div class="card-body">
+                    <h5 class="card-title">商户总数</h5>
+                    <p class="card-text display-4">@Model.MerchantCount</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card bg-warning text-white mb-4">
+                <div class="card-body">
+                    <h5 class="card-title">订单总数</h5>
+                    <p class="card-text display-4">@Model.OrderCount</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 演示Razor语法的条件渲染 -->
+    @if (Model.UserCount > 100)
+    {
+        <div class="alert alert-info">
+            <p>用户数量较多，建议进行数据分页或分类管理</p>
+        </div>
+    }
+    
+    <div class="mt-4">
+        <h4>仪表盘信息</h4>
+        <p>这是使用PartialViewResult渲染的仪表盘数据</p>
+    </div>
+</div>
+
+<!-- 演示分部视图中的内联脚本 -->
+<script>
+    // 分部视图特定的JavaScript
+    console.log('仪表盘分部视图已加载');
+</script>

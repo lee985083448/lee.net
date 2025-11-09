@@ -1,0 +1,116 @@
+@model List<SZM_2401338078.Models.User>
+@{ Layout = "~/Views/Shared/_Layout.cshtml"; }
+
+<h1>@ViewBag.Title</h1>
+<p>@ViewData["WelcomeMessage"]</p>
+<p>系统时间: @ViewBag.CurrentTime</p>
+
+<!-- 内容区域导航菜单 -->
+<div class="bg-light border rounded p-3 mb-4">
+    <ul class="nav nav-tabs">
+        <li class="nav-item">
+            <a class="nav-link active" href="#">教职工列表</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="/Staff/MerchantMVC/Index">商户管理</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="/Staff/Admin/Index">管理员功能</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="#system-info">系统信息</a>
+        </li>
+    </ul>
+</div>
+
+<!-- 演示HTML Helper的使用 -->
+<div class="row mb-3">
+    <div class="col-md-6">
+        <h4>快速操作</h4>
+        <div class="btn-group">
+            @Html.ActionLink("下载模板", "DownloadTemplate", "Staff", null, new { @class = "btn btn-primary" })
+            @Html.ActionLink("测试重定向", "RedirectToIndex", "Staff", null, new { @class = "btn btn-secondary" })
+        </div>
+    </div>
+    <div class="col-md-6 text-right">
+        <!-- 演示表单和HTML Helper -->
+        @using (Html.BeginForm("SetTempMessage", "Staff", FormMethod.Post))
+        {
+            @Html.AntiForgeryToken()
+            <div class="input-group" style="max-width: 400px; float: right;">
+                @Html.TextBox("message", null, new { @class = "form-control", @placeholder = "输入消息" })
+                <button type="submit" class="btn btn-success">设置临时消息</button>
+            </div>
+        }
+    </div>
+</div>
+
+<!-- 演示模型数据绑定 -->
+<h2>教职工列表</h2>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>@Html.DisplayNameFor(model => model[0].Id)</th>
+            <th>@Html.DisplayNameFor(model => model[0].WorkId)</th>
+            <th>@Html.DisplayNameFor(model => model[0].Name)</th>
+            <th>@Html.DisplayNameFor(model => model[0].Role)</th>
+            <th>操作</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@Html.DisplayFor(modelItem => item.Id)</td>
+                <td>@Html.DisplayFor(modelItem => item.WorkId)</td>
+                <td>@Html.DisplayFor(modelItem => item.Name)</td>
+                <td>@Html.DisplayFor(modelItem => item.Role)</td>
+                <td>
+                    @Html.ActionLink("详情", "Details", new { id = item.Id }, new { @class = "btn btn-info btn-sm" })
+                    <a href="/Staff/GoToDetails?id=@item.Id" class="btn btn-secondary btn-sm">跳转详情</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@if (Model.Count == 0)
+{
+    <div class="alert alert-warning">暂无数据</div>
+}
+
+<!-- 演示Razor语法的高级用法 -->
+<div id="system-info" class="mt-5">
+    <h3>系统信息</h3>
+    <p>用户类型: @ViewData["UserType"]</p>
+    <p>当前有 @Model.Count 条记录</p>
+    
+    <!-- 演示条件判断和循环 -->
+    @if (DateTime.Now.Hour < 12)
+    {
+        <p>早上好！欢迎使用系统</p>
+    }
+    else if (DateTime.Now.Hour < 18)
+    {
+        <p>下午好！欢迎使用系统</p>
+    }
+    else
+    {
+        <p>晚上好！欢迎使用系统</p>
+    }
+</div>
+
+@section Scripts {
+    <script>
+        // 演示AJAX调用获取JSON数据
+        $(document).ready(function() {
+            $.ajax({
+                url: '/Staff/Api/GetAll',
+                type: 'GET',
+                success: function(result) {
+                    console.log('JSON数据:', result);
+                }
+            });
+        });
+    </script>
+}

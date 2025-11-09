@@ -1,0 +1,49 @@
+@model SZM_2401338078.Models.User
+@{ Layout = "~/Views/Shared/_Layout.cshtml"; }
+
+<h1>教职工详情</h1>
+
+<div class="card">
+    <div class="card-header bg-primary text-white">
+        <h2>@Model.Name 的详细信息</h2>
+    </div>
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-3">ID:</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Id)</dd>
+
+            <dt class="col-sm-3">工号:</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.WorkId)</dd>
+
+            <dt class="col-sm-3">姓名:</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Name)</dd>
+
+            <dt class="col-sm-3">邮箱:</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Email)</dd>
+
+            <dt class="col-sm-3">角色:</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Role)</dd>
+
+            <dt class="col-sm-3">更新时间:</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.UpdatedAt)</dd>
+
+            <dt class="col-sm-3">创建时间:</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.CreatedAt)</dd>
+        </dl>
+    </div>
+    <div class="card-footer">
+        @Html.ActionLink("返回列表", "Index", null, new { @class = "btn btn-primary" })
+        <a href="javascript:history.back()" class="btn btn-secondary">返回上一页</a>
+    </div>
+</div>
+
+<!-- 演示分部视图的引用 -->
+<div class="mt-4">
+    @await Html.PartialAsync("_UserActionsPartial", Model)
+</div>
+
+@section Scripts {
+    <script>
+        console.log('查看用户详情:', @Model.Id);
+    </script>
+}

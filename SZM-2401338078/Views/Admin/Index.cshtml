@@ -1,0 +1,103 @@
+@{ Layout = "~/Views/Shared/_Layout.cshtml"; }
+
+<h1>@ViewBag.Title</h1>
+<p>@ViewData["WelcomeMessage"]</p>
+
+<!-- 演示HTML Helper和路由生成 -->
+<div class="row">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header bg-primary text-white">
+                <h3>用户管理</h3>
+            </div>
+            <div class="card-body">
+                <p>管理所有系统用户</p>
+                @Html.ActionLink("管理用户", "ManageUsers", null, new { @class = "btn btn-primary" })
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h3>商户管理</h3>
+            </div>
+            <div class="card-body">
+                <p>管理所有餐饮商户</p>
+                @Html.ActionLink("管理商户", "ManageMerchants", null, new { @class = "btn btn-success" })
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="mt-4">
+    <div class="card">
+        <div class="card-header bg-info text-white">
+            <h3>快速搜索</h3>
+        </div>
+        <div class="card-body">
+            <form method="get" action="@Url.Action("Search", "Admin")">
+                <div class="form-group">
+                    <label for="searchType">搜索类型:</label>
+                    @Html.DropDownList("type", new List<SelectListItem> {
+                        new SelectListItem { Text = "用户", Value = "user" },
+                        new SelectListItem { Text = "商户", Value = "merchant" }
+                    }, "请选择搜索类型", new { @class = "form-control" })
+                </div>
+                <div class="form-group">
+                    <label for="keyword">搜索关键词:</label>
+                    @Html.TextBox("keyword", null, new { @class = "form-control", @placeholder = "输入关键词" })
+                </div>
+                <button type="submit" class="btn btn-info">搜索</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- 演示Razor语法的高级功能 -->
+<div class="mt-4">
+    <h3>系统信息</h3>
+    <div class="row">
+        <div class="col-md-3">
+            <div class="border p-3 text-center">
+                <h4>@DateTime.Now.ToString("yyyy-MM-dd")</h4>
+                <p>当前日期</p>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="border p-3 text-center">
+                <h4>@DateTime.Now.ToString("HH:mm:ss")</h4>
+                <p>当前时间</p>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="border p-3 text-center">
+                <h4>@DateTime.Now.DayOfWeek</h4>
+                <p>星期</p>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="border p-3 text-center">
+                <h4>@(DateTime.Now.Hour >= 9 && DateTime.Now.Hour < 18 ? "工作时间" : "非工作时间")</h4>
+                <p>状态</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // 演示页面加载后的交互
+        $(document).ready(function() {
+            console.log('管理员控制台加载完成');
+            
+            // 每秒更新时间
+            setInterval(function() {
+                var now = new Date();
+                var timeString = now.getHours().toString().padStart(2, '0') + ':' +
+                                now.getMinutes().toString().padStart(2, '0') + ':' +
+                                now.getSeconds().toString().padStart(2, '0');
+                $('.border p:contains("当前时间")').prev('h4').text(timeString);
+            }, 1000);
+        });
+    </script>
+}

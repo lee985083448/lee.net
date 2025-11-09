@@ -1,0 +1,126 @@
+@model List<SZM_2401338078.Models.Merchant>
+@{ Layout = "~/Views/Shared/_Layout.cshtml"; }
+
+<div class="test-content">
+    <h1>商户管理页面测试</h1>
+    <p>这是一个测试内容，不依赖于模型数据</p>
+    <p>页面标题: @ViewBag.Title</p>
+    <p>页面描述: @ViewData["Description"]</p>
+</div>
+
+<h2>原始内容</h2>
+<h1>@ViewBag.Title</h1>
+<p>@ViewData["Description"]</p>
+
+<div class="row mb-4">
+    <div class="col-md-6">
+        @Html.ActionLink("添加商户", "Create", null, new { @class = "btn btn-primary" })
+    </div>
+    <div class="col-md-6 text-right">
+        <button class="btn btn-info" onclick="loadStatistics()">加载统计数据</button>
+    </div>
+</div>
+
+<!-- 统计信息展示区域 -->
+<div id="statistics" class="row mb-4" style="display: none;">
+    <div class="col-md-4">
+        <div class="card bg-primary text-white">
+            <div class="card-body text-center">
+                <h3 id="totalCount">0</h3>
+                <p>总商户数</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card bg-success text-white">
+            <div class="card-body text-center">
+                <h3 id="activeCount">0</h3>
+                <p>营业中商户</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card bg-warning text-white">
+            <div class="card-body text-center">
+                <h3 id="inactiveCount">0</h3>
+                <p>已关闭商户</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 商户列表 -->
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>商户名称</th>
+            <th>联系人</th>
+            <th>联系电话</th>
+            <th>营业时间</th>
+            <th>状态</th>
+            <th>操作</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model != null && Model.Count > 0)
+        {
+            @foreach (var merchant in Model)
+            {
+                <tr>
+                    <td>@Html.DisplayFor(modelItem => merchant.Id)</td>
+                    <td>@Html.DisplayFor(modelItem => merchant.Name)</td>
+                    <td>@Html.DisplayFor(modelItem => merchant.ContactPerson)</td>
+                    <td>@Html.DisplayFor(modelItem => merchant.PhoneNumber)</td>
+                    <td>@Html.DisplayFor(modelItem => merchant.BusinessHours)</td>
+                    <td>
+                        <span class="badge badge-@(merchant.Status == "Active" ? "success" : merchant.Status == "Inactive" ? "danger" : "warning")">
+                            @(merchant.Status == "Active" ? "营业中" : merchant.Status == "Inactive" ? "已关闭" : "待审核")
+                        </span>
+                    </td>
+                    <td>
+                        @Html.ActionLink("详情", "Details", new { id = merchant.Id }, new { @class = "btn btn-info btn-sm" })
+                        @Html.ActionLink("编辑", "Edit", new { id = merchant.Id }, new { @class = "btn btn-warning btn-sm" })
+                    </td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="7" class="text-center text-muted">暂无商户数据</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@section Scripts {
+    <script>
+        // 演示JsonResult的高级使用
+        function loadStatistics() {
+            $.ajax({
+                url: '/merchantmvc/api/statistics',
+                type: 'GET',
+                success: function(stats) {
+                    console.log('统计数据:', stats);
+                    
+                    // 更新统计信息
+                    $('#totalCount').text(stats.totalCount);
+                    $('#activeCount').text(stats.activeCount);
+                    $('#inactiveCount').text(stats.totalCount - stats.activeCount);
+                    
+                    // 显示统计区域
+                    $('#statistics').fadeIn();
+                    
+                    // 显示top merchants（如果有的话）
+                    if (stats.topMerchants && stats.topMerchants.length > 0) {
+                        alert('热门商户: ' + stats.topMerchants.map(m => m.name).join(', '));
+                    }
+                },
+                error: function() {
+                    alert('加载统计数据失败');
+                }
+            });
+        }
+    </script>
+}

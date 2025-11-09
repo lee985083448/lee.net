@@ -1,0 +1,35 @@
+@model SZM_2401338078.Models.Merchant
+
+<div class="card">
+    <div class="card-header bg-secondary text-white">
+        <h4>商户操作</h4>
+    </div>
+    <div class="card-body">
+        <div class="row">
+            <div class="col-md-4 mb-2">
+                <button class="btn btn-block btn-outline-info">
+                    查看订单统计
+                </button>
+            </div>
+            <div class="col-md-4 mb-2">
+                <button class="btn btn-block btn-outline-success" onclick="toggleStatus(@Model.Id, @(Model.Status != "Active"))">
+        @(Model.Status == "Active" ? "暂停营业" : "恢复营业")
+    </button>
+            </div>
+            <div class="col-md-4 mb-2">
+                <button class="btn btn-block btn-outline-warning">
+                    导出数据
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function toggleStatus(merchantId, active) {
+        // 简单的模拟状态切换功能
+        alert('状态切换功能已触发，商户ID: ' + merchantId);
+        // 在实际应用中，这里应该调用API更新状态
+        // location.reload();
+    }
+</script>
